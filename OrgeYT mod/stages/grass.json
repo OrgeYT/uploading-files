@@ -1,0 +1,91 @@
+{
+	"camera_boyfriend": [
+		-100,
+		0
+	],
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"dad": "dad",
+		"gf": "gf"
+	},
+	"stageUI": "normal",
+	"boyfriend": [
+		1105,
+		285
+	],
+	"girlfriend": [
+		441,
+		324
+	],
+	"defaultZoom": 0.5,
+	"objects": [
+		{
+			"x": -1307,
+			"y": -641,
+			"scale": [
+				4.25,
+				3.4
+			],
+			"image": "sky",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -1241,
+			"y": 803,
+			"scale": [
+				3.95,
+				2.8
+			],
+			"image": "grass",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite2",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"camera_speed": 1,
+	"directory": "",
+	"opponent": [
+		67,
+		259
+	],
+	"camera_opponent": [
+		100,
+		0
+	],
+	"hide_girlfriend": false
+}

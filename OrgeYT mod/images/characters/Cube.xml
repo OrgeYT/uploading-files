@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Cube.png">
+<SubTexture name="idle0000" x="4943" y="1048" width="1119" height="1012" frameX="-530" frameY="-702" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="idle0001" x="3823" y="0" width="1120" height="1068" frameX="-530" frameY="-626" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="idle0002" x="0" y="3416" width="1122" height="1057" frameX="-529" frameY="-572" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="idle0003" x="2435" y="1097" width="1124" height="1087" frameX="-528" frameY="-512" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="down0000" x="0" y="0" width="1223" height="1188" frameX="-381" frameY="-518" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="down0001" x="1223" y="0" width="1212" height="1184" frameX="-398" frameY="-520" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="left0000" x="1122" y="3416" width="1348" height="1052" frameX="-461" frameY="-519" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="left0001" x="2470" y="3416" width="1349" height="1049" frameX="-452" frameY="-537" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="right0000" x="0" y="1188" width="1394" height="1133" frameX="-199" frameY="-530" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="right0001" x="2435" y="0" width="1388" height="1097" frameX="-219" frameY="-543" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="up0000" x="0" y="2321" width="1436" height="1095" frameX="-250" frameY="-398" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="up0001" x="1436" y="2321" width="1443" height="1085" frameX="-239" frameY="-440" frameWidth="2048" frameHeight="2048" />
+<SubTexture name="hey0000" x="4943" y="2060" width="1429" height="996" frameX="-720" frameY="-1050" frameWidth="3072" frameHeight="3072" />
+<SubTexture name="hey0001" x="4943" y="0" width="1437" height="1048" frameX="-712" frameY="-1001" frameWidth="3072" frameHeight="3072" />
+</TextureAtlas>

@@ -1,0 +1,27 @@
+{
+	"storyName": "Your New Week",
+	"difficulties": "hard",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"freerap",
+			"face",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekName": "Custom Weekaaaaaaaaaaaaaaaa",
+	"hiddenUntilUnlocked": false
+}

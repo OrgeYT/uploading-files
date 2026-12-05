@@ -1,0 +1,12 @@
+Black Bars
+
+Description:
+Adds animated black bars (letterbox effect) at the top and bottom of the screen.
+Also pushes the receptors/strums when the bars come in.
+
+Value 1:
+1 = Enable Black Bars (bars come in + push receptors)
+0 = Disable Black Bars (bars go out + reset receptors)
+
+Value 2:
+Duration (in steps/seconds) of the animation. Leave empty for default (0.5)

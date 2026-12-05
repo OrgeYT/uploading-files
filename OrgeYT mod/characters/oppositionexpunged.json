@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-260, -70],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Opposition_Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-123, -70],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Opposition_Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-312, -154],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Opposition_Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-220, 25],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Opposition_Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-357, -73],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Opposition_Right",
+			"indices": []
+		},
+		{
+			"offsets": [-252, 2],
+			"indices": [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30],
+			"fps": 24,
+			"anim": "trans",
+			"loop": false,
+			"name": "Opposition_Transform"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Opposition_2d",
+	"position": [-260, 80],
+	"healthicon": "opposition",
+	"flip_x": false,
+	"healthbar_colors": [236, 229, 255],
+	"camera_position": [150, 120],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

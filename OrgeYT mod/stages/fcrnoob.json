@@ -1,0 +1,66 @@
+{
+	"camera_boyfriend": [
+		400,
+		0
+	],
+	"_editorMeta": {
+		"boyfriend": "fcrnoob",
+		"gf": "gf",
+		"dad": "blank"
+	},
+	"preload": {},
+	"girlfriend": [
+		991,
+		156
+	],
+	"stageUI": "",
+	"boyfriend": [
+		770,
+		100
+	],
+	"objects": [
+		{
+			"x": -4272,
+			"y": -3737,
+			"scale": [
+				9999,
+				9999
+			],
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"scroll": [
+				0,
+				0
+			],
+			"alpha": 1,
+			"type": "square"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"defaultZoom": 0.65,
+	"camera_speed": 1,
+	"directory": "week1",
+	"opponent": [
+		100,
+		100
+	],
+	"camera_opponent": [
+		0,
+		0
+	],
+	"hide_girlfriend": false
+}

@@ -1,0 +1,4 @@
+Fades the strums (and their notes) out.
+Value 1: fade duration in seconds (default 0.5)
+Value 2: leave empty to hide, or type "show" to bring them back.
+(Hidden strums can still be hit.)

@@ -1,0 +1,164 @@
+{
+	"dialogue": [
+		{
+			"expression": "demon",
+			"text": "*OrgeYT is tired of losing...*",
+			"boxState": "normal",
+			"portrait": "gf",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "demon",
+			"text": "*OrgeYT is tired of singing normal songs...*",
+			"boxState": "normal",
+			"portrait": "gf",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "sad",
+			"text": "*...*",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "angry",
+			"text": "\"Enough of this... i just said the name of the next song\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "angry",
+			"text": "\"You goofy ah weird blue hair sprunki kid nerd\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "talk",
+			"text": "*OrgeYT trasforms into his unknown trasform ation, the other characters get blasted away*",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf"
+		},
+		{
+			"expression": "confused",
+			"text": "\"i am not sprunki nerd i have custom boyfriend sprites\"",
+			"boxState": "normal",
+			"portrait": "bf",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "excited",
+			"text": "AND IF YOU WANNA SEE THEM, LOOK IN THE FILES"
+		},
+		{
+			"expression": "confused",
+			"text": "\"We could do a deal or something.\"",
+			"boxState": "normal",
+			"portrait": "bf",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "god",
+			"text": "what is the deal bro tell me",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"sound": "",
+			"speed": 0.002,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "god",
+			"text": "function onCreatePost()\r\n    -- Optional: Lock initial zoom trevent early tweaks (uncomment if needed)\r\n    -- setProperty('defaultCamZoom', getProperty('camGame.zoom'))\r\nend\r\n\r\nfunction goodNoteHit(id, direction, noteType, isSustainNote)\r\n    -- Boyfriend growth: +0.1 scale per hit (linear—steady gains, no explosion)\r\n    local currentScaleX = getProperty('boyfriend.scale.x')\r\n    local currentScaleY = getProperty('boyfriend.scale.y')\r\n    local newScale = currentScaleX + 0.1  -- Adjust 0.1 for faster/slower (e.g., 0.05 = super chill)\r\n    setProperty('boyfriend.scale.x', newScale)\r\n    setProperty('boyfriend.scale.y', newScale)\r\n    \r\n    -- Camera zoom out: -0.05 per hit (linear—mellow pullback, capped at 0.3x for sanity)\r\n    local currentZoom = getProperty('camGame.zoom')\r\n    local newZoom = currentZoom - 0.05  -- Adjust -0.05 for less/more (e.g., -0.02 = snail pace)\r\n    if newZoom < 0.3 then newZoom = 0.3 end  -- Cozy cap: Wide view, but notes stay hittable\r\n    \r\n    -- LOCK IT IN: Set zoom AND update defaultCamZoom (no snap-back nonsense)\r\n    setProperty('camGame.zoom', newZoom)\r\n    setProperty('defaultCamZoom', newZoom)\r\n    \r\n    -- Debug for the steady climb\r\n    debugPrint('STEADY HIT! BF Scale: ' .. newScale .. ', Cam Zoom: ' .. newZoom .. ' (Linear lock)')\r\nend\r\n\r\n-- Reset on song end (back to baseline vibes)\r\nfunction onEndSong()\r\n    setProperty('boyfriend.scale.x', 1.0)\r\n    setProperty('boyfriend.scale.y', 1.0)\r\n    setProperty('camGame.zoom', getProperty('defaultCamZoom'))\r\nen"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "thanks for the lua code"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "i'll eat ten billion big macs with that code"
+		},
+		{
+			"expression": "confused",
+			"text": "\"If i win, you can send me back to FNF, But if you win, i will stay here forever.\"",
+			"boxState": "normal",
+			"portrait": "bf",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "shocked",
+			"text": "\"Boyfriend! Why are you doing this deal???\"",
+			"boxState": "normal",
+			"portrait": "gf",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf",
+			"boxState": "normal",
+			"expression": "confused",
+			"text": "wait why am i speaking im the narrdor guy idk"
+		},
+		{
+			"expression": "god",
+			"text": "\"Sure...\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "god",
+			"text": "\"But just to let you know...\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "god",
+			"text": "\"Im using 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000% of my power.\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.01,
+			"sound": ""
+		},
+		{
+			"sound": "",
+			"speed": 0.001,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "and i have 346753467346743568745386745645365436745367543678534676783546783456745367453674657367584376543678453768453768476843768234242342342447456345934624593746234628372585855687374756258745734974567456745674568743458384745638458585735683464573645747 robux"
+		}
+	]
+}

@@ -1,0 +1,87 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singDOWN",
+			"fps": 18,
+			"name": "Catto-boi down",
+			"indices": [0, 1, 2, 3]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singUP",
+			"fps": 18,
+			"name": "Catto-boi up",
+			"indices": [0, 1, 2, 3]
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 18,
+			"anim": "singDOWN-alt",
+			"indices": [0, 1, 2],
+			"name": "Catto-boi downalt"
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 18,
+			"anim": "singUP-alt",
+			"indices": [0, 1, 2],
+			"name": "Catto-boi upalt"
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 18,
+			"anim": "idle",
+			"indices": [1, 2, 3, 0],
+			"name": "Catto-boi idle"
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singLEFT",
+			"fps": 18,
+			"name": "Catto-boi right",
+			"indices": [0, 1, 2, 3]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singRIGHT",
+			"fps": 18,
+			"name": "Catto-boi left",
+			"indices": [0, 1, 2, 3]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 4],
+			"anim": "singRIGHT-alt",
+			"fps": 18,
+			"name": "Catto-boi leftalt",
+			"indices": [0, 1, 2]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singLEFT-alt",
+			"fps": 18,
+			"name": "Catto-boi rightalt",
+			"indices": [0, 1, 2]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Catto-boi",
+	"position": [-70, 210],
+	"healthicon": "cattoboi",
+	"flip_x": true,
+	"healthbar_colors": [217, 188, 160],
+	"camera_position": [60, -40],
+	"sing_duration": 4,
+	"scale": 1.2,
+	"_editor_isPlayer": true
+}

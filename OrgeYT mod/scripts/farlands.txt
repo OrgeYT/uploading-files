@@ -1,0 +1,192 @@
+-- === PSYCH ENGINE FAR LANDS TEST ===
+
+-- ===== WORLD =====
+worldX = 0
+worldY = 0
+
+-- ===== SPEED =====
+speed = 50
+speedStep = 25
+speedMenuOpen = false
+
+-- ===== SPEED HOLD LOGIC =====
+speedHoldPlus = 0
+speedHoldMinus = 0
+holdDelay = 0.4      -- seconds before auto spam
+holdRate = 0.05      -- base repeat rate
+holdAccel = 0.90    -- ramp speed
+
+-- ===== GRID =====
+chunkSize = 512
+renderDistance = 2
+gridChunks = {}
+
+-- ===== CHARACTER BASE POSITIONS =====
+charBase = {}
+
+function onCreatePost()
+
+    -- Store original character positions
+    charBase.bfX = getProperty('boyfriend.x')
+    charBase.bfY = getProperty('boyfriend.y')
+
+    charBase.dadX = getProperty('dad.x')
+    charBase.dadY = getProperty('dad.y')
+
+    charBase.gfX = getProperty('gf.x')
+    charBase.gfY = getProperty('gf.y')
+
+    -- Debug text
+    makeLuaText('debugPos', '', 1200, 10, 10)
+    setTextSize('debugPos', 20)
+    setTextBorder('debugPos', 1, '000000')
+    addLuaText('debugPos')
+
+    -- Speed menu
+    makeLuaText('speedMenu', '', 600, 400, 200)
+    setTextSize('speedMenu', 28)
+    setTextBorder('speedMenu', 2, '000000')
+    setProperty('speedMenu.visible', false)
+    addLuaText('speedMenu')
+
+    -- Force GF scrollFactor to 1
+    setProperty('gf.scrollFactor.x', 1)
+    setProperty('gf.scrollFactor.y', 1)
+
+end
+
+-- ===== CREATE CHECKER GRID CHUNK =====
+function createChunk(cx, cy)
+    local id = 'grid_' .. cx .. '_' .. cy
+    if gridChunks[id] then return end
+
+    local isWhite = ((cx + cy) % 2 == 0)
+    local color = isWhite and 'FFFFFF' or 'C0C0C0'
+
+    makeLuaSprite(id, '', cx * chunkSize, cy * chunkSize)
+    makeGraphic(id, chunkSize, chunkSize, color)
+    setProperty(id .. '.alpha', 0.12)
+    addLuaSprite(id, false)
+
+    gridChunks[id] = {cx = cx, cy = cy}
+end
+
+-- ===== UNLOAD FAR CHUNKS =====
+function removeFarChunks(currentCX, currentCY)
+    for id, data in pairs(gridChunks) do
+        if math.abs(data.cx - currentCX) > renderDistance + 1
+        or math.abs(data.cy - currentCY) > renderDistance + 1 then
+            removeLuaSprite(id, true)
+            gridChunks[id] = nil
+        end
+    end
+end
+
+-- ===== GRID UPDATE =====
+function updateGrid()
+    local currentCX = math.floor(worldX / chunkSize)
+    local currentCY = math.floor(worldY / chunkSize)
+
+    for x = -renderDistance, renderDistance do
+        for y = -renderDistance, renderDistance do
+            createChunk(currentCX + x, currentCY + y)
+        end
+    end
+
+    removeFarChunks(currentCX, currentCY)
+end
+
+function onUpdate(elapsed)
+
+    -- ===== SPEED MENU TOGGLE =====
+    if keyboardJustPressed('FOUR') then
+        speedMenuOpen = not speedMenuOpen
+        setProperty('speedMenu.visible', speedMenuOpen)
+    end
+
+    -- ===== SPEED MENU =====
+    if speedMenuOpen then
+
+        -- Hold tracking
+        if keyboardPressed('PLUS') or keyboardPressed('EQUALS') then
+            speedHoldPlus = speedHoldPlus + elapsed
+        else
+            speedHoldPlus = 0
+        end
+
+        if keyboardPressed('MINUS') then
+            speedHoldMinus = speedHoldMinus + elapsed
+        else
+            speedHoldMinus = 0
+        end
+
+        -- Tap
+        if keyboardJustPressed('PLUS') or keyboardJustPressed('EQUALS') then
+            speed = speed + speedStep
+        end
+        if keyboardJustPressed('MINUS') then
+            speed = math.max(0, speed - speedStep)
+        end
+
+        -- Auto spam ramp
+        if speedHoldPlus > holdDelay then
+            local rate = holdRate * (holdAccel ^ (speedHoldPlus * 10))
+            speed = speed + speedStep * elapsed / rate
+        end
+
+        if speedHoldMinus > holdDelay then
+            local rate = holdRate * (holdAccel ^ (speedHoldMinus * 10))
+            speed = math.max(0, speed - speedStep * elapsed / rate)
+        end
+
+        setTextString(
+            'speedMenu',
+            'SPEED EDITOR\n\n' ..
+            'Hold + / - to accelerate\n' ..
+            'Tap = small change\n\n' ..
+            'Current Speed:\n' .. math.floor(speed) .. '\n\n' ..
+            'Press 4 or ESC to close'
+        )
+
+        if keyboardJustPressed('ESCAPE') then
+            speedMenuOpen = false
+            setProperty('speedMenu.visible', false)
+        end
+
+        return
+    end
+
+    -- ===== MOVEMENT =====
+    if keyboardPressed('RIGHT') then worldX = worldX + speed * elapsed * 120 end
+    if keyboardPressed('LEFT')  then worldX = worldX - speed * elapsed * 120 end
+    if keyboardPressed('UP')    then worldY = worldY - speed * elapsed * 120 end
+    if keyboardPressed('DOWN')  then worldY = worldY + speed * elapsed * 120 end
+
+    -- ===== CAMERA =====
+    setProperty('camGame.scroll.x', worldX)
+    setProperty('camGame.scroll.y', worldY)
+
+    -- ===== CHARACTERS MOVE WITH WORLD =====
+    setProperty('boyfriend.x', charBase.bfX + worldX)
+    setProperty('boyfriend.y', charBase.bfY + worldY)
+
+    setProperty('dad.x', charBase.dadX + worldX)
+    setProperty('dad.y', charBase.dadY + worldY)
+
+    -- LOCK GF TO WORLD (ignore scrollFactor)
+    setProperty('gf.x', charBase.gfX + worldX)
+    setProperty('gf.y', charBase.gfY + worldY)
+
+    -- ===== GRID =====
+    updateGrid()
+
+    -- ===== DEBUG =====
+    setTextString(
+        'debugPos',
+        'WORLD X: ' .. string.format('%.1f', worldX) ..
+        '\nWORLD Y: ' .. string.format('%.1f', worldY) ..
+        '\nSPEED: ' .. math.floor(speed) ..
+        '\nCHUNKS LOADED: ' .. tostring(#gridChunks)
+    )
+
+end

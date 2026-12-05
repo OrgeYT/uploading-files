@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"offsets": [1, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "idle",
+			"loop": false,
+			"name": "angryorgeyt idle"
+		},
+		{
+			"offsets": [43, 1],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "angryorgeyt left"
+		},
+		{
+			"offsets": [-17, -61],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "angryorgeyt down"
+		},
+		{
+			"offsets": [9, 13],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "angryorgeyt up"
+		},
+		{
+			"offsets": [-16, -6],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "angryorgeyt right"
+		},
+		{
+			"offsets": [9, 21],
+			"indices": [],
+			"fps": 24,
+			"anim": "hey",
+			"loop": false,
+			"name": "angryorgeyt hey"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/angryorgeyt",
+	"position": [-40, 250],
+	"healthicon": "orgeytnew",
+	"flip_x": false,
+	"healthbar_colors": [255, 203, 130],
+	"camera_position": [-100, -60],
+	"sing_duration": 4,
+	"scale": 1.3,
+	"_editor_isPlayer": false
+}

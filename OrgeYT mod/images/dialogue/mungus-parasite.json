@@ -1,0 +1,24 @@
+{
+	"dialogue_pos": "center",
+	"position": [
+		-770,
+		-260
+	],
+	"scale": 0.6,
+	"animations": [
+		{
+			"anim": "talk",
+			"loop_offsets": [
+				-82,
+				-21
+			],
+			"idle_offsets": [
+				0,
+				-12
+			],
+			"loop_name": "up",
+			"idle_name": "idle"
+		}
+	],
+	"image": "mungus-parasite"
+}

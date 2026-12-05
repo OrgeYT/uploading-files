@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="redblock.png">
+<SubTexture name="right0001" x="0" y="0" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="right0000" x="232" y="0" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="down0001" x="0" y="207" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="down0000" x="232" y="207" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="up0001" x="464" y="0" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="up0000" x="464" y="207" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="left0001" x="0" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="left0000" x="232" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="idle0000" x="464" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="idle0001" x="464" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="idle0002" x="464" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="idle0003" x="464" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="idle0004" x="464" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="idle0005" x="464" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="idle0006" x="696" y="0" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+<SubTexture name="idle0007" x="464" y="414" width="232" height="207" frameX="0" frameY="0" frameWidth="194" frameHeight="169" />
+</TextureAtlas>

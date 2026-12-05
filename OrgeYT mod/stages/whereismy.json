@@ -1,0 +1,71 @@
+{
+	"camera_boyfriend": [
+		200,
+		50
+	],
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"gf": "gf",
+		"dad": "bfnormaldoublebf"
+	},
+	"preload": {
+		"images/stage_light": 2,
+		"images/stagecurtains": 2,
+		"images/stagefront": 3,
+		"images/stageback": 3
+	},
+	"girlfriend": [
+		400,
+		130
+	],
+	"stageUI": "",
+	"boyfriend": [
+		770,
+		100
+	],
+	"objects": [
+		{
+			"type": "gf"
+		},
+		{
+			"x": 200,
+			"y": -179,
+			"scale": [
+				1950,
+				1700
+			],
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "square"
+		},
+		{
+			"type": "boyfriend"
+		},
+		{
+			"type": "dad"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"defaultZoom": 0.95,
+	"camera_speed": 10,
+	"directory": "week1",
+	"opponent": [
+		1179,
+		107
+	],
+	"camera_opponent": [
+		-150,
+		0
+	],
+	"hide_girlfriend": false
+}

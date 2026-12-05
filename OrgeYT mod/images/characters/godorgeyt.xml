@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="godorgeyt.png">
+<SubTexture name="right0001" x="0" y="924" width="338" height="443" frameX="0" frameY="0" frameWidth="338" frameHeight="443" />
+<SubTexture name="up0001" x="0" y="470" width="318" height="454" frameX="10" frameY="0" frameWidth="318" frameHeight="454" />
+<SubTexture name="right0000" x="983" y="924" width="352" height="441" frameX="0" frameY="0" frameWidth="352" frameHeight="441" />
+<SubTexture name="up0000" x="312" y="0" width="305" height="462" frameX="0" frameY="0" frameWidth="305" frameHeight="462" />
+<SubTexture name="down0001" x="1585" y="0" width="311" height="403" frameX="0" frameY="0" frameWidth="311" frameHeight="403" />
+<SubTexture name="down0000" x="0" y="1367" width="322" height="399" frameX="0" frameY="0" frameWidth="322" frameHeight="399" />
+<SubTexture name="left0001" x="946" y="0" width="344" height="447" frameX="0" frameY="0" frameWidth="344" frameHeight="447" />
+<SubTexture name="left0000" x="318" y="470" width="346" height="449" frameX="0" frameY="0" frameWidth="346" frameHeight="449" />
+<SubTexture name="idle0003" x="1290" y="0" width="295" height="444" frameX="0" frameY="0" frameWidth="295" frameHeight="444" />
+<SubTexture name="idle0002" x="338" y="924" width="307" height="442" frameX="0" frameY="0" frameWidth="307" frameHeight="442" />
+<SubTexture name="idle0001" x="645" y="924" width="338" height="442" frameX="0" frameY="0" frameWidth="338" frameHeight="442" />
+<SubTexture name="idle0000" x="946" y="447" width="292" height="447" frameX="0" frameY="0" frameWidth="292" frameHeight="447" />
+<SubTexture name="hey0001" x="617" y="0" width="329" height="462" frameX="5" frameY="0" frameWidth="329" frameHeight="462" />
+<SubTexture name="hey0000" x="0" y="0" width="312" height="470" frameX="0" frameY="0" frameWidth="312" frameHeight="470" />
+</TextureAtlas>

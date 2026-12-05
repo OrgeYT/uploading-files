@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Free texture packer v0.6.7 http://free-tex-packer.com
+-->
+<TextureAtlas imagePath="spirited_opposition_bf.png" width="4052" height="1163">
+  <SubTexture name="spirited_opposition_bf_left0000" x="0" y="0"  width="587" height="312" frameX="-3" frameY="-112" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0001" x="587" y="0"  width="485" height="330" frameX="-34" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0002" x="1072" y="0"  width="451" height="336" frameX="-46" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0000" x="1523" y="0"  width="512" height="357" frameX="-128" frameY="-87" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0001" x="2035" y="0"  width="511" height="361" frameX="-120" frameY="-81" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0002" x="2546" y="0"  width="478" height="361" frameX="-121" frameY="-74" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0001" x="3024" y="0"  width="531" height="368" frameX="-102" frameY="-104" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0002" x="3555" y="0"  width="497" height="370" frameX="-107" frameY="-99" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0000" x="0" y="312"  width="529" height="376" frameX="-102" frameY="-104" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0004" x="529" y="330"  width="409" height="413" frameX="-116" frameY="-33" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0003" x="938" y="336"  width="420" height="415" frameX="-110" frameY="-32" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0002" x="1358" y="357"  width="446" height="424" frameX="-102" frameY="-29" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0002" x="1804" y="361"  width="426" height="433" frameX="-106" frameY="-15" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0001" x="2230" y="361"  width="520" height="442" frameX="-75" frameY="-15" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0000" x="2750" y="368"  width="532" height="445" frameX="-66" frameY="-12" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0001" x="3282" y="370"  width="435" height="446" frameX="-100" frameY="-12" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0000" x="0" y="688"  width="459" height="475" frameX="-80" frameY="-0" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0003" x="3555" y="0"  width="497" height="370" frameX="-107" frameY="-99" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0004" x="3555" y="0"  width="497" height="370" frameX="-107" frameY="-99" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0005" x="3555" y="0"  width="497" height="370" frameX="-107" frameY="-99" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0006" x="3555" y="0"  width="497" height="370" frameX="-107" frameY="-99" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0007" x="3555" y="0"  width="497" height="370" frameX="-107" frameY="-99" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0008" x="3555" y="0"  width="497" height="370" frameX="-107" frameY="-99" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_down0009" x="3555" y="0"  width="497" height="370" frameX="-107" frameY="-99" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0005" x="529" y="330"  width="409" height="413" frameX="-116" frameY="-33" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0006" x="529" y="330"  width="409" height="413" frameX="-116" frameY="-33" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0007" x="529" y="330"  width="409" height="413" frameX="-116" frameY="-33" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0008" x="529" y="330"  width="409" height="413" frameX="-116" frameY="-33" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0009" x="529" y="330"  width="409" height="413" frameX="-116" frameY="-33" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0010" x="529" y="330"  width="409" height="413" frameX="-116" frameY="-33" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_idle0011" x="529" y="330"  width="409" height="413" frameX="-116" frameY="-33" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0003" x="1072" y="0"  width="451" height="336" frameX="-46" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0004" x="1072" y="0"  width="451" height="336" frameX="-46" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0005" x="1072" y="0"  width="451" height="336" frameX="-46" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0006" x="1072" y="0"  width="451" height="336" frameX="-46" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0007" x="1072" y="0"  width="451" height="336" frameX="-46" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0008" x="1072" y="0"  width="451" height="336" frameX="-46" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_left0009" x="1072" y="0"  width="451" height="336" frameX="-46" frameY="-119" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0003" x="2546" y="0"  width="478" height="361" frameX="-121" frameY="-74" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0004" x="2546" y="0"  width="478" height="361" frameX="-121" frameY="-74" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0005" x="2546" y="0"  width="478" height="361" frameX="-121" frameY="-74" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0006" x="2546" y="0"  width="478" height="361" frameX="-121" frameY="-74" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0007" x="2546" y="0"  width="478" height="361" frameX="-121" frameY="-74" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0008" x="2546" y="0"  width="478" height="361" frameX="-121" frameY="-74" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_right0009" x="2546" y="0"  width="478" height="361" frameX="-121" frameY="-74" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0003" x="1804" y="361"  width="426" height="433" frameX="-106" frameY="-15" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0004" x="1804" y="361"  width="426" height="433" frameX="-106" frameY="-15" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0005" x="1804" y="361"  width="426" height="433" frameX="-106" frameY="-15" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0006" x="1804" y="361"  width="426" height="433" frameX="-106" frameY="-15" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0007" x="1804" y="361"  width="426" height="433" frameX="-106" frameY="-15" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0008" x="1804" y="361"  width="426" height="433" frameX="-106" frameY="-15" frameWidth="640" frameHeight="480"/>
+  <SubTexture name="spirited_opposition_bf_up0009" x="1804" y="361"  width="426" height="433" frameX="-106" frameY="-15" frameWidth="640" frameHeight="480"/>
+</TextureAtlas>

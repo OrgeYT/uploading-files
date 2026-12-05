@@ -1,0 +1,4 @@
+Hides the strums (and their notes) instantly.
+Value 1: unused.
+Value 2: leave empty to hide, or type "show" to bring them back.
+(Hidden strums can still be hit.)

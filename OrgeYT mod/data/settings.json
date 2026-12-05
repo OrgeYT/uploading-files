@@ -1,0 +1,54 @@
+[
+    {
+        "save": "laglessBotplay",
+        "name": "Lagless botplay",
+        "type": "bool",
+        "description": "Botplay without Psych Engine input lag",
+        "value": false
+    },
+    {
+        "save": "UnlimitedPlayback",
+        "name": "Unlimited Playback Speed",
+        "type": "bool",
+        "description": "Turns on or off the unlimited playback rate",
+        "value": false
+    },
+    {
+        "save": "PlaybackSpeed",
+        "name": "Playback Speed",
+        "type": "float",
+        "description": "Song playback speed (works if unlimited is on)",
+        "value": 1
+        "step": 0.10
+        "min": 0
+        "max": 9007199254740992
+    },
+    {
+        "save": "black",
+        "name": "black focus bar",
+        "type": "bool",
+        "description": "lock in mate",
+        "value": false
+    },
+    {
+        "save": "blackosu",
+        "name": "black bar osu mode",
+        "type": "bool",
+        "description": "lock in even more mate",
+        "value": false
+    },
+    {
+        "save": "notecolor",
+        "name": "note colors",
+        "type": "bool",
+        "description": "Makes opponent's note colors their icon color, and the player note colors their icon color",
+        "value": false
+    },
+    {
+        "save": "rating",
+        "name": "ratings",
+        "type": "bool",
+        "description": "shows sick good bad shit under your arrows when you hit a note.",
+        "value": false
+    }
+]

@@ -1,0 +1,89 @@
+{
+	"dialogue_pos": "left",
+	"position": [
+		150,
+		150
+	],
+	"scale": 2,
+	"animations": [
+		{
+			"loop_name": "Normal",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Normal",
+			"anim": "Normal",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "Angry",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Angry",
+			"anim": "Angry",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "Sad",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Sad",
+			"anim": "Sad",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "Confused",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "Confused",
+			"anim": "Confused",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "Happy",
+			"idle_offsets": [
+				17,
+				39
+			],
+			"idle_name": "Happy",
+			"anim": "Happy",
+			"loop_offsets": [
+				18,
+				39
+			]
+		},
+		{
+			"loop_name": "Shocked",
+			"idle_offsets": [
+				-12,
+				10
+			],
+			"idle_name": "Shocked",
+			"anim": "Shocked",
+			"loop_offsets": [
+				-12,
+				10
+			]
+		}
+	],
+	"image": "Grayballdialogue"
+}

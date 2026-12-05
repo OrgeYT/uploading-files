@@ -1,0 +1,3 @@
+rgbShader.r = 0xFFFFFF
+rgbShader.g = 0xFFFFFF
+rgbShader.b = 0x00FFFF

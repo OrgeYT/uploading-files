@@ -1,0 +1,5 @@
+Event name: Zoom
+
+Value 1: Zoom value (number)
+
+Value 2: unused

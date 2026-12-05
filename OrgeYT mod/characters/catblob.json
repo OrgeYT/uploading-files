@@ -1,0 +1,127 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "idle",
+			"loop": false,
+			"name": "catblob idle"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "catblob left"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "catblob down"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "hey",
+			"loop": false,
+			"name": "catblob hey"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "sad",
+			"loop": false,
+			"name": "catblob sad"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "mad",
+			"loop": false,
+			"name": "catblob mad"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+			"fps": 15,
+			"anim": "gg",
+			"loop": false,
+			"name": "catblob gg"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+			"fps": 15,
+			"anim": "ggflip",
+			"loop": false,
+			"name": "catblob ggfliped"
+		},
+		{
+			"offsets": [12, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "catblob missleft"
+		},
+		{
+			"offsets": [0, -19],
+			"indices": [],
+			"fps": 15,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "catblob missdown"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "catblob missup"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "catblob missright"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "singUP",
+			"loop": false,
+			"name": "catblob up"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 15,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "catblob right"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/catblob",
+	"position": [-40, 290],
+	"healthicon": "catblob",
+	"flip_x": false,
+	"healthbar_colors": [255, 253, 233],
+	"camera_position": [-80, 120],
+	"sing_duration": 4,
+	"scale": 1.1,
+	"_editor_isPlayer": false
+}

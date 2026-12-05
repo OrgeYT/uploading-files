@@ -1,0 +1,38 @@
+{
+	"dialogue_pos": "left",
+	"position": [
+		100,
+		70
+	],
+	"no_antialiasing": false,
+	"scale": 1.6,
+	"animations": [
+		{
+			"anim": "talk",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_offsets": [
+				-3,
+				-1
+			],
+			"loop_name": "right",
+			"idle_name": "right0001"
+		},
+		{
+			"loop_name": "up",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "up0001",
+			"anim": "Crazy",
+			"loop_offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "orgedialog"
+}

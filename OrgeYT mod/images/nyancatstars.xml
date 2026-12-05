@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="nyancatstars.png">
+<SubTexture name="stars0000" x="0" y="0" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0001" x="200" y="0" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0002" x="0" y="200" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0003" x="200" y="200" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0004" x="400" y="0" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0005" x="400" y="200" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0006" x="0" y="400" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0007" x="200" y="400" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0008" x="400" y="400" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0009" x="600" y="0" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0010" x="600" y="200" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+<SubTexture name="stars0011" x="600" y="400" width="200" height="200" frameX="0" frameY="0" frameWidth="200" frameHeight="200" />
+</TextureAtlas>

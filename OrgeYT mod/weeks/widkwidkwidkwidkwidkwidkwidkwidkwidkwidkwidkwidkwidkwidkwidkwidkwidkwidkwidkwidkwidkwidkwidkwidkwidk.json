@@ -1,0 +1,27 @@
+{
+	"songs": [
+		[
+			"noobs-song",
+			"noob",
+			[
+				255,
+				215,
+				0
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"difficulties": "hard",
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"storyName": "Your New Weekfweeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+	"weekName": "mppnm[[nmpnnpmpmppnnppmmoptyopopopyopyjt",
+	"hideStoryMode": true,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

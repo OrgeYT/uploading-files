@@ -1,0 +1,95 @@
+{
+	"animations": [
+		{
+			"offsets": [-8, -10],
+			"indices": [0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3],
+			"fps": 20,
+			"anim": "hey",
+			"loop": false,
+			"name": "gooeyreimagined wave"
+		},
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 20,
+			"anim": "idle",
+			"loop": false,
+			"name": "gooeyreimagined idle"
+		},
+		{
+			"offsets": [7, 0],
+			"indices": [0, 1, 2],
+			"fps": 20,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "gooeyreimagined left"
+		},
+		{
+			"offsets": [0, -4],
+			"indices": [0, 1, 2],
+			"fps": 20,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "gooeyreimagined down"
+		},
+		{
+			"offsets": [-12, -2],
+			"indices": [0, 1, 2],
+			"fps": 20,
+			"anim": "singUP",
+			"loop": false,
+			"name": "gooeyreimagined up"
+		},
+		{
+			"offsets": [-3, -5],
+			"indices": [0, 1, 2],
+			"fps": 20,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "gooeyreimagined right"
+		},
+		{
+			"offsets": [-3, 25],
+			"indices": [0, 1, 2],
+			"fps": 20,
+			"anim": "singLEFT-alt",
+			"loop": false,
+			"name": "gooeyreimagined leftalt"
+		},
+		{
+			"offsets": [-30, 0],
+			"indices": [0, 1, 2],
+			"fps": 20,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "gooeyreimagined downalt"
+		},
+		{
+			"offsets": [-17, 18],
+			"indices": [0, 1, 2],
+			"fps": 20,
+			"anim": "singUP-alt",
+			"loop": false,
+			"name": "gooeyreimagined upalt"
+		},
+		{
+			"offsets": [-11, 21],
+			"indices": [0, 1, 2],
+			"fps": 20,
+			"anim": "singRIGHT-alt",
+			"loop": false,
+			"name": "gooeyreimagined rightalt"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/gooeyreimagined",
+	"position": [0, 390],
+	"healthicon": "gooey",
+	"flip_x": true,
+	"healthbar_colors": [128, 240, 203],
+	"camera_position": [190, -230],
+	"sing_duration": 4,
+	"scale": 2,
+	"_editor_isPlayer": true
+}

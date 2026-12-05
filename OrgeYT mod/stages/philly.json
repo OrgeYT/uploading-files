@@ -1,0 +1,143 @@
+{
+	"camera_boyfriend": [
+		0,
+		0
+	],
+	"preload": {
+		"images/philly/train": 3,
+		"images/philly/window": 3,
+		"images/philly/sky": 2,
+		"images/philly/behindTrain": 2,
+		"images/philly/street": 3,
+		"images/philly/city": 3
+	},
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"dad": "pico",
+		"gf": "gf"
+	},
+	"boyfriend": [
+		770,
+		100
+	],
+	"stageUI": "",
+	"girlfriend": [
+		400,
+		130
+	],
+	"defaultZoom": 1.05,
+	"objects": [
+		{
+			"x": -322,
+			"y": -6101,
+			"scale": [
+				10,
+				10
+			],
+			"image": "Heaven",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		},
+		{
+			"x": 437,
+			"y": -5674,
+			"scale": [
+				2,
+				2
+			],
+			"image": "rempe",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite2",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -325,
+			"y": -8307,
+			"scale": [
+				10,
+				10
+			],
+			"image": "Heaven",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite3",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": 462,
+			"y": -7960,
+			"scale": [
+				2,
+				2
+			],
+			"image": "rempe",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite4",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"opponent": [
+		100,
+		100
+	],
+	"directory": "week3",
+	"camera_speed": 1,
+	"hide_girlfriend": false,
+	"camera_opponent": [
+		0,
+		0
+	]
+}

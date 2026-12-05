@@ -1,0 +1,127 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-31, -32],
+			"anim": "idle",
+			"fps": 24,
+			"name": "arrowDOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left confirm",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down confirm",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up confirm",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right confirm",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-31, -33],
+			"anim": "down",
+			"fps": 24,
+			"name": "blue0000",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-28, -30],
+			"anim": "up",
+			"fps": 24,
+			"name": "green0000",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-32, -32],
+			"anim": "left",
+			"fps": 24,
+			"name": "purple0000",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-27, -29],
+			"anim": "right",
+			"fps": 24,
+			"name": "red0000",
+			"indices": []
+		},
+		{
+			"offsets": [-28, -34],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "up press"
+		},
+		{
+			"offsets": [-36, -37],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "right press"
+		},
+		{
+			"offsets": [-31, -37],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "down press"
+		},
+		{
+			"offsets": [-35, -38],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "left press"
+		},
+		{
+			"offsets": [8, 9],
+			"indices": [],
+			"fps": 24,
+			"anim": "hey",
+			"loop": false,
+			"name": "up confirm"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Arrows",
+	"position": [110, 440],
+	"healthicon": "arrows",
+	"flip_x": true,
+	"healthbar_colors": [168, 168, 168],
+	"camera_position": [-110, 120],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

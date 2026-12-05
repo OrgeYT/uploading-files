@@ -1,0 +1,5 @@
+Automatic event.
+First run: turns botplay on and shows "AUTOMATIC (You get a break :3)" in the middle of the screen.
+Run it again: turns botplay back off and hides the text.
+(If botplay was already on before the event, it stays on.)
+Value 1 / Value 2: unused.

@@ -1,0 +1,11 @@
+Moves one side's receptors to the center while hiding the other side.
+
+The centered receptors will slowly move back and forth.
+
+Value 1:
+dad = Show dad receptors in center
+bf = Show bf receptors in center
+(empty) = Reset everything back to normal
+
+Value 2:
+Unused

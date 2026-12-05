@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gooeyreimagined.png">
+<SubTexture name="gooeyreimagined wave0000" x="0" y="0" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined wave0001" x="399" y="0" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined wave0002" x="0" y="399" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined wave0003" x="399" y="399" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined rightalt0002" x="798" y="0" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined rightalt0001" x="798" y="399" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined rightalt0000" x="0" y="798" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined upalt0002" x="399" y="798" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined upalt0001" x="798" y="798" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined upalt0000" x="1197" y="0" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined downalt0002" x="1197" y="399" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined downalt0001" x="1197" y="798" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined downalt0000" x="0" y="1197" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined leftalt0002" x="399" y="1197" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined leftalt0001" x="798" y="1197" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined leftalt0000" x="1197" y="1197" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined right0002" x="1596" y="0" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined right0001" x="1596" y="399" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined right0000" x="1596" y="798" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined down0002" x="1596" y="1197" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined down0001" x="0" y="1596" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined down0000" x="399" y="1596" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined up0002" x="798" y="1596" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined up0001" x="1197" y="1596" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined up0000" x="1596" y="1596" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined left0002" x="1995" y="0" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined left0001" x="1995" y="399" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined left0000" x="1995" y="798" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined idle0005" x="1995" y="1197" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined idle0004" x="1995" y="1197" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined idle0003" x="1995" y="1596" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined idle0002" x="0" y="1995" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined idle0001" x="399" y="1995" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+<SubTexture name="gooeyreimagined idle0000" x="1995" y="1197" width="399" height="399" frameX="0" frameY="0" frameWidth="399" frameHeight="399" />
+</TextureAtlas>

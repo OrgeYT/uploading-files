@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="whitespeakers.png">
+<SubTexture name="left0000" x="1428" y="0" width="718" height="746" frameX="0" frameY="-3" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0001" x="1428" y="0" width="718" height="746" frameX="0" frameY="-3" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0002" x="0" y="1494" width="714" height="735" frameX="-2" frameY="-13" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0003" x="714" y="1494" width="714" height="735" frameX="-2" frameY="-13" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0004" x="2864" y="0" width="714" height="732" frameX="-2" frameY="-16" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0005" x="2864" y="0" width="714" height="732" frameX="-2" frameY="-16" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0006" x="1428" y="748" width="714" height="740" frameX="-2" frameY="-8" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0007" x="1428" y="748" width="714" height="740" frameX="-2" frameY="-8" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0008" x="0" y="748" width="714" height="746" frameX="-2" frameY="-2" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0009" x="0" y="748" width="714" height="746" frameX="-2" frameY="-2" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0010" x="0" y="0" width="714" height="748" frameX="-2" frameY="0" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0011" x="0" y="0" width="714" height="748" frameX="-2" frameY="0" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0012" x="0" y="0" width="714" height="748" frameX="-2" frameY="0" frameWidth="702" frameHeight="733" />
+<SubTexture name="left0013" x="0" y="0" width="714" height="748" frameX="-2" frameY="0" frameWidth="702" frameHeight="733" />
+<SubTexture name="idle0000" x="2146" y="0" width="718" height="739" frameX="0" frameY="-10" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0000" x="2146" y="0" width="718" height="739" frameX="0" frameY="-10" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0001" x="1428" y="1494" width="714" height="735" frameX="-2" frameY="-13" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0002" x="2142" y="1494" width="714" height="735" frameX="-2" frameY="-13" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0003" x="2146" y="739" width="714" height="736" frameX="-2" frameY="-12" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0004" x="2146" y="739" width="714" height="736" frameX="-2" frameY="-12" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0005" x="714" y="748" width="714" height="743" frameX="-2" frameY="-5" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0006" x="714" y="748" width="714" height="743" frameX="-2" frameY="-5" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0007" x="714" y="0" width="714" height="747" frameX="-2" frameY="-1" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0008" x="714" y="0" width="714" height="747" frameX="-2" frameY="-1" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0009" x="0" y="0" width="714" height="748" frameX="-2" frameY="0" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0010" x="0" y="0" width="714" height="748" frameX="-2" frameY="0" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0011" x="0" y="0" width="714" height="748" frameX="-2" frameY="0" frameWidth="702" frameHeight="733" />
+<SubTexture name="right0012" x="0" y="0" width="714" height="748" frameX="-2" frameY="0" frameWidth="702" frameHeight="733" />
+</TextureAtlas>

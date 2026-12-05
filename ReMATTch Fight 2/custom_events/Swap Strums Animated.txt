@@ -1,0 +1,4 @@
+Swaps the opponent's and player's strums with an animation.
+Run it again to swap them back to normal.
+Value 1: animation duration in seconds (default 0.5)
+Value 2: ease (default quadInOut)

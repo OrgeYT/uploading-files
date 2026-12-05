@@ -1,0 +1,100 @@
+{
+	"dialogue": [
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "excited",
+			"text": "hey i wanna rap battle Orge pls"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "sad",
+			"text": "ok but..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "sad",
+			"text": "hes been eating alot of sugar lately..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "just be careful, he might be pretty crazy ;-;"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "Nahhhhhh its ok i can beat him 100%!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgedialog",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "HAII!!!!"
+		},
+		{
+			"sound": "",
+			"speed": 0.1,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "confused",
+			"text": "never mind..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgedialog",
+			"boxState": "normal",
+			"expression": "Crazy",
+			"text": "LETS RAP BATTLE!!!!!!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "pissed",
+			"text": "No"
+		},
+		{
+			"sound": "",
+			"speed": 0.025,
+			"portrait": "orgedialog",
+			"boxState": "angry",
+			"expression": "talk",
+			"text": "COME ON BRO LETS RAP BATTLE COME ON BRO LETS RAP BATTLE COME ON BRO LETS RAP BATTLE COME ON BRO LETS RAP BATTLE"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "shocked",
+			"text": "FINE calm down..."
+		},
+		{
+			"sound": "",
+			"speed": 0.08,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "confused",
+			"text": "please don't spam notes at me..."
+		}
+	]
+}

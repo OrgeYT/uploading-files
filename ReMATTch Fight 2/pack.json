@@ -1,0 +1,9 @@
+{
+	"name": "ReMATTch Fight 2",
+	"description": "Fight 2 of ReMATTch but charted",
+	"restart":false,
+	"runsGlobally": false,
+	"color": [170, 0, 255],
+	"discordRPC": "863222024192262205",
+	"iconFramerate": 10
+}

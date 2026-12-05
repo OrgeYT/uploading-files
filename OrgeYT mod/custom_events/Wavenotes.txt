@@ -1,0 +1,4 @@
+Toggles wavy receptor mode on/off.
+
+Value 1: Unused
+Value 2: Unused

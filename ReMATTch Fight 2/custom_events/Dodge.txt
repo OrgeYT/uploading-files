@@ -1,0 +1,6 @@
+Dodge event.
+First run: shows a dodge icon on screen.
+Second run (while the icon is up): if you did NOT press SPACE in between, you die instantly.
+If you did, the icon goes away and the event can be used again.
+(Botplay dodges automatically.)
+Value 1 / Value 2: unused.

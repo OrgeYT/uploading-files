@@ -1,0 +1,119 @@
+{
+	"camera_boyfriend": [
+		0,
+		50
+	],
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"gf": "gf",
+		"dad": "redblock"
+	},
+	"preload": {
+		"images/stage_light": 2,
+		"images/stagecurtains": 2,
+		"images/stagefront": 3,
+		"images/stageback": 3
+	},
+	"girlfriend": [
+		874,
+		-1
+	],
+	"stageUI": "",
+	"boyfriend": [
+		770,
+		13
+	],
+	"objects": [
+		{
+			"x": -443,
+			"y": -189,
+			"scale": [
+				1,
+				1
+			],
+			"image": "1-3b33fd16",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -586,
+			"y": -82,
+			"scale": [
+				1,
+				1
+			],
+			"image": "Screenshot 2026-02-08 164216",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite2",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -492,
+			"y": -282,
+			"scale": [
+				1,
+				1
+			],
+			"image": "stagecuted",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite3",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "boyfriend"
+		},
+		{
+			"type": "dad"
+		}
+	],
+	"camera_girlfriend": [
+		-50,
+		0
+	],
+	"defaultZoom": 0.9,
+	"camera_speed": 5,
+	"directory": "",
+	"opponent": [
+		23,
+		11
+	],
+	"camera_opponent": [
+		150,
+		0
+	],
+	"hide_girlfriend": false
+}

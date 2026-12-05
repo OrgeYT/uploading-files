@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="gfDanceTitle.png">
+<SubTexture name="gfDance0000" x="0" y="0" width="354" height="446" frameX="-12" frameY="0" frameWidth="364" frameHeight="446" />
+<SubTexture name="gfDance0001" x="354" y="0" width="363" height="446" frameX="-20" frameY="0" frameWidth="383" frameHeight="446" />
+<SubTexture name="gfDance0002" x="0" y="0" width="354" height="446" frameX="-12" frameY="0" frameWidth="364" frameHeight="446" />
+<SubTexture name="gfDance0003" x="717" y="0" width="338" height="446" frameX="0" frameY="0" frameWidth="338" frameHeight="446" />
+</TextureAtlas>

@@ -1,0 +1,7 @@
+texture = "custom_notes/spam_note_assets"
+hitCausesMiss = false
+ignoreNote = false
+lowPriority = false
+noteSplashData.texture = ""
+rgbShader.enabled = false
+

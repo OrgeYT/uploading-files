@@ -1,0 +1,108 @@
+{
+	"dialogue": [
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "*wakes up* ugh... what time is it?"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "*11:00*"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "11:00? theres 5 mins left untill i gotta host my new song!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "*gets ready and sprints outside*"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "*bumps into bf*"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "ouch"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "pissed",
+			"text": "hey do u wanna rap battle?"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "nuh uh im in a hurry"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "move aside"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "nah lets rap battle"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "bro pls no"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "now!!!!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "fine"
+		}
+	]
+}

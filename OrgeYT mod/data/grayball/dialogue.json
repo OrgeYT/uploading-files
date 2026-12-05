@@ -1,0 +1,300 @@
+{
+	"dialogue": [
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "confused",
+			"text": "Ugh... my head..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "Actually where tf am i"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Angry",
+			"text": "Stop the cap buddy your in my world"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "excited",
+			"text": "Oh cool"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "WaNnA rAp?"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Confused",
+			"text": "What"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Sad",
+			"text": "I'd rather just relax"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Happy",
+			"text": "Plus, it restores your engergdy-"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Confused",
+			"text": "engery- engirdy- en-"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "ITS energy OK????"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Normal",
+			"text": "Ok thank you"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "excited",
+			"text": "anyways wanna rap"
+		},
+		{
+			"sound": "",
+			"speed": 0.4,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "no."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "angry",
+			"text": "but thats breaking the fnf rules"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Angry",
+			"text": "excuse me?"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Angry",
+			"text": "how did you get here"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "didn't ask"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "lemme lag the game real quick"
+		},
+		{
+			"sound": "",
+			"speed": 0.002,
+			"portrait": "orgeytdialog",
+			"boxState": "angry",
+			"expression": "god",
+			"text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAAA"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Angry",
+			"text": "thats not lagging the game thats Gigasuprahyperepi cmegaultimamaximasonicextrafasthypervelocityonicia Master if it was worse."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "i agree"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "happy",
+			"text": "yo thanks for watching that video grayball!"
+		},
+		{
+			"sound": "",
+			"speed": 0.125,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Sad",
+			"text": "its worse than watching it."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "Ok can we just start the song the dialogue.json is already 20 messages+"
+		},
+		{
+			"sound": "",
+			"speed": 0.01,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "shocked",
+			"text": "do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it do it "
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "shut up bro calm down i will start the song"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "coolswag"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "coolswag"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "coolswag"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Angry",
+			"text": "bro wtf get out of here"
+		},
+		{
+			"sound": "",
+			"speed": 0.37,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "angry",
+			"text": "no."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "BRO THE DIALOGUE IS 32 MESSAGES LONG NOW"
+		},
+		{
+			"sound": "",
+			"speed": 0.145,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "s t a r t t h e s o n g"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Angry",
+			"text": "erm its actually 37"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "Happy",
+			"text": "loser"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "ok lets just start the song now"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "grayballdialogue",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "ik"
+		}
+	]
+}

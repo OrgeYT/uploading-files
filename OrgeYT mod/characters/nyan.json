@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 12,
+			"anim": "idle",
+			"loop": true,
+			"name": "nyan idle"
+		},
+		{
+			"offsets": [25, 9],
+			"indices": [],
+			"fps": 12,
+			"anim": "singUP",
+			"loop": false,
+			"name": "nyan up"
+		},
+		{
+			"offsets": [9, 3],
+			"indices": [],
+			"fps": 12,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "nyan left"
+		},
+		{
+			"offsets": [-2, 12],
+			"indices": [],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "nyan right"
+		},
+		{
+			"offsets": [-19, -9],
+			"indices": [],
+			"fps": 12,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "nyan down"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/nyan",
+	"position": [0, 350],
+	"healthicon": "nyan",
+	"flip_x": false,
+	"healthbar_colors": [156, 156, 156],
+	"camera_position": [25, 0],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

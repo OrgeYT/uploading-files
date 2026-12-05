@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Cat.png">
+<SubTexture name="happy meow0002" x="0" y="0" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="happy meow0001" x="649" y="0" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="happy meow0000" x="0" y="633" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="angry0002" x="649" y="633" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="angry0001" x="1298" y="0" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="angry0000" x="1298" y="633" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="stand0000" x="0" y="1266" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="meow0002" x="649" y="1266" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="meow0001" x="1298" y="1266" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+<SubTexture name="meow0000" x="1947" y="0" width="649" height="633" frameX="0" frameY="0" frameWidth="649" frameHeight="633" />
+</TextureAtlas>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Hockey.png">
+<SubTexture name="hey0000" x="873" y="0" width="293" height="460" frameX="0" frameY="0" frameWidth="293" frameHeight="460" />
+<SubTexture name="hey0001" x="584" y="0" width="289" height="547" frameX="0" frameY="50" frameWidth="289" frameHeight="547" />
+<SubTexture name="left0000" x="1649" y="0" width="582" height="404" frameX="0" frameY="0" frameWidth="582" frameHeight="404" />
+<SubTexture name="left0001" x="968" y="960" width="592" height="404" frameX="0" frameY="0" frameWidth="592" frameHeight="404" />
+<SubTexture name="up0000" x="292" y="0" width="292" height="547" frameX="0" frameY="0" frameWidth="292" frameHeight="547" />
+<SubTexture name="down0000" x="1649" y="404" width="331" height="371" frameX="0" frameY="0" frameWidth="331" frameHeight="371" />
+<SubTexture name="up0001" x="0" y="0" width="292" height="547" frameX="0" frameY="0" frameWidth="292" frameHeight="547" />
+<SubTexture name="down0001" x="1649" y="775" width="331" height="357" frameX="0" frameY="0" frameWidth="331" frameHeight="357" />
+<SubTexture name="right0000" x="389" y="547" width="381" height="412" frameX="0" frameY="0" frameWidth="381" frameHeight="412" />
+<SubTexture name="right0001" x="0" y="547" width="389" height="413" frameX="0" frameY="0" frameWidth="389" frameHeight="413" />
+<SubTexture name="idle0000" x="483" y="960" width="485" height="409" frameX="0" frameY="0" frameWidth="485" frameHeight="409" />
+<SubTexture name="idle0001" x="0" y="960" width="483" height="410" frameX="0" frameY="0" frameWidth="483" frameHeight="410" />
+<SubTexture name="idle0002" x="1166" y="410" width="483" height="410" frameX="0" frameY="0" frameWidth="483" frameHeight="410" />
+<SubTexture name="idle0003" x="1166" y="0" width="483" height="410" frameX="0" frameY="0" frameWidth="483" frameHeight="410" />
+</TextureAtlas>

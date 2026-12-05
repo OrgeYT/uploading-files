@@ -1,0 +1,64 @@
+{
+	"dialogue_pos": "left",
+	"position": [
+		240,
+		170
+	],
+	"no_antialiasing": false,
+	"scale": 2.5,
+	"animations": [
+		{
+			"anim": "talk",
+			"loop_offsets": [
+				-9,
+				-14
+			],
+			"idle_offsets": [
+				-1,
+				-12
+			],
+			"loop_name": "singRIGHT",
+			"idle_name": "idle dance0000"
+		},
+		{
+			"loop_name": "singDOWN",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "singDOWN0000",
+			"anim": "down",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "singLEFT",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "singLEFT0000",
+			"anim": "left",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "singUP",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "singUP0000",
+			"anim": "up",
+			"loop_offsets": [
+				0,
+				26
+			]
+		}
+	],
+	"image": "orgeytd"
+}

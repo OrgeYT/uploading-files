@@ -1,0 +1,140 @@
+{
+	"dialogue": [
+		{
+			"expression": "talk",
+			"text": "...?",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.225,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "confused",
+			"text": "uhm hi i guess",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "talk",
+			"text": "you used debug mode didn't you?",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "shocked",
+			"text": "N- No i swear!!",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "talk",
+			"text": "stop lying, YOU DID USE DEBUG MODE",
+			"boxState": "angry",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "confused",
+			"text": "Well FINE i did use debug mode, happy now?",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "talk",
+			"text": "you are not supposed to be here.",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "confused",
+			"text": "Wh- What do you mean?",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "talk",
+			"text": "I'll make you regret doing this",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "talk",
+			"text": "but the ONLY thing i can do is play a charted ultrabox song and use lua scripts.",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "talk",
+			"text": "... Well lua has \"runhaxecode()\" so i could use that.",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "confused",
+			"text": "what are you talking about?",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "talk",
+			"text": "shut it, you know NOTHING",
+			"boxState": "angry",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "talk",
+			"text": "{End of dialogue}",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bfother"
+		},
+		{
+			"expression": "confused",
+			"text": "Eh???",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "Warning, this song contains alot of modchart, LIKE ALOT."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "I suggest unfullscreening the game."
+		}
+	]
+}

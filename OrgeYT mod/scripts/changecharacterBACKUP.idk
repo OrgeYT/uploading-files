@@ -1,0 +1,208 @@
+--===========================================--
+--  Character Switcher Menu (Press 9)
+--  Scripted by: OrgeYT 😎
+--===========================================--
+
+local menuActive = false
+local selectedIndex = 1
+local characters = {
+    'default', 'Gooey14-player', 'bfnormal', 'bfneon', 'hockey',
+    'orgeytnewplayer', 'scratchbf', 'haxeplayer', 'kevin-remakeplayable', 'blacklight', 'antbf', 'robloxianbf', 'catto-boi', 'kaktusplayable', 'meowl', 'gooeyreimagined', 'noobguy', 'furrytwo-player', 'mungus-parasite-player', 'retrobf', 'lowqualitybf', 'cube'
+}
+local defaultChar = ''
+
+-- Credits
+local credits = {
+    default = "Default character",
+    ["Gooey14-player"] = "Made by LeGooey on YouTube",
+    bfnormal = "Made by Ninjamuffin99",
+    bfneon = "Made by OrgeYT",
+    hockey = "Made by OrgeYT",
+    orgeytnewplayer = "Made by OrgeYT",
+    scratchbf = "Made by OrgeYT",
+    haxeplayer = "Made by OrgeYT",
+    ["kevin-remakeplayable"] = "Made by Losi",
+    blacklight = "Spritesheet by OrgeYT Character by Dreamz",
+    antbf = "Made by OrgeYT",
+    robloxianbf = "Made by OrgeYT",
+    ["catto-boi"] = "Sprites made by iguessimok Ported to psych engine by OrgeYT",
+    kaktusplayable = "Yeah",
+    meowl = "Sprites by Tom Fulp Ported to psych engine by OrgeYT",
+    gooeyreimagined = "assets by LeGooey Poses by OrgeYT",
+    noobguy = "robloxian noob wow",
+    ["furrytwo-player"] = "Sprites are from the mod BFDI 26. BFDI 26 was made by the 26 TEAM",
+    ["mungus-parasite-player"] = "From VS Impostor Legacy",
+    retrobf = "retro filters applied by OrgeYT",
+    lowqualitybf = "reposed by OrgeYT",
+    ["`cube"] = "made by OrgeYT"
+}
+
+local canUseMenu = false -- Lock menu until countdown ends
+
+function onCreatePost()
+    defaultChar = getProperty('boyfriend.curCharacter')
+
+    -- Dim background (behind GUI)
+    makeLuaSprite('dimBG', nil, 0, 0)
+    makeGraphic('dimBG', screenWidth, screenHeight, '000000')
+    setProperty('dimBG.alpha', 0.5)
+    setObjectCamera('dimBG', 'other')
+    setProperty('dimBG.visible', false)
+    addLuaSprite('dimBG', false)
+
+    -- Character label
+    makeLuaText('charLabel', 'Character: ' .. characters[selectedIndex], 400, 0, 250)
+    setTextSize('charLabel', 30)
+    setTextAlignment('charLabel', 'center')
+    setObjectCamera('charLabel', 'other')
+    screenCenter('charLabel', 'X')
+    setProperty('charLabel.visible', false)
+    addLuaText('charLabel')
+
+    -- Credits text
+    makeLuaText('creditText', 'Credit: ' .. credits[characters[selectedIndex]], 800, 0, 300)
+    setTextSize('creditText', 22)
+    setTextAlignment('creditText', 'center')
+    setObjectCamera('creditText', 'other')
+    screenCenter('creditText', 'X')
+    setProperty('creditText.visible', false)
+    addLuaText('creditText')
+
+    -- Left arrow text
+    makeLuaText('arrowLeft', '<', 0, getProperty('charLabel.x') - 80, 250)
+    setTextSize('arrowLeft', 50)
+    setTextAlignment('arrowLeft', 'center')
+    setObjectCamera('arrowLeft', 'other')
+    setProperty('arrowLeft.visible', false)
+    addLuaText('arrowLeft')
+
+    -- Right arrow text
+    makeLuaText('arrowRight', '>', 0, getProperty('charLabel.x') + 430, 250)
+    setTextSize('arrowRight', 50)
+    setTextAlignment('arrowRight', 'center')
+    setObjectCamera('arrowRight', 'other')
+    setProperty('arrowRight.visible', false)
+    addLuaText('arrowRight')
+end
+
+-- Countdown: unlock menu at the last tick
+function onCountdownTick(counter)
+    if counter == 3 then
+        canUseMenu = true
+        
+        -- Print main message first
+        debugPrint("Press 9 bud.")
+        
+        -- Then print 10 dots
+        for i = 1, 10 do
+            debugPrint(".")
+        end
+    end
+end
+
+function onUpdatePost(elapsed)
+    -- Only allow opening if countdown is finished
+    if keyboardJustPressed('NINE') and canUseMenu then
+        if not menuActive then
+            openCharacterMenu()
+        else
+            closeCharacterMenu()
+        end
+    end
+
+    if menuActive then
+        local mx = getMouseX('other')
+        local my = getMouseY('other')
+
+        -- Mouse click navigation
+        if mouseClicked('left') then
+            -- Right arrow click
+            if mx > getProperty('arrowRight.x') and mx < getProperty('arrowRight.x') + 50 and my > 250 and my < 300 then
+                selectedIndex = selectedIndex + 1
+                if selectedIndex > #characters then selectedIndex = 1 end
+                updateSelection()
+                playSound('confirmMenu')
+            -- Left arrow click
+            elseif mx > getProperty('arrowLeft.x') and mx < getProperty('arrowLeft.x') + 50 and my > 250 and my < 300 then
+                selectedIndex = selectedIndex - 1
+                if selectedIndex < 1 then selectedIndex = #characters end
+                updateSelection()
+                playSound('confirmMenu')
+            end
+        end
+
+        -- Keyboard arrow navigation
+        if keyboardJustPressed('LEFT') then
+            selectedIndex = selectedIndex - 1
+            if selectedIndex < 1 then selectedIndex = #characters end
+            updateSelection()
+            playSound('confirmMenu')
+        elseif keyboardJustPressed('RIGHT') then
+            selectedIndex = selectedIndex + 1
+            if selectedIndex > #characters then selectedIndex = 1 end
+            updateSelection()
+            playSound('confirmMenu')
+        end
+    end
+end
+
+-- Disable default pause while menu active
+function onPause()
+    if menuActive then return Function_Stop end
+    return Function_Continue
+end
+
+function openCharacterMenu()
+    menuActive = true
+
+    runHaxeCode([[
+        game.paused = true;
+        FlxG.sound.music?.pause();
+        game.vocals?.pause();
+        if (game.opponentVocals != null) game.opponentVocals.pause();
+        game.boyfriend.stunned = true;
+        game.dad.stunned = true;
+        game.gf.stunned = true;
+        FlxG.mouse.visible = true;
+    ]])
+
+    setProperty('dimBG.visible', true)
+    setProperty('charLabel.visible', true)
+    setProperty('arrowLeft.visible', true)
+    setProperty('arrowRight.visible', true)
+    setProperty('creditText.visible', true)
+end
+
+function closeCharacterMenu()
+    menuActive = false
+
+    runHaxeCode([[
+        game.paused = false;
+        FlxG.sound.music?.play();
+        game.vocals?.play();
+        if (game.opponentVocals != null) game.opponentVocals.play();
+        game.boyfriend.stunned = false;
+        game.dad.stunned = false;
+        game.gf.stunned = false;
+        FlxG.mouse.visible = false;
+    ]])
+
+    setProperty('dimBG.visible', false)
+    setProperty('charLabel.visible', false)
+    setProperty('arrowLeft.visible', false)
+    setProperty('arrowRight.visible', false)
+    setProperty('creditText.visible', false)
+
+    -- Apply chosen character
+    local chosen = characters[selectedIndex]
+    if chosen == 'default' then
+        triggerEvent('Change Character', 'bf', defaultChar)
+    else
+        triggerEvent('Change Character', 'bf', chosen)
+    end
+end
+
+function updateSelection()
+    setTextString('charLabel', 'Character: ' .. characters[selectedIndex])
+    setTextString('creditText', 'Credit: ' .. credits[characters[selectedIndex]])
+end

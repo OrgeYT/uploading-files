@@ -1,0 +1,75 @@
+{
+	"camera_boyfriend": [
+		0,
+		50
+	],
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"gf": "gf",
+		"dad": "Grayballremaster"
+	},
+	"preload": {
+		"images/stage_light": 2,
+		"images/stagecurtains": 2,
+		"images/stagefront": 3,
+		"images/stageback": 3
+	},
+	"girlfriend": [
+		400,
+		130
+	],
+	"stageUI": "",
+	"boyfriend": [
+		842,
+		105
+	],
+	"objects": [
+		{
+			"x": -703,
+			"y": -282,
+			"scale": [
+				3.25,
+				3.25
+			],
+			"image": "grayballstage",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		100
+	],
+	"defaultZoom": 0.85,
+	"camera_speed": 1,
+	"directory": "",
+	"opponent": [
+		170,
+		89
+	],
+	"camera_opponent": [
+		0,
+		50
+	],
+	"hide_girlfriend": false
+}

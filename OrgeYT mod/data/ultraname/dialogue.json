@@ -1,0 +1,124 @@
+{
+	"dialogue": [
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "finally... i made it to my concert..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "hi everyone!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "happy",
+			"text": "yooo its longname!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "beep"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "wh- how did you get here??"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "i followed you"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "also gf is at home"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "ok... anyways why are you here"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "i wanna rap battle"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "redblock",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "me too!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "ok bro-"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "pls rap battle"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "redblock",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "yeah i wanna rap battle plsplsplsplsplsplsplsplsplspls"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "fine i will..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "longname",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "but this time im using my full talent."
+		}
+	]
+}

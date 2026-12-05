@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Menu_orgeytnew.png">
+<SubTexture name="Menu_orgeyt idle0000" x="0" y="0" width="292" height="446" frameX="0" frameY="0" frameWidth="292" frameHeight="446" />
+<SubTexture name="Menu_orgeyt idle0001" x="0" y="446" width="307" height="441" frameX="0" frameY="0" frameWidth="307" frameHeight="441" />
+<SubTexture name="Menu_orgeyt idle0002" x="584" y="0" width="338" height="442" frameX="0" frameY="0" frameWidth="338" frameHeight="442" />
+<SubTexture name="Menu_orgeyt idle0003" x="292" y="0" width="292" height="446" frameX="0" frameY="0" frameWidth="292" frameHeight="446" />
+</TextureAtlas>

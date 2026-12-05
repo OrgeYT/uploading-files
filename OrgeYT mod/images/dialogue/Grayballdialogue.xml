@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Grayballdialogue.png">
+<SubTexture name="Angry0000" x="486" y="0" width="288" height="270" frameX="0" frameY="0" frameWidth="268" frameHeight="250" />
+<SubTexture name="Sad0000" x="254" y="294" width="219" height="264" frameX="0" frameY="0" frameWidth="199" frameHeight="244" />
+<SubTexture name="Shocked0000" x="278" y="0" width="208" height="274" frameX="0" frameY="0" frameWidth="188" frameHeight="254" />
+<SubTexture name="Happy0000" x="0" y="0" width="278" height="294" frameX="0" frameY="0" frameWidth="258" frameHeight="274" />
+<SubTexture name="Confused0000" x="473" y="294" width="253" height="264" frameX="0" frameY="0" frameWidth="233" frameHeight="244" />
+<SubTexture name="Normal0000" x="0" y="294" width="254" height="270" frameX="0" frameY="0" frameWidth="234" frameHeight="250" />
+</TextureAtlas>

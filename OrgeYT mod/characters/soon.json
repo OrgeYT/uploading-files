@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Soon idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [31, 0],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Soon left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 25],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Soon up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, -51],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Soon down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-43, 0],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Soon right",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Soon",
+	"position": [50, 430],
+	"healthicon": "face",
+	"flip_x": false,
+	"healthbar_colors": [255, 0, 240],
+	"camera_position": [100, -130],
+	"sing_duration": 4,
+	"scale": 1.5,
+	"_editor_isPlayer": true
+}

@@ -1,0 +1,9 @@
+{
+	"idle_anim": "Menu_orgeyt idle",
+	"image": "Menu_orgeytnew",
+	"position": [41, 32],
+	"flipX": false,
+	"antialiasing": true,
+	"scale": 0.9,
+	"confirm_anim": "Menu_orgeyt idle"
+}

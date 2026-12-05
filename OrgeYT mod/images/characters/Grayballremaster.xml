@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Grayballremaster.png">
+<SubTexture name="Grayballremaster Right0001" x="808" y="0" width="287" height="241" frameX="0" frameY="0" frameWidth="287" frameHeight="241" />
+<SubTexture name="Grayballremaster Right0000" x="0" y="517" width="293" height="245" frameX="0" frameY="0" frameWidth="293" frameHeight="245" />
+<SubTexture name="Grayballremaster Down0001" x="808" y="482" width="286" height="234" frameX="0" frameY="0" frameWidth="286" frameHeight="234" />
+<SubTexture name="Grayballremaster Down0000" x="0" y="762" width="287" height="231" frameX="0" frameY="0" frameWidth="287" frameHeight="231" />
+<SubTexture name="Grayballremaster Up0001" x="268" y="0" width="269" height="262" frameX="0" frameY="0" frameWidth="269" frameHeight="262" />
+<SubTexture name="Grayballremaster Up0000" x="0" y="0" width="268" height="266" frameX="0" frameY="0" frameWidth="268" frameHeight="266" />
+<SubTexture name="Grayballremaster Left0001" x="537" y="0" width="271" height="249" frameX="0" frameY="0" frameWidth="271" frameHeight="249" />
+<SubTexture name="Grayballremaster Left0000" x="0" y="266" width="274" height="251" frameX="0" frameY="0" frameWidth="274" frameHeight="251" />
+<SubTexture name="Grayballremaster Idle0003" x="274" y="266" width="260" height="251" frameX="0" frameY="0" frameWidth="260" frameHeight="251" />
+<SubTexture name="Grayballremaster Idle0002" x="537" y="249" width="265" height="248" frameX="0" frameY="0" frameWidth="265" frameHeight="248" />
+<SubTexture name="Grayballremaster Idle0001" x="293" y="517" width="270" height="245" frameX="0" frameY="0" frameWidth="270" frameHeight="245" />
+<SubTexture name="Grayballremaster Idle0000" x="808" y="241" width="274" height="241" frameX="0" frameY="0" frameWidth="274" frameHeight="241" />
+</TextureAtlas>

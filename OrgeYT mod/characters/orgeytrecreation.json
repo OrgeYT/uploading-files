@@ -1,0 +1,95 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [11, 1],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": [0, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": [0, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [-7, -8],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": [0, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [-39, 0],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": [0, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [64, 0],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "leftgod",
+			"indices": [0, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [-4, -27],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "downgod",
+			"indices": [0, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 32],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "upgod",
+			"indices": [0, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [-1, 0],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "rightgod",
+			"indices": [0, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": [0, 1, 2, 3]
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "idle-alt",
+			"fps": 15,
+			"name": "idlegod",
+			"indices": [0, 1, 2, 3]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/orgeytrecreation",
+	"position": [-110, 160],
+	"healthicon": "orgeytnew",
+	"flip_x": false,
+	"healthbar_colors": [255, 203, 130],
+	"camera_position": [-150, -160],
+	"sing_duration": 4,
+	"scale": 1.4,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,23 @@
+{
+	"animations": [
+		{
+			"offsets": [136, 140],
+			"indices": [],
+			"fps": 12,
+			"anim": "idle",
+			"loop": true,
+			"name": "spooky dance idle"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/pineapple_old",
+	"position": [0, 200],
+	"healthicon": "pineapple-old",
+	"flip_x": false,
+	"healthbar_colors": [0, 0, 0],
+	"camera_position": [0, 0],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="cattoboidialog.png">
+<SubTexture name="cat0000" x="802" y="0" width="363" height="381" frameX="0" frameY="0" frameWidth="363" frameHeight="381" />
+<SubTexture name="sad0000" x="0" y="428" width="350" height="381" frameX="0" frameY="0" frameWidth="350" frameHeight="381" />
+<SubTexture name="happy0000" x="350" y="428" width="335" height="381" frameX="0" frameY="0" frameWidth="335" frameHeight="381" />
+<SubTexture name="shy0000" x="685" y="428" width="355" height="381" frameX="0" frameY="0" frameWidth="355" frameHeight="381" />
+<SubTexture name="jump0000" x="406" y="0" width="396" height="402" frameX="0" frameY="0" frameWidth="396" frameHeight="402" />
+<SubTexture name="hurt lay0000" x="370" y="809" width="454" height="293" frameX="0" frameY="0" frameWidth="454" frameHeight="293" />
+<SubTexture name="hurt0000" x="0" y="0" width="406" height="428" frameX="0" frameY="0" frameWidth="406" frameHeight="428" />
+<SubTexture name="mad0000" x="1165" y="0" width="347" height="381" frameX="0" frameY="0" frameWidth="347" frameHeight="381" />
+<SubTexture name="shocked0000" x="1165" y="381" width="309" height="381" frameX="0" frameY="0" frameWidth="309" frameHeight="381" />
+<SubTexture name="normal0000" x="0" y="809" width="370" height="381" frameX="0" frameY="0" frameWidth="370" frameHeight="381" />
+</TextureAtlas>

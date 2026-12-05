@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="HeV BF dialogue.png">
+	<!-- Created with Adobe Animate version 21.0.5.40714 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="confident talk instance 10000" x="0" y="0" width="337" height="332" frameX="-279" frameY="-55" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10001" x="337" y="0" width="426" height="305" frameX="-287" frameY="-45" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10002" x="763" y="0" width="431" height="320" frameX="-298" frameY="-36" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10003" x="763" y="0" width="431" height="320" frameX="-298" frameY="-36" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10004" x="1194" y="0" width="434" height="325" frameX="-301" frameY="-29" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10005" x="1194" y="0" width="434" height="325" frameX="-301" frameY="-29" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10006" x="1628" y="0" width="436" height="331" frameX="-299" frameY="-24" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10007" x="1628" y="0" width="436" height="331" frameX="-299" frameY="-24" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10008" x="2064" y="0" width="458" height="337" frameX="-169" frameY="-23" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10009" x="2522" y="0" width="555" height="363" frameX="0" frameY="0" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10010" x="2522" y="0" width="555" height="363" frameX="0" frameY="0" frameWidth="735" frameHeight="387"/>
+	<SubTexture name="confident talk instance 10011" x="0" y="363" width="501" height="357" frameX="-55" frameY="-4" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10012" x="0" y="363" width="501" height="357" frameX="-55" frameY="-4" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10013" x="501" y="363" width="492" height="357" frameX="-64" frameY="-7" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10014" x="501" y="363" width="492" height="357" frameX="-64" frameY="-7" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10015" x="993" y="363" width="484" height="354" frameX="-73" frameY="-10" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10016" x="993" y="363" width="484" height="354" frameX="-73" frameY="-10" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10017" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10018" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10019" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10020" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10021" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10022" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk instance 10023" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10000" x="3077" y="0" width="555" height="363" frameX="0" frameY="0" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10001" x="3077" y="0" width="555" height="363" frameX="0" frameY="0" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10002" x="0" y="363" width="501" height="357" frameX="-55" frameY="-4" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10003" x="0" y="363" width="501" height="357" frameX="-55" frameY="-4" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10004" x="501" y="363" width="492" height="357" frameX="-64" frameY="-7" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10005" x="501" y="363" width="492" height="357" frameX="-64" frameY="-7" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10006" x="993" y="363" width="484" height="354" frameX="-72" frameY="-10" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10007" x="993" y="363" width="484" height="354" frameX="-72" frameY="-10" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10008" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="confident talk loop instance 10009" x="1477" y="363" width="481" height="353" frameX="-72" frameY="-12" frameWidth="556" frameHeight="365"/>
+	<SubTexture name="duh talk instance 10000" x="1958" y="363" width="345" height="372" frameX="-72" frameY="-54" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10001" x="1958" y="363" width="345" height="372" frameX="-72" frameY="-54" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10002" x="2303" y="363" width="335" height="386" frameX="-52" frameY="-39" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10003" x="2303" y="363" width="335" height="386" frameX="-52" frameY="-39" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10004" x="2638" y="363" width="328" height="414" frameX="-48" frameY="0" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10005" x="2638" y="363" width="328" height="414" frameX="-48" frameY="0" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10006" x="2638" y="363" width="328" height="414" frameX="-48" frameY="0" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10007" x="2966" y="363" width="325" height="413" frameX="-43" frameY="-2" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10008" x="2966" y="363" width="325" height="413" frameX="-43" frameY="-2" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10009" x="2966" y="363" width="325" height="413" frameX="-43" frameY="-2" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10010" x="3291" y="363" width="402" height="397" frameX="0" frameY="-30" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10011" x="0" y="777" width="407" height="429" frameX="-6" frameY="-9" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10012" x="0" y="777" width="407" height="429" frameX="-6" frameY="-9" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10013" x="407" y="777" width="409" height="407" frameX="-4" frameY="-16" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10014" x="407" y="777" width="409" height="407" frameX="-4" frameY="-16" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10015" x="816" y="777" width="401" height="392" frameX="-9" frameY="-23" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10016" x="816" y="777" width="401" height="392" frameX="-9" frameY="-23" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10017" x="1217" y="777" width="409" height="387" frameX="-8" frameY="-29" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10018" x="1217" y="777" width="409" height="387" frameX="-8" frameY="-29" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10019" x="1626" y="777" width="409" height="387" frameX="-10" frameY="-27" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10020" x="1626" y="777" width="409" height="387" frameX="-10" frameY="-27" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10021" x="1626" y="777" width="409" height="387" frameX="-10" frameY="-27" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10022" x="1626" y="777" width="409" height="387" frameX="-10" frameY="-27" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk instance 10023" x="1626" y="777" width="409" height="387" frameX="-10" frameY="-27" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk loop instance 10000" x="2035" y="777" width="406" height="429" frameX="-2" frameY="0" frameWidth="415" frameHeight="429"/>
+	<SubTexture name="duh talk loop instance 10001" x="2035" y="777" width="406" height="429" frameX="-2" frameY="0" frameWidth="415" frameHeight="429"/>
+	<SubTexture name="duh talk loop instance 10002" x="2441" y="777" width="408" height="406" frameX="0" frameY="-7" frameWidth="415" frameHeight="429"/>
+	<SubTexture name="duh talk loop instance 10003" x="2441" y="777" width="408" height="406" frameX="0" frameY="-7" frameWidth="415" frameHeight="429"/>
+	<SubTexture name="duh talk loop instance 10004" x="816" y="777" width="401" height="392" frameX="-4" frameY="-13" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk loop instance 10005" x="816" y="777" width="401" height="392" frameX="-4" frameY="-13" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk loop instance 10006" x="1217" y="777" width="409" height="387" frameX="-4" frameY="-20" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk loop instance 10007" x="1217" y="777" width="409" height="387" frameX="-4" frameY="-20" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk loop instance 10008" x="1626" y="777" width="409" height="387" frameX="-5" frameY="-17" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="duh talk loop instance 10009" x="1626" y="777" width="409" height="387" frameX="-5" frameY="-17" frameWidth="419" frameHeight="438"/>
+	<SubTexture name="neutral talk instance 10000" x="2849" y="777" width="267" height="425" frameX="-54" frameY="-6" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10001" x="2849" y="777" width="267" height="425" frameX="-54" frameY="-6" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10002" x="3116" y="777" width="329" height="422" frameX="-3" frameY="0" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10003" x="3116" y="777" width="329" height="422" frameX="-3" frameY="0" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10004" x="3445" y="777" width="336" height="395" frameX="0" frameY="-23" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10005" x="3445" y="777" width="336" height="395" frameX="0" frameY="-23" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10006" x="0" y="1206" width="333" height="387" frameX="-7" frameY="-31" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10007" x="0" y="1206" width="333" height="387" frameX="-7" frameY="-31" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10008" x="333" y="1206" width="323" height="374" frameX="-17" frameY="-40" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="neutral talk instance 10009" x="333" y="1206" width="323" height="374" frameX="-17" frameY="-40" frameWidth="340" frameHeight="431"/>
+	<SubTexture name="scared instance 10000" x="656" y="1206" width="328" height="425" frameX="-16" frameY="-25" frameWidth="382" frameHeight="455"/>
+	<SubTexture name="scared instance 10001" x="984" y="1206" width="357" height="452" frameX="-25" frameY="0" frameWidth="382" frameHeight="455"/>
+	<SubTexture name="scared instance 10002" x="1341" y="1206" width="324" height="415" frameX="0" frameY="-28" frameWidth="382" frameHeight="455"/>
+	<SubTexture name="scared instance 10003" x="1665" y="1206" width="318" height="419" frameX="-23" frameY="-36" frameWidth="382" frameHeight="455"/>
+	<SubTexture name="uncomfortable talk instance 10000" x="1983" y="1206" width="406" height="307" frameX="-100" frameY="-91" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10001" x="2389" y="1206" width="369" height="293" frameX="-86" frameY="-105" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10002" x="2758" y="1206" width="541" height="293" frameX="0" frameY="-105" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10003" x="3299" y="1206" width="400" height="287" frameX="-112" frameY="-111" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10004" x="3699" y="1206" width="367" height="396" frameX="-139" frameY="-2" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10005" x="3699" y="1206" width="367" height="396" frameX="-139" frameY="-2" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10006" x="0" y="1658" width="416" height="398" frameX="-97" frameY="0" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10007" x="416" y="1658" width="373" height="342" frameX="-84" frameY="-56" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10008" x="416" y="1658" width="373" height="342" frameX="-84" frameY="-56" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10009" x="789" y="1658" width="372" height="334" frameX="-88" frameY="-64" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10010" x="789" y="1658" width="372" height="334" frameX="-88" frameY="-64" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10011" x="1161" y="1658" width="370" height="327" frameX="-94" frameY="-71" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10012" x="1161" y="1658" width="370" height="327" frameX="-94" frameY="-71" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10013" x="1531" y="1658" width="367" height="326" frameX="-98" frameY="-72" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10014" x="1531" y="1658" width="367" height="326" frameX="-98" frameY="-72" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10015" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10016" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10017" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10018" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10019" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10020" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10021" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10022" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10023" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk instance 10024" x="1898" y="1658" width="365" height="322" frameX="-100" frameY="-76" frameWidth="541" frameHeight="398"/>
+	<SubTexture name="uncomfortable talk loop instance 10000" x="2263" y="1658" width="373" height="341" frameX="0" frameY="0" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10001" x="2263" y="1658" width="373" height="341" frameX="0" frameY="0" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10002" x="2636" y="1658" width="372" height="333" frameX="-4" frameY="-8" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10003" x="2636" y="1658" width="372" height="333" frameX="-4" frameY="-8" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10004" x="3008" y="1658" width="370" height="326" frameX="-10" frameY="-15" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10005" x="3008" y="1658" width="370" height="326" frameX="-10" frameY="-15" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10006" x="3378" y="1658" width="367" height="326" frameX="-14" frameY="-15" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10007" x="3378" y="1658" width="367" height="326" frameX="-14" frameY="-15" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10008" x="0" y="2056" width="365" height="322" frameX="-16" frameY="-19" frameWidth="381" frameHeight="341"/>
+	<SubTexture name="uncomfortable talk loop instance 10009" x="0" y="2056" width="365" height="322" frameX="-16" frameY="-19" frameWidth="381" frameHeight="341"/>
+</TextureAtlas>

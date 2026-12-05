@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "NoobIdle"
+		},
+		{
+			"offsets": [86, -57],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "NoobDown"
+		},
+		{
+			"offsets": [82, 37],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "NoobUp"
+		},
+		{
+			"offsets": [121, -5],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "NoobRight"
+		},
+		{
+			"offsets": [14, -8],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "NoobLeft"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Noobguy",
+	"position": [-40, 40],
+	"healthicon": "noobguy",
+	"flip_x": false,
+	"healthbar_colors": [255, 201, 0],
+	"camera_position": [-40, 70],
+	"sing_duration": 4,
+	"scale": 0.8,
+	"_editor_isPlayer": true
+}

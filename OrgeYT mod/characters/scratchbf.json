@@ -1,0 +1,87 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 16,
+			"name": "scratchbf idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [35, -14],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "scratchbf left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [22, -56],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "scratchbf down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-24, 26],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "scratchbf up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-13, -14],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "scratchbf right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-37, -67],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "scratchbf miss left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-26, -69],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "scratchbf miss down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-51, -21],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "scratchbf miss up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-55, -51],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "scratchbf miss right",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/scratchbf",
+	"position": [30, 350],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [49, 176, 209],
+	"camera_position": [0, 0],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

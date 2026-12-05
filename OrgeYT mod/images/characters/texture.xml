@@ -1,0 +1,1104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="texture.png" width="5489" height="5768">
+	<SubTexture name="GooeyBurp0000" x="3974" y="2273" width="296" height="316" frameX="-3" frameY="-3" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0001" x="1" y="4002" width="316" height="296" rotated="true" frameX="-3" frameY="-3" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0002" x="320" y="4002" width="316" height="296" rotated="true" frameX="-4" frameY="-3" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0003" x="639" y="4002" width="316" height="296" rotated="true" frameX="-4" frameY="-3" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0004" x="320" y="4002" width="316" height="296" rotated="true" frameX="-4" frameY="-3" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0005" x="958" y="4002" width="315" height="296" rotated="true" frameX="-6" frameY="-4" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0006" x="1276" y="4002" width="315" height="296" rotated="true" frameX="-6" frameY="-4" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0007" x="2947" y="4002" width="314" height="293" rotated="true" frameX="-14" frameY="-5" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0008" x="2947" y="4002" width="314" height="293" rotated="true" frameX="-14" frameY="-5" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0009" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0010" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0011" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0012" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0013" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0014" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0015" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0016" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0017" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0018" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0019" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0020" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0021" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0022" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0023" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0024" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0025" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0026" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0027" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0028" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0029" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="GooeyBurp0030" x="4283" y="1" width="292" height="313" frameX="-15" frameY="-6" frameWidth="308" frameHeight="319"/>
+	<SubTexture name="Gooey Bad Results0049" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0050" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0051" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0052" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0053" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0054" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0055" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0056" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0057" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0058" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0059" x="4885" y="4036" width="234" height="191" rotated="true" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0060" x="3688" y="2632" width="192" height="234" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0061" x="3688" y="2632" width="192" height="234" frameX="-43" frameY="-41" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0062" x="3367" y="4582" width="197" height="230" frameX="-41" frameY="-45" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0063" x="2137" y="5473" width="136" height="292" rotated="true" frameX="-3" frameY="-156" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0064" x="2137" y="5473" width="136" height="292" rotated="true" frameX="-3" frameY="-156" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0065" x="1718" y="582" width="138" height="290" rotated="true" frameX="-4" frameY="-154" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Bad Results0066" x="1718" y="582" width="138" height="290" rotated="true" frameX="-4" frameY="-154" frameWidth="295" frameHeight="295"/>
+	<SubTexture name="Gooey Birdbrain Blissful0001" x="1434" y="3685" width="293" height="314" frameX="-28" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0002" x="1434" y="3685" width="293" height="314" frameX="-28" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0003" x="1594" y="4002" width="314" height="291" rotated="true" frameX="-29" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0004" x="1594" y="4002" width="314" height="291" rotated="true" frameX="-29" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0005" x="3264" y="4002" width="313" height="290" rotated="true" frameX="-32" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0006" x="3264" y="4002" width="313" height="290" rotated="true" frameX="-32" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0007" x="5188" y="5156" width="300" height="295" rotated="true" frameX="-28" frameY="-28" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0008" x="5188" y="5156" width="300" height="295" rotated="true" frameX="-28" frameY="-28" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0009" x="5189" y="1862" width="299" height="293" rotated="true" frameX="-29" frameY="-29" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0010" x="5194" y="3081" width="293" height="299" frameX="-29" frameY="-29" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0011" x="5192" y="912" width="295" height="298" frameX="-28" frameY="-30" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0012" x="5192" y="912" width="295" height="298" frameX="-28" frameY="-30" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0013" x="4893" y="5162" width="292" height="303" frameX="-29" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0014" x="4893" y="5162" width="292" height="303" frameX="-29" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0015" x="3090" y="4897" width="306" height="285" rotated="true" frameX="-32" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0016" x="3090" y="4897" width="306" height="285" rotated="true" frameX="-32" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0017" x="4888" y="626" width="283" height="307" frameX="-33" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0018" x="4888" y="936" width="283" height="307" frameX="-33" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0019" x="4888" y="936" width="283" height="307" frameX="-33" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0020" x="5189" y="1862" width="299" height="293" rotated="true" frameX="-29" frameY="-29" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0021" x="5194" y="3081" width="293" height="299" frameX="-29" frameY="-29" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0022" x="5192" y="912" width="295" height="298" frameX="-28" frameY="-30" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0023" x="5192" y="912" width="295" height="298" frameX="-28" frameY="-30" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0024" x="4893" y="5162" width="292" height="303" frameX="-29" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0025" x="4893" y="5162" width="292" height="303" frameX="-29" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0026" x="3090" y="4897" width="306" height="285" rotated="true" frameX="-32" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0027" x="3090" y="4897" width="306" height="285" rotated="true" frameX="-32" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0028" x="937" y="4588" width="308" height="282" rotated="true" frameX="-37" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0029" x="937" y="4588" width="308" height="282" rotated="true" frameX="-37" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0030" x="3090" y="4585" width="274" height="309" frameX="-51" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0031" x="3090" y="4585" width="274" height="309" frameX="-51" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0032" x="4572" y="3104" width="310" height="276" rotated="true" frameX="-46" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0033" x="4572" y="3104" width="310" height="276" rotated="true" frameX="-46" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0034" x="4572" y="3383" width="310" height="276" rotated="true" frameX="-45" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0035" x="4572" y="3383" width="310" height="276" rotated="true" frameX="-45" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0036" x="4572" y="3383" width="310" height="276" rotated="true" frameX="-45" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0037" x="4572" y="3662" width="310" height="280" rotated="true" frameX="-39" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0038" x="4572" y="3662" width="310" height="280" rotated="true" frameX="-39" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0039" x="4572" y="3945" width="310" height="282" rotated="true" frameX="-36" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0040" x="4572" y="3945" width="310" height="282" rotated="true" frameX="-36" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0041" x="4886" y="2796" width="296" height="305" frameX="-10" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0042" x="4886" y="2796" width="296" height="305" frameX="-10" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0043" x="4290" y="5162" width="295" height="304" frameX="-13" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0044" x="4290" y="5162" width="295" height="304" frameX="-13" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0045" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0046" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0047" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0048" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0049" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0050" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0051" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0052" x="5185" y="2783" width="303" height="295" rotated="true" frameX="-14" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0053" x="5185" y="2783" width="303" height="295" rotated="true" frameX="-14" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0054" x="3399" y="5180" width="303" height="290" rotated="true" frameX="-20" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0055" x="3399" y="5180" width="303" height="290" rotated="true" frameX="-20" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0056" x="2228" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0057" x="2228" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0058" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0059" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0060" x="4578" y="315" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0061" x="4578" y="315" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0062" x="5194" y="1" width="289" height="301" frameX="-32" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0063" x="5194" y="1" width="289" height="301" frameX="-32" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0064" x="934" y="5183" width="303" height="287" rotated="true" frameX="-33" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0065" x="934" y="5183" width="303" height="287" rotated="true" frameX="-33" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0066" x="1543" y="5181" width="304" height="286" rotated="true" frameX="-34" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0067" x="1543" y="5181" width="304" height="286" rotated="true" frameX="-34" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0068" x="3580" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0069" x="3580" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0070" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0071" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0072" x="4578" y="315" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0073" x="4578" y="315" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0074" x="5194" y="1" width="289" height="301" frameX="-32" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0075" x="5194" y="1" width="289" height="301" frameX="-32" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0076" x="934" y="5183" width="303" height="287" rotated="true" frameX="-33" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0077" x="934" y="5183" width="303" height="287" rotated="true" frameX="-33" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0078" x="1543" y="5181" width="304" height="286" rotated="true" frameX="-34" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0079" x="1543" y="5181" width="304" height="286" rotated="true" frameX="-34" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0080" x="3580" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0081" x="3580" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0082" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0083" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0084" x="4577" y="1507" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0085" x="4577" y="1507" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0086" x="1248" y="4588" width="308" height="281" rotated="true" frameX="-35" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0087" x="1248" y="4588" width="308" height="281" rotated="true" frameX="-35" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0088" x="2158" y="5185" width="304" height="283" rotated="true" frameX="-33" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0089" x="2158" y="5185" width="304" height="283" rotated="true" frameX="-33" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0090" x="5120" y="4541" width="285" height="301" frameX="-31" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0091" x="1" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0092" x="1240" y="5472" width="294" height="295" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0093" x="309" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0094" x="1542" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0095" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0096" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0097" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0098" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0099" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0100" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0101" x="5187" y="2176" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0102" x="1839" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0103" x="890" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0104" x="309" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0105" x="1542" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0106" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0107" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0108" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0109" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0110" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0111" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0112" x="1839" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0113" x="890" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0114" x="309" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0115" x="1542" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0116" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0117" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0118" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0119" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0120" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0121" x="309" y="5185" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0122" x="2465" y="5185" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0123" x="2468" y="4898" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0124" x="616" y="5185" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0125" x="616" y="5185" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0126" x="1234" y="4898" width="306" height="282" rotated="true" frameX="-33" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0127" x="1234" y="4898" width="306" height="282" rotated="true" frameX="-33" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0128" x="1559" y="4588" width="308" height="279" rotated="true" frameX="-35" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0129" x="1559" y="4588" width="308" height="279" rotated="true" frameX="-35" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0130" x="4521" y="4543" width="308" height="308" frameX="-4" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0131" x="4521" y="4543" width="308" height="308" frameX="-4" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0132" x="1543" y="4872" width="304" height="306" frameX="-10" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0133" x="1543" y="4872" width="304" height="306" frameX="-10" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0134" x="3399" y="4871" width="302" height="306" frameX="-12" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0135" x="3399" y="4871" width="302" height="306" frameX="-12" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0136" x="3399" y="4871" width="302" height="306" frameX="-12" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0137" x="3399" y="4871" width="302" height="306" frameX="-12" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0138" x="3704" y="4871" width="303" height="306" frameX="-11" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0139" x="3704" y="4871" width="303" height="306" frameX="-11" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0140" x="4889" y="1" width="302" height="308" frameX="-12" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0141" x="4889" y="1" width="302" height="308" frameX="-12" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0142" x="4526" y="4230" width="302" height="310" frameX="-13" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0143" x="4526" y="4230" width="302" height="310" frameX="-13" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0144" x="3579" y="4566" width="309" height="302" rotated="true" frameX="-14" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0145" x="3579" y="4566" width="309" height="302" rotated="true" frameX="-14" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0146" x="4888" y="1246" width="301" height="307" frameX="-14" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0147" x="4888" y="1246" width="301" height="307" frameX="-14" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0148" x="625" y="4883" width="306" height="298" rotated="true" frameX="-16" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0149" x="625" y="4883" width="306" height="298" rotated="true" frameX="-16" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0150" x="4886" y="1556" width="298" height="307" frameX="-15" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0151" x="4886" y="1556" width="298" height="307" frameX="-15" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0152" x="4212" y="4093" width="311" height="307" frameX="-2" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0153" x="4212" y="4093" width="311" height="307" frameX="-2" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0154" x="4578" y="1" width="308" height="311" rotated="true" frameX="-5" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0155" x="4578" y="1" width="308" height="311" rotated="true" frameX="-5" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0156" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0157" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0158" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0159" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0160" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0161" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0162" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0163" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0164" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0165" x="4209" y="4403" width="309" height="308" frameX="-5" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0166" x="4209" y="4403" width="309" height="308" frameX="-5" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0167" x="2201" y="4585" width="309" height="310" frameX="-7" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0168" x="2201" y="4585" width="309" height="310" frameX="-7" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0169" x="4574" y="633" width="311" height="290" rotated="true" frameX="-33" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0170" x="4574" y="926" width="311" height="290" rotated="true" frameX="-33" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0171" x="4269" y="1313" width="287" height="312" frameX="-36" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0172" x="4269" y="1313" width="287" height="312" frameX="-36" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0173" x="4257" y="3521" width="312" height="286" rotated="true" frameX="-37" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0174" x="4257" y="3521" width="312" height="286" rotated="true" frameX="-37" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0175" x="4283" y="633" width="288" height="312" frameX="-35" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0176" x="4283" y="633" width="288" height="312" frameX="-35" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0177" x="4283" y="1628" width="291" height="312" frameX="-32" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0178" x="4283" y="1628" width="291" height="312" frameX="-32" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0179" x="4831" y="4230" width="298" height="308" frameX="-25" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0180" x="4831" y="4230" width="298" height="308" frameX="-25" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0181" x="4886" y="1866" width="300" height="307" frameX="-22" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0182" x="4886" y="1866" width="300" height="307" frameX="-22" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0183" x="4588" y="5162" width="302" height="304" frameX="-16" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0184" x="4588" y="5162" width="302" height="304" frameX="-16" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0185" x="4512" y="4854" width="300" height="305" frameX="-19" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0186" x="4512" y="4854" width="300" height="305" frameX="-19" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0187" x="4203" y="4714" width="306" height="299" rotated="true" frameX="-20" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0188" x="4203" y="4714" width="306" height="299" rotated="true" frameX="-20" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0189" x="4886" y="2176" width="298" height="307" frameX="-21" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0190" x="4886" y="2176" width="298" height="307" frameX="-21" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0191" x="2513" y="4585" width="293" height="310" frameX="-28" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0192" x="2513" y="4585" width="293" height="310" frameX="-28" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0193" x="4283" y="948" width="288" height="312" frameX="-35" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0194" x="4283" y="948" width="288" height="312" frameX="-35" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0195" x="4257" y="3810" width="312" height="280" rotated="true" frameX="-46" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0196" x="4257" y="3810" width="312" height="280" rotated="true" frameX="-46" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0197" x="4283" y="1943" width="277" height="312" frameX="-50" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0198" x="4283" y="1943" width="277" height="312" frameX="-50" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0199" x="4283" y="2258" width="276" height="312" frameX="-52" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0200" x="4283" y="2258" width="276" height="312" frameX="-52" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0201" x="4281" y="2573" width="275" height="312" frameX="-54" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0202" x="4281" y="2573" width="275" height="312" frameX="-54" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0203" x="4281" y="2888" width="274" height="312" frameX="-55" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0204" x="4281" y="2888" width="274" height="312" frameX="-55" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0205" x="4281" y="2888" width="274" height="312" frameX="-55" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0206" x="4280" y="3203" width="274" height="312" frameX="-54" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0207" x="4280" y="3203" width="274" height="312" frameX="-54" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0208" x="3960" y="2948" width="317" height="276" rotated="true" frameX="-59" frameY="-11" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0209" x="3960" y="2948" width="317" height="276" rotated="true" frameX="-59" frameY="-11" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0210" x="2629" y="3712" width="318" height="274" rotated="true" frameX="-59" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0211" x="2629" y="3712" width="318" height="274" rotated="true" frameX="-59" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0212" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0213" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0214" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0215" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0216" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0217" x="3891" y="4576" width="309" height="276" rotated="true" frameX="-58" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0218" x="3891" y="4576" width="309" height="276" rotated="true" frameX="-58" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0219" x="4886" y="2486" width="277" height="307" frameX="-57" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0220" x="4886" y="2486" width="277" height="307" frameX="-57" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0221" x="1850" y="4898" width="306" height="279" rotated="true" frameX="-56" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0222" x="1850" y="4898" width="306" height="279" rotated="true" frameX="-56" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0223" x="1850" y="4898" width="306" height="279" rotated="true" frameX="-56" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0224" x="1850" y="4898" width="306" height="279" rotated="true" frameX="-56" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0225" x="3625" y="3436" width="321" height="272" rotated="true" frameX="-61" frameY="-7" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0226" x="3625" y="3436" width="321" height="272" rotated="true" frameX="-61" frameY="-7" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0227" x="1731" y="3680" width="273" height="319" frameX="-61" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0228" x="1731" y="3680" width="273" height="319" frameX="-61" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0229" x="836" y="3607" width="274" height="318" frameX="-61" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0230" x="836" y="3607" width="274" height="318" frameX="-61" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0231" x="836" y="3607" width="274" height="318" frameX="-61" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0232" x="836" y="3607" width="274" height="318" frameX="-61" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0233" x="3995" y="322" width="275" height="317" frameX="-61" frameY="-11" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0234" x="3995" y="322" width="275" height="317" frameX="-61" frameY="-11" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0235" x="4885" y="3726" width="286" height="307" frameX="-60" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0236" x="4885" y="3726" width="286" height="307" frameX="-60" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0237" x="1" y="4588" width="309" height="286" rotated="true" frameX="-59" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0238" x="1" y="4588" width="309" height="286" rotated="true" frameX="-59" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0239" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0240" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0241" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0242" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0243" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0244" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0245" x="4832" y="4541" width="285" height="307" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0246" x="4832" y="4541" width="285" height="307" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0247" x="4860" y="315" width="285" height="308" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0248" x="4860" y="315" width="285" height="308" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0249" x="4860" y="315" width="285" height="308" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0250" x="1" y="4301" width="312" height="284" rotated="true" frameX="-59" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0251" x="1" y="4301" width="312" height="284" rotated="true" frameX="-59" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0252" x="316" y="4301" width="312" height="284" rotated="true" frameX="-59" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0253" x="316" y="4301" width="312" height="284" rotated="true" frameX="-59" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0254" x="4572" y="1943" width="311" height="284" rotated="true" frameX="-60" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0255" x="4572" y="1943" width="311" height="284" rotated="true" frameX="-60" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0256" x="4815" y="4854" width="285" height="305" frameX="-62" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0257" x="4815" y="4854" width="285" height="305" frameX="-62" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0258" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0259" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0260" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0261" x="631" y="4301" width="312" height="284" rotated="true" frameX="-57" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0262" x="631" y="4301" width="312" height="284" rotated="true" frameX="-57" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0263" x="946" y="4301" width="312" height="284" rotated="true" frameX="-55" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0264" x="946" y="4301" width="312" height="284" rotated="true" frameX="-55" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0265" x="2835" y="4298" width="311" height="284" rotated="true" frameX="-53" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0266" x="2835" y="4298" width="311" height="284" rotated="true" frameX="-53" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0267" x="2159" y="4898" width="306" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0268" x="2159" y="4898" width="306" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0269" x="311" y="4898" width="307" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0270" x="311" y="4898" width="307" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0271" x="1261" y="4301" width="312" height="284" rotated="true" frameX="-54" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0272" x="1261" y="4301" width="312" height="284" rotated="true" frameX="-54" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0273" x="3896" y="4002" width="313" height="284" rotated="true" frameX="-56" frameY="-8" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0274" x="3896" y="4002" width="313" height="284" rotated="true" frameX="-56" frameY="-8" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0275" x="3895" y="4289" width="311" height="284" rotated="true" frameX="-60" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0276" x="3895" y="4289" width="311" height="284" rotated="true" frameX="-60" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0277" x="1" y="5185" width="305" height="285" rotated="true" frameX="-62" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0278" x="1" y="5185" width="305" height="285" rotated="true" frameX="-62" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0279" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0280" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0281" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0282" x="1576" y="4301" width="312" height="284" rotated="true" frameX="-57" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0283" x="1576" y="4301" width="312" height="284" rotated="true" frameX="-57" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0284" x="3580" y="4279" width="312" height="284" rotated="true" frameX="-55" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0285" x="3580" y="4279" width="312" height="284" rotated="true" frameX="-55" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0286" x="4572" y="2230" width="311" height="284" rotated="true" frameX="-53" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0287" x="4572" y="2230" width="311" height="284" rotated="true" frameX="-53" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0288" x="2159" y="4898" width="306" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0289" x="2159" y="4898" width="306" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0290" x="311" y="4898" width="307" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0291" x="311" y="4898" width="307" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0292" x="3264" y="4295" width="312" height="284" rotated="true" frameX="-56" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0293" x="3264" y="4295" width="312" height="284" rotated="true" frameX="-56" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0294" x="1891" y="4298" width="312" height="284" rotated="true" frameX="-56" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0295" x="1891" y="4298" width="312" height="284" rotated="true" frameX="-56" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0296" x="4572" y="2517" width="311" height="284" rotated="true" frameX="-57" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0297" x="4572" y="2517" width="311" height="284" rotated="true" frameX="-57" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0298" x="1240" y="5183" width="299" height="286" rotated="true" frameX="-58" frameY="-28" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0299" x="1240" y="5183" width="299" height="286" rotated="true" frameX="-58" frameY="-28" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0300" x="3705" y="5180" width="302" height="284" rotated="true" frameX="-59" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0301" x="3705" y="5180" width="302" height="284" rotated="true" frameX="-59" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0302" x="2772" y="5185" width="304" height="283" rotated="true" frameX="-60" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0303" x="2772" y="5185" width="304" height="283" rotated="true" frameX="-60" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0304" x="2775" y="4898" width="304" height="283" rotated="true" frameX="-60" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0305" x="2775" y="4898" width="304" height="283" rotated="true" frameX="-60" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0306" x="1850" y="5180" width="305" height="281" rotated="true" frameX="-61" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0307" x="1850" y="5180" width="305" height="281" rotated="true" frameX="-61" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0308" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0309" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0310" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0311" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0312" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0313" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0314" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0315" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0316" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0317" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0318" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0319" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0320" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0321" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0322" x="1434" y="3685" width="293" height="314" frameX="-28" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0323" x="1434" y="3685" width="293" height="314" frameX="-28" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0324" x="1594" y="4002" width="314" height="291" rotated="true" frameX="-29" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0325" x="1594" y="4002" width="314" height="291" rotated="true" frameX="-29" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0326" x="3264" y="4002" width="313" height="290" rotated="true" frameX="-32" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0327" x="3264" y="4002" width="313" height="290" rotated="true" frameX="-32" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0328" x="5188" y="5156" width="300" height="295" rotated="true" frameX="-28" frameY="-28" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0329" x="5188" y="5156" width="300" height="295" rotated="true" frameX="-28" frameY="-28" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0330" x="5189" y="1862" width="299" height="293" rotated="true" frameX="-29" frameY="-29" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0331" x="5194" y="3081" width="293" height="299" frameX="-29" frameY="-29" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0332" x="5192" y="912" width="295" height="298" frameX="-28" frameY="-30" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0333" x="5192" y="912" width="295" height="298" frameX="-28" frameY="-30" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0334" x="4893" y="5162" width="292" height="303" frameX="-29" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0335" x="4893" y="5162" width="292" height="303" frameX="-29" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0336" x="3090" y="4897" width="306" height="285" rotated="true" frameX="-32" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0337" x="3090" y="4897" width="306" height="285" rotated="true" frameX="-32" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0338" x="4888" y="626" width="283" height="307" frameX="-33" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0339" x="4888" y="936" width="283" height="307" frameX="-33" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0340" x="4888" y="936" width="283" height="307" frameX="-33" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0341" x="5189" y="1862" width="299" height="293" rotated="true" frameX="-29" frameY="-29" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0342" x="5194" y="3081" width="293" height="299" frameX="-29" frameY="-29" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0343" x="5192" y="912" width="295" height="298" frameX="-28" frameY="-30" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0344" x="5192" y="912" width="295" height="298" frameX="-28" frameY="-30" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0345" x="4893" y="5162" width="292" height="303" frameX="-29" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0346" x="4893" y="5162" width="292" height="303" frameX="-29" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0347" x="3090" y="4897" width="306" height="285" rotated="true" frameX="-32" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0348" x="3090" y="4897" width="306" height="285" rotated="true" frameX="-32" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0349" x="937" y="4588" width="308" height="282" rotated="true" frameX="-37" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0350" x="937" y="4588" width="308" height="282" rotated="true" frameX="-37" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0351" x="3090" y="4585" width="274" height="309" frameX="-51" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0352" x="3090" y="4585" width="274" height="309" frameX="-51" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0353" x="4572" y="3104" width="310" height="276" rotated="true" frameX="-46" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0354" x="4572" y="3104" width="310" height="276" rotated="true" frameX="-46" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0355" x="4572" y="3383" width="310" height="276" rotated="true" frameX="-45" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0356" x="4572" y="3383" width="310" height="276" rotated="true" frameX="-45" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0357" x="4572" y="3383" width="310" height="276" rotated="true" frameX="-45" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0358" x="4572" y="3662" width="310" height="280" rotated="true" frameX="-39" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0359" x="4572" y="3662" width="310" height="280" rotated="true" frameX="-39" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0360" x="4572" y="3945" width="310" height="282" rotated="true" frameX="-36" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0361" x="4572" y="3945" width="310" height="282" rotated="true" frameX="-36" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0362" x="4886" y="2796" width="296" height="305" frameX="-10" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0363" x="4886" y="2796" width="296" height="305" frameX="-10" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0364" x="4290" y="5162" width="295" height="304" frameX="-13" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0365" x="4290" y="5162" width="295" height="304" frameX="-13" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0366" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0367" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0368" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0369" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0370" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0371" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0372" x="5185" y="2486" width="303" height="294" rotated="true" frameX="-15" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0373" x="5185" y="2783" width="303" height="295" rotated="true" frameX="-14" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0374" x="5185" y="2783" width="303" height="295" rotated="true" frameX="-14" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0375" x="3399" y="5180" width="303" height="290" rotated="true" frameX="-20" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0376" x="3399" y="5180" width="303" height="290" rotated="true" frameX="-20" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0377" x="2228" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0378" x="2228" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0379" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0380" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0381" x="4578" y="315" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0382" x="4578" y="315" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0383" x="5194" y="1" width="289" height="301" frameX="-32" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0384" x="5194" y="1" width="289" height="301" frameX="-32" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0385" x="934" y="5183" width="303" height="287" rotated="true" frameX="-33" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0386" x="934" y="5183" width="303" height="287" rotated="true" frameX="-33" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0387" x="1543" y="5181" width="304" height="286" rotated="true" frameX="-34" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0388" x="1543" y="5181" width="304" height="286" rotated="true" frameX="-34" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0389" x="3580" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0390" x="3580" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0391" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0392" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0393" x="4578" y="315" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0394" x="4578" y="315" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0395" x="5194" y="1" width="289" height="301" frameX="-32" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0396" x="5194" y="1" width="289" height="301" frameX="-32" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0397" x="934" y="5183" width="303" height="287" rotated="true" frameX="-33" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0398" x="934" y="5183" width="303" height="287" rotated="true" frameX="-33" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0399" x="1543" y="5181" width="304" height="286" rotated="true" frameX="-34" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0400" x="1543" y="5181" width="304" height="286" rotated="true" frameX="-34" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0401" x="3580" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0402" x="3580" y="4002" width="313" height="274" rotated="true" frameX="-40" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0403" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0404" x="2521" y="4298" width="311" height="277" rotated="true" frameX="-38" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0405" x="4577" y="1507" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0406" x="4577" y="1507" width="279" height="310" frameX="-37" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0407" x="1248" y="4588" width="308" height="281" rotated="true" frameX="-35" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0408" x="1248" y="4588" width="308" height="281" rotated="true" frameX="-35" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0409" x="2158" y="5185" width="304" height="283" rotated="true" frameX="-33" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0410" x="2158" y="5185" width="304" height="283" rotated="true" frameX="-33" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0411" x="5120" y="4541" width="285" height="301" frameX="-31" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0412" x="1" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0413" x="1240" y="5472" width="294" height="295" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0414" x="309" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0415" x="1542" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0416" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0417" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0418" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0419" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0420" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0421" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0422" x="5187" y="2176" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0423" x="1839" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0424" x="890" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0425" x="309" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0426" x="1542" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0427" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0428" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0429" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0430" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0431" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0432" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0433" x="1839" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0434" x="890" y="5473" width="295" height="294" rotated="true" frameX="-26" frameY="-33" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0435" x="309" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0436" x="1542" y="5471" width="294" height="296" rotated="true" frameX="-26" frameY="-34" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0437" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0438" x="5194" y="305" width="286" height="301" frameX="-30" frameY="-27" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0439" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0440" x="3079" y="5185" width="303" height="283" rotated="true" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0441" x="5187" y="1556" width="283" height="303" frameX="-32" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0442" x="309" y="5185" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0443" x="2465" y="5185" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0444" x="2468" y="4898" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0445" x="616" y="5185" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0446" x="616" y="5185" width="304" height="283" rotated="true" frameX="-32" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0447" x="1234" y="4898" width="306" height="282" rotated="true" frameX="-33" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0448" x="1234" y="4898" width="306" height="282" rotated="true" frameX="-33" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0449" x="1559" y="4588" width="308" height="279" rotated="true" frameX="-35" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0450" x="1559" y="4588" width="308" height="279" rotated="true" frameX="-35" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0451" x="4521" y="4543" width="308" height="308" frameX="-4" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0452" x="4521" y="4543" width="308" height="308" frameX="-4" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0453" x="1543" y="4872" width="304" height="306" frameX="-10" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0454" x="1543" y="4872" width="304" height="306" frameX="-10" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0455" x="3399" y="4871" width="302" height="306" frameX="-12" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0456" x="3399" y="4871" width="302" height="306" frameX="-12" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0457" x="3399" y="4871" width="302" height="306" frameX="-12" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0458" x="3399" y="4871" width="302" height="306" frameX="-12" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0459" x="3704" y="4871" width="303" height="306" frameX="-11" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0460" x="3704" y="4871" width="303" height="306" frameX="-11" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0461" x="4889" y="1" width="302" height="308" frameX="-12" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0462" x="4889" y="1" width="302" height="308" frameX="-12" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0463" x="4526" y="4230" width="302" height="310" frameX="-13" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0464" x="4526" y="4230" width="302" height="310" frameX="-13" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0465" x="3579" y="4566" width="309" height="302" rotated="true" frameX="-14" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0466" x="3579" y="4566" width="309" height="302" rotated="true" frameX="-14" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0467" x="4888" y="1246" width="301" height="307" frameX="-14" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0468" x="4888" y="1246" width="301" height="307" frameX="-14" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0469" x="625" y="4883" width="306" height="298" rotated="true" frameX="-16" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0470" x="625" y="4883" width="306" height="298" rotated="true" frameX="-16" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0471" x="4886" y="1556" width="298" height="307" frameX="-15" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0472" x="4886" y="1556" width="298" height="307" frameX="-15" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0473" x="4212" y="4093" width="311" height="307" frameX="-2" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0474" x="4212" y="4093" width="311" height="307" frameX="-2" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0475" x="4578" y="1" width="308" height="311" rotated="true" frameX="-5" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0476" x="4578" y="1" width="308" height="311" rotated="true" frameX="-5" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0477" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0478" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0479" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0480" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0481" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0482" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0483" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0484" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0485" x="1891" y="4585" width="307" height="310" rotated="true" frameX="-6" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0486" x="4209" y="4403" width="309" height="308" frameX="-5" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0487" x="4209" y="4403" width="309" height="308" frameX="-5" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0488" x="2201" y="4585" width="309" height="310" frameX="-7" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0489" x="2201" y="4585" width="309" height="310" frameX="-7" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0490" x="4574" y="633" width="311" height="290" rotated="true" frameX="-33" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0491" x="4574" y="926" width="311" height="290" rotated="true" frameX="-33" frameY="-17" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0492" x="4269" y="1313" width="287" height="312" frameX="-36" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0493" x="4269" y="1313" width="287" height="312" frameX="-36" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0494" x="4257" y="3521" width="312" height="286" rotated="true" frameX="-37" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0495" x="4257" y="3521" width="312" height="286" rotated="true" frameX="-37" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0496" x="4283" y="633" width="288" height="312" frameX="-35" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0497" x="4283" y="633" width="288" height="312" frameX="-35" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0498" x="4283" y="1628" width="291" height="312" frameX="-32" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0499" x="4283" y="1628" width="291" height="312" frameX="-32" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0500" x="4831" y="4230" width="298" height="308" frameX="-25" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0501" x="4831" y="4230" width="298" height="308" frameX="-25" frameY="-20" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0502" x="4886" y="1866" width="300" height="307" frameX="-22" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0503" x="4886" y="1866" width="300" height="307" frameX="-22" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0504" x="4588" y="5162" width="302" height="304" frameX="-16" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0505" x="4588" y="5162" width="302" height="304" frameX="-16" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0506" x="4512" y="4854" width="300" height="305" frameX="-19" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0507" x="4512" y="4854" width="300" height="305" frameX="-19" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0508" x="4203" y="4714" width="306" height="299" rotated="true" frameX="-20" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0509" x="4203" y="4714" width="306" height="299" rotated="true" frameX="-20" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0510" x="4886" y="2176" width="298" height="307" frameX="-21" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0511" x="4886" y="2176" width="298" height="307" frameX="-21" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0512" x="2513" y="4585" width="293" height="310" frameX="-28" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0513" x="2513" y="4585" width="293" height="310" frameX="-28" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0514" x="4283" y="948" width="288" height="312" frameX="-35" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0515" x="4283" y="948" width="288" height="312" frameX="-35" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0516" x="4257" y="3810" width="312" height="280" rotated="true" frameX="-46" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0517" x="4257" y="3810" width="312" height="280" rotated="true" frameX="-46" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0518" x="4283" y="1943" width="277" height="312" frameX="-50" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0519" x="4283" y="1943" width="277" height="312" frameX="-50" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0520" x="4283" y="2258" width="276" height="312" frameX="-52" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0521" x="4283" y="2258" width="276" height="312" frameX="-52" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0522" x="4281" y="2573" width="275" height="312" frameX="-54" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0523" x="4281" y="2573" width="275" height="312" frameX="-54" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0524" x="4281" y="2888" width="274" height="312" frameX="-55" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0525" x="4281" y="2888" width="274" height="312" frameX="-55" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0526" x="4281" y="2888" width="274" height="312" frameX="-55" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0527" x="4280" y="3203" width="274" height="312" frameX="-54" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0528" x="4280" y="3203" width="274" height="312" frameX="-54" frameY="-16" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0529" x="3960" y="2948" width="317" height="276" rotated="true" frameX="-59" frameY="-11" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0530" x="3960" y="2948" width="317" height="276" rotated="true" frameX="-59" frameY="-11" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0531" x="2629" y="3712" width="318" height="274" rotated="true" frameX="-59" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0532" x="2629" y="3712" width="318" height="274" rotated="true" frameX="-59" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0533" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0534" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0535" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0536" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0537" x="2950" y="3712" width="318" height="274" rotated="true" frameX="-58" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0538" x="3891" y="4576" width="309" height="276" rotated="true" frameX="-58" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0539" x="3891" y="4576" width="309" height="276" rotated="true" frameX="-58" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0540" x="4886" y="2486" width="277" height="307" frameX="-57" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0541" x="4886" y="2486" width="277" height="307" frameX="-57" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0542" x="1850" y="4898" width="306" height="279" rotated="true" frameX="-56" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0543" x="1850" y="4898" width="306" height="279" rotated="true" frameX="-56" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0544" x="1850" y="4898" width="306" height="279" rotated="true" frameX="-56" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0545" x="1850" y="4898" width="306" height="279" rotated="true" frameX="-56" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0546" x="3625" y="3436" width="321" height="272" rotated="true" frameX="-61" frameY="-7" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0547" x="3625" y="3436" width="321" height="272" rotated="true" frameX="-61" frameY="-7" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0548" x="1731" y="3680" width="273" height="319" frameX="-61" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0549" x="1731" y="3680" width="273" height="319" frameX="-61" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0550" x="836" y="3607" width="274" height="318" frameX="-61" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0551" x="836" y="3607" width="274" height="318" frameX="-61" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0552" x="836" y="3607" width="274" height="318" frameX="-61" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0553" x="836" y="3607" width="274" height="318" frameX="-61" frameY="-10" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0554" x="3995" y="322" width="275" height="317" frameX="-61" frameY="-11" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0555" x="3995" y="322" width="275" height="317" frameX="-61" frameY="-11" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0556" x="4885" y="3726" width="286" height="307" frameX="-60" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0557" x="4885" y="3726" width="286" height="307" frameX="-60" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0558" x="1" y="4588" width="309" height="286" rotated="true" frameX="-59" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0559" x="1" y="4588" width="309" height="286" rotated="true" frameX="-59" frameY="-19" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0560" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0561" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0562" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0563" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0564" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0565" x="4574" y="1219" width="311" height="285" rotated="true" frameX="-59" frameY="-18" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0566" x="4832" y="4541" width="285" height="307" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0567" x="4832" y="4541" width="285" height="307" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0568" x="4860" y="315" width="285" height="308" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0569" x="4860" y="315" width="285" height="308" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0570" x="4860" y="315" width="285" height="308" frameX="-58" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0571" x="1" y="4301" width="312" height="284" rotated="true" frameX="-59" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0572" x="1" y="4301" width="312" height="284" rotated="true" frameX="-59" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0573" x="316" y="4301" width="312" height="284" rotated="true" frameX="-59" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0574" x="316" y="4301" width="312" height="284" rotated="true" frameX="-59" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0575" x="4572" y="1943" width="311" height="284" rotated="true" frameX="-60" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0576" x="4572" y="1943" width="311" height="284" rotated="true" frameX="-60" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0577" x="4815" y="4854" width="285" height="305" frameX="-62" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0578" x="4815" y="4854" width="285" height="305" frameX="-62" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0579" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0580" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0581" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0582" x="631" y="4301" width="312" height="284" rotated="true" frameX="-57" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0583" x="631" y="4301" width="312" height="284" rotated="true" frameX="-57" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0584" x="946" y="4301" width="312" height="284" rotated="true" frameX="-55" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0585" x="946" y="4301" width="312" height="284" rotated="true" frameX="-55" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0586" x="2835" y="4298" width="311" height="284" rotated="true" frameX="-53" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0587" x="2835" y="4298" width="311" height="284" rotated="true" frameX="-53" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0588" x="2159" y="4898" width="306" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0589" x="2159" y="4898" width="306" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0590" x="311" y="4898" width="307" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0591" x="311" y="4898" width="307" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0592" x="1261" y="4301" width="312" height="284" rotated="true" frameX="-54" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0593" x="1261" y="4301" width="312" height="284" rotated="true" frameX="-54" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0594" x="3896" y="4002" width="313" height="284" rotated="true" frameX="-56" frameY="-8" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0595" x="3896" y="4002" width="313" height="284" rotated="true" frameX="-56" frameY="-8" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0596" x="3895" y="4289" width="311" height="284" rotated="true" frameX="-60" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0597" x="3895" y="4289" width="311" height="284" rotated="true" frameX="-60" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0598" x="1" y="5185" width="305" height="285" rotated="true" frameX="-62" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0599" x="1" y="5185" width="305" height="285" rotated="true" frameX="-62" frameY="-22" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0600" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0601" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0602" x="1" y="4898" width="307" height="284" rotated="true" frameX="-62" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0603" x="1576" y="4301" width="312" height="284" rotated="true" frameX="-57" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0604" x="1576" y="4301" width="312" height="284" rotated="true" frameX="-57" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0605" x="3580" y="4279" width="312" height="284" rotated="true" frameX="-55" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0606" x="3580" y="4279" width="312" height="284" rotated="true" frameX="-55" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0607" x="4572" y="2230" width="311" height="284" rotated="true" frameX="-53" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0608" x="4572" y="2230" width="311" height="284" rotated="true" frameX="-53" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0609" x="2159" y="4898" width="306" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0610" x="2159" y="4898" width="306" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0611" x="311" y="4898" width="307" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0612" x="311" y="4898" width="307" height="284" rotated="true" frameX="-52" frameY="-21" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0613" x="3264" y="4295" width="312" height="284" rotated="true" frameX="-56" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0614" x="3264" y="4295" width="312" height="284" rotated="true" frameX="-56" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0615" x="1891" y="4298" width="312" height="284" rotated="true" frameX="-56" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0616" x="1891" y="4298" width="312" height="284" rotated="true" frameX="-56" frameY="-9" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0617" x="4572" y="2517" width="311" height="284" rotated="true" frameX="-57" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0618" x="4572" y="2517" width="311" height="284" rotated="true" frameX="-57" frameY="-15" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0619" x="1240" y="5183" width="299" height="286" rotated="true" frameX="-58" frameY="-28" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0620" x="1240" y="5183" width="299" height="286" rotated="true" frameX="-58" frameY="-28" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0621" x="3705" y="5180" width="302" height="284" rotated="true" frameX="-59" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0622" x="3705" y="5180" width="302" height="284" rotated="true" frameX="-59" frameY="-25" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0623" x="2772" y="5185" width="304" height="283" rotated="true" frameX="-60" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0624" x="2772" y="5185" width="304" height="283" rotated="true" frameX="-60" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0625" x="2775" y="4898" width="304" height="283" rotated="true" frameX="-60" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0626" x="2775" y="4898" width="304" height="283" rotated="true" frameX="-60" frameY="-24" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0627" x="1850" y="5180" width="305" height="281" rotated="true" frameX="-61" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0628" x="1850" y="5180" width="305" height="281" rotated="true" frameX="-61" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0629" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Birdbrain Blissful0630" x="4010" y="5162" width="277" height="305" frameX="-62" frameY="-23" frameWidth="367" frameHeight="339"/>
+	<SubTexture name="Gooey Good Results0001" x="1732" y="2964" width="556" height="324" rotated="true" frameX="-258" frameY="-4" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0002" x="2886" y="2886" width="556" height="324" rotated="true" frameX="-258" frameY="-214" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0003" x="1139" y="1" width="282" height="594" frameX="-279" frameY="-355" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0004" x="798" y="792" width="183" height="703" rotated="true" frameX="-50" frameY="-875" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0005" x="824" y="1" width="239" height="788" rotated="true" frameX="-19" frameY="-819" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0006" x="1" y="1" width="820" height="245" frameX="-0" frameY="-813" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0007" x="1" y="249" width="820" height="245" frameX="-0" frameY="-813" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0008" x="984" y="792" width="70" height="615" rotated="true" frameX="-83" frameY="-988" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0009" x="1066" y="1" width="70" height="615" rotated="true" frameX="-83" frameY="-988" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0010" x="1066" y="1" width="70" height="615" rotated="true" frameX="-83" frameY="-988" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0011" x="1057" y="792" width="72" height="610" rotated="true" frameX="-86" frameY="-986" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0012" x="1132" y="1037" width="574" height="377" frameX="-103" frameY="-681" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0013" x="1132" y="1037" width="574" height="377" frameX="-103" frameY="-681" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0014" x="1" y="2898" width="572" height="444" frameX="-104" frameY="-614" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0015" x="1" y="2898" width="572" height="444" frameX="-104" frameY="-614" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0016" x="3226" y="1" width="462" height="572" rotated="true" frameX="-104" frameY="-596" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0017" x="3226" y="1" width="462" height="572" rotated="true" frameX="-104" frameY="-596" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0018" x="3219" y="1155" width="464" height="572" rotated="true" frameX="-104" frameY="-594" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0019" x="3219" y="1155" width="464" height="572" rotated="true" frameX="-104" frameY="-594" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0020" x="3220" y="578" width="464" height="572" rotated="true" frameX="-104" frameY="-594" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0021" x="3220" y="578" width="464" height="572" rotated="true" frameX="-104" frameY="-594" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0022" x="3221" y="1730" width="465" height="572" rotated="true" frameX="-104" frameY="-593" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0023" x="3221" y="1730" width="465" height="572" rotated="true" frameX="-104" frameY="-593" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0024" x="3221" y="2305" width="464" height="572" rotated="true" frameX="-104" frameY="-594" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0025" x="3221" y="2305" width="464" height="572" rotated="true" frameX="-104" frameY="-594" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0026" x="1424" y="1" width="434" height="578" rotated="true" frameX="-101" frameY="-624" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0027" x="1424" y="1" width="434" height="578" rotated="true" frameX="-101" frameY="-624" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0028" x="1139" y="598" width="576" height="436" frameX="-102" frameY="-622" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0029" x="1139" y="598" width="576" height="436" frameX="-102" frameY="-622" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0030" x="1" y="1539" width="574" height="450" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0031" x="1" y="1539" width="574" height="450" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0032" x="769" y="1498" width="574" height="452" frameX="-103" frameY="-606" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0033" x="769" y="1498" width="574" height="452" frameX="-103" frameY="-606" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Results0034" x="1861" y="1" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0035" x="1861" y="1" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0036" x="1861" y="578" width="449" height="574" rotated="true" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0037" x="1861" y="578" width="449" height="574" rotated="true" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0038" x="1709" y="1155" width="574" height="450" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0039" x="1709" y="1155" width="574" height="450" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0040" x="1" y="1992" width="574" height="451" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0041" x="1" y="1992" width="574" height="451" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0042" x="578" y="1953" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0043" x="578" y="1953" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0044" x="1155" y="1953" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0045" x="1155" y="1953" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0046" x="1732" y="1608" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0047" x="1732" y="1608" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0048" x="2317" y="1" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0049" x="2317" y="1" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0050" x="2313" y="578" width="451" height="574" rotated="true" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0051" x="2313" y="578" width="451" height="574" rotated="true" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0052" x="2309" y="1155" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0053" x="2309" y="1155" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0054" x="2309" y="1732" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0055" x="2309" y="1732" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0056" x="1732" y="2060" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0057" x="1732" y="2060" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0058" x="2309" y="2309" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0059" x="2309" y="2309" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0060" x="578" y="2409" width="574" height="451" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0061" x="578" y="2409" width="574" height="451" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0062" x="1155" y="2409" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0063" x="1155" y="2409" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0064" x="2770" y="1" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0065" x="2770" y="1" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0066" x="1" y="2446" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0067" x="1" y="2446" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0068" x="2767" y="578" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0069" x="2767" y="578" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0070" x="2765" y="1155" width="451" height="574" rotated="true" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0071" x="2765" y="1155" width="451" height="574" rotated="true" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0072" x="2765" y="1732" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0073" x="2765" y="1732" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0074" x="2762" y="2309" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0075" x="2762" y="2309" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0076" x="1732" y="2512" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0077" x="1732" y="2512" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0078" x="578" y="2863" width="574" height="450" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0079" x="578" y="2863" width="574" height="450" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0080" x="1155" y="2865" width="574" height="451" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0081" x="1155" y="2865" width="574" height="451" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0082" x="2309" y="2886" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0083" x="2309" y="2886" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0084" x="1155" y="1953" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0085" x="1155" y="1953" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0086" x="1732" y="1608" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0087" x="1732" y="1608" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0088" x="2317" y="1" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0089" x="2317" y="1" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0090" x="2313" y="578" width="451" height="574" rotated="true" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0091" x="2313" y="578" width="451" height="574" rotated="true" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0092" x="2309" y="1155" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0093" x="2309" y="1155" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0094" x="2309" y="1732" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0095" x="2309" y="1732" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0096" x="1732" y="2060" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0097" x="1732" y="2060" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0098" x="2309" y="2309" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0099" x="2309" y="2309" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0100" x="578" y="2409" width="574" height="451" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0101" x="578" y="2409" width="574" height="451" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0102" x="1155" y="2409" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0103" x="1155" y="2409" width="574" height="453" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0104" x="2770" y="1" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0105" x="2770" y="1" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0106" x="1" y="2446" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0107" x="1" y="2446" width="574" height="449" frameX="-103" frameY="-609" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0108" x="2767" y="578" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0109" x="2767" y="578" width="450" height="574" rotated="true" frameX="-103" frameY="-608" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0110" x="2765" y="1155" width="451" height="574" rotated="true" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0111" x="2765" y="1155" width="451" height="574" rotated="true" frameX="-103" frameY="-607" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0112" x="2765" y="1732" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0113" x="2765" y="1732" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="Gooey Good Resultss0114" x="1861" y="1" width="453" height="574" rotated="true" frameX="-103" frameY="-605" frameWidth="820" frameHeight="1069"/>
+	<SubTexture name="GooeyAltDown0000" x="3625" y="3211" width="324" height="222" frameX="-0" frameY="-39" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0001" x="3625" y="3211" width="324" height="222" frameX="-0" frameY="-39" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0002" x="3445" y="2880" width="228" height="328" rotated="true" frameX="-3" frameY="-33" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0003" x="3445" y="2880" width="228" height="328" rotated="true" frameX="-3" frameY="-33" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0004" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0005" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0006" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0007" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0008" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0009" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0010" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0011" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0012" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0013" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltDown0014" x="2620" y="3342" width="227" height="327" rotated="true" frameX="-3" frameY="-34" frameWidth="362" frameHeight="261"/>
+	<SubTexture name="GooeyAltLeft0000" x="313" y="4588" width="309" height="306" frameX="-6" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0001" x="313" y="4588" width="309" height="306" frameX="-6" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0002" x="4885" y="3104" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0003" x="4885" y="3104" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0004" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0005" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0006" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0007" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0008" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0009" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0010" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0011" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0012" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0013" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltLeft0014" x="4885" y="3415" width="306" height="308" rotated="true" frameX="-11" frameY="-15" frameWidth="322" frameHeight="321"/>
+	<SubTexture name="GooeyAltRight0000" x="1113" y="3685" width="318" height="291" rotated="true" frameX="-3" frameY="-9" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0001" x="1113" y="3685" width="318" height="291" rotated="true" frameX="-3" frameY="-9" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0002" x="3952" y="3227" width="317" height="291" rotated="true" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0003" x="3952" y="3227" width="317" height="291" rotated="true" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0004" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0005" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0006" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0007" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0008" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0009" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0010" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0011" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0012" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0013" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltRight0014" x="3974" y="1313" width="292" height="317" frameX="-0" frameY="-10" frameWidth="302" frameHeight="327"/>
+	<SubTexture name="GooeyAltUp0000" x="5174" y="3986" width="297" height="276" rotated="true" frameX="-0" frameY="-1" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0001" x="5174" y="3986" width="297" height="276" rotated="true" frameX="-0" frameY="-1" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0002" x="5132" y="4265" width="292" height="271" rotated="true" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0003" x="5132" y="4265" width="292" height="271" rotated="true" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0004" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0005" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0006" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0007" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0008" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0009" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0010" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0011" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0012" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0013" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAltUp0014" x="2276" y="5473" width="271" height="292" frameX="-1" frameY="-6" frameWidth="309" frameHeight="306"/>
+	<SubTexture name="GooeyAttack0000" x="2886" y="3213" width="401" height="496" rotated="true" frameX="-305" frameY="-192" frameWidth="879" frameHeight="619"/>
+	<SubTexture name="GooeyAttack0001" x="1" y="497" width="794" height="542" frameX="-1" frameY="-51" frameWidth="879" frameHeight="619"/>
+	<SubTexture name="GooeyAttack0002" x="2038" y="3679" width="288" height="320" frameX="-552" frameY="-273" frameWidth="879" frameHeight="619"/>
+	<SubTexture name="GooeyAttack0003" x="2038" y="3679" width="288" height="320" frameX="-552" frameY="-273" frameWidth="879" frameHeight="619"/>
+	<SubTexture name="GooeyAttack0004" x="3676" y="2880" width="281" height="321" frameX="-553" frameY="-272" frameWidth="879" frameHeight="619"/>
+	<SubTexture name="GooeyAttack0005" x="3676" y="2880" width="281" height="321" frameX="-553" frameY="-272" frameWidth="879" frameHeight="619"/>
+	<SubTexture name="GooeyAttack0006" x="3689" y="1336" width="281" height="321" frameX="-553" frameY="-272" frameWidth="879" frameHeight="619"/>
+	<SubTexture name="GooeyAttack0007" x="3689" y="1336" width="281" height="321" frameX="-553" frameY="-272" frameWidth="879" frameHeight="619"/>
+	<SubTexture name="GooeyCheer0000" x="514" y="3689" width="319" height="298" rotated="true" frameX="-0" frameY="-0" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0001" x="514" y="3689" width="319" height="298" rotated="true" frameX="-0" frameY="-0" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0002" x="2809" y="4585" width="278" height="310" frameX="-9" frameY="-9" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0003" x="2809" y="4585" width="278" height="310" frameX="-9" frameY="-9" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0004" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0005" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0006" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0007" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0008" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0009" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0010" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0011" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0012" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0013" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0014" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0015" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyCheer0016" x="1911" y="4002" width="314" height="285" rotated="true" frameX="-6" frameY="-6" frameWidth="298" frameHeight="320"/>
+	<SubTexture name="GooeyDadAttack0000" x="1" y="3345" width="510" height="365" frameX="-261" frameY="-183" frameWidth="849" frameHeight="574"/>
+	<SubTexture name="GooeyDadAttack0001" x="1" y="1042" width="765" height="494" frameX="-0" frameY="-54" frameWidth="849" frameHeight="574"/>
+	<SubTexture name="GooeyDadAttack0002" x="3614" y="3711" width="320" height="288" rotated="true" frameX="-522" frameY="-228" frameWidth="849" frameHeight="574"/>
+	<SubTexture name="GooeyDadAttack0003" x="3614" y="3711" width="320" height="288" rotated="true" frameX="-522" frameY="-228" frameWidth="849" frameHeight="574"/>
+	<SubTexture name="GooeyDadAttack0004" x="3689" y="1660" width="281" height="321" frameX="-523" frameY="-227" frameWidth="849" frameHeight="574"/>
+	<SubTexture name="GooeyDadAttack0005" x="3689" y="1660" width="281" height="321" frameX="-523" frameY="-227" frameWidth="849" frameHeight="574"/>
+	<SubTexture name="GooeyDadAttack0006" x="3689" y="1984" width="281" height="321" frameX="-523" frameY="-227" frameWidth="849" frameHeight="574"/>
+	<SubTexture name="GooeyDadAttack0007" x="3689" y="1984" width="281" height="321" frameX="-523" frameY="-227" frameWidth="849" frameHeight="574"/>
+	<SubTexture name="GooeyDodge0000" x="3995" y="1" width="285" height="318" frameX="-6" frameY="-6" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0001" x="1" y="3713" width="319" height="284" rotated="true" frameX="-7" frameY="-5" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0002" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0003" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0004" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0005" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0006" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0007" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0008" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0009" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0010" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0011" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0012" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0013" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDodge0014" x="3937" y="3711" width="317" height="286" rotated="true" frameX="-4" frameY="-8" frameWidth="312" frameHeight="325"/>
+	<SubTexture name="GooeyDown0000" x="3689" y="1005" width="267" height="328" rotated="true" frameX="-8" frameY="-10" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0001" x="3689" y="1005" width="267" height="328" rotated="true" frameX="-8" frameY="-10" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0002" x="2345" y="3342" width="272" height="332" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0003" x="2345" y="3342" width="272" height="332" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0004" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0005" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0006" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0007" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0008" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0009" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0010" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0011" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0012" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0013" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyDown0014" x="3689" y="671" width="272" height="331" rotated="true" frameX="-14" frameY="-5" frameWidth="366" frameHeight="277"/>
+	<SubTexture name="GooeyHey0000" x="2629" y="3989" width="315" height="304" rotated="true" frameX="-11" frameY="-9" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0001" x="2629" y="3989" width="315" height="304" rotated="true" frameX="-11" frameY="-9" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0002" x="3974" y="1633" width="304" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0003" x="3974" y="1633" width="304" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0004" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0005" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0006" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0007" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0008" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0009" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0010" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0011" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0012" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0013" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0014" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0015" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0016" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0017" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0018" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0019" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0020" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0021" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0022" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0023" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0024" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHey0025" x="3974" y="1953" width="306" height="317" frameX="-8" frameY="-10" frameWidth="330" frameHeight="327"/>
+	<SubTexture name="GooeyHit0000" x="1731" y="3342" width="304" height="335" rotated="true" frameX="-1" frameY="-31" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0001" x="2038" y="3342" width="304" height="334" rotated="true" frameX="-2" frameY="-31" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0002" x="3290" y="3213" width="332" height="301" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0003" x="3691" y="1" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0004" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0005" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0006" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0007" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0008" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0009" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0010" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0011" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0012" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0013" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0014" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyHit0015" x="3691" y="336" width="301" height="332" rotated="true" frameX="-0" frameY="-34" frameWidth="346" frameHeight="343"/>
+	<SubTexture name="GooeyIdle0000" x="5192" y="609" width="295" height="300" frameX="-7" frameY="-13" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0001" x="5192" y="609" width="295" height="300" frameX="-7" frameY="-13" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0002" x="5194" y="3685" width="293" height="298" frameX="-7" frameY="-15" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0003" x="5194" y="3685" width="293" height="298" frameX="-7" frameY="-15" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0004" x="625" y="4588" width="309" height="292" rotated="true" frameX="-7" frameY="-4" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0005" x="625" y="4588" width="309" height="292" rotated="true" frameX="-7" frameY="-4" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0006" x="2206" y="4290" width="312" height="292" rotated="true" frameX="-9" frameY="-1" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0007" x="2206" y="4290" width="312" height="292" rotated="true" frameX="-9" frameY="-1" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0008" x="4283" y="317" width="292" height="313" frameX="-10" frameY="-0" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0009" x="4283" y="317" width="292" height="313" frameX="-10" frameY="-0" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0010" x="4283" y="317" width="292" height="313" frameX="-10" frameY="-0" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0011" x="4283" y="317" width="292" height="313" frameX="-10" frameY="-0" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0012" x="4283" y="317" width="292" height="313" frameX="-10" frameY="-0" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0013" x="4283" y="317" width="292" height="313" frameX="-10" frameY="-0" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0014" x="4283" y="317" width="292" height="313" frameX="-10" frameY="-0" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyIdle0015" x="4283" y="317" width="292" height="313" frameX="-10" frameY="-0" frameWidth="307" frameHeight="313"/>
+	<SubTexture name="GooeyLeft0000" x="3973" y="671" width="307" height="318" frameX="-6" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0001" x="3973" y="671" width="307" height="318" frameX="-6" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0002" x="3973" y="992" width="307" height="318" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0003" x="3973" y="992" width="307" height="318" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0004" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0005" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0006" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0007" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0008" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0009" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0010" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0011" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0012" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0013" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyLeft0014" x="3960" y="2632" width="318" height="313" rotated="true" frameX="-11" frameY="-6" frameWidth="326" frameHeight="324"/>
+	<SubTexture name="GooeyMissDown0000" x="1346" y="1417" width="349" height="260" frameX="-0" frameY="-8" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0001" x="1346" y="1417" width="349" height="260" frameX="-0" frameY="-8" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0002" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0003" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0004" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0005" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0006" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0007" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0008" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0009" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0010" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0011" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0012" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0013" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissDown0014" x="1346" y="1680" width="342" height="268" frameX="-4" frameY="-0" frameWidth="349" frameHeight="268"/>
+	<SubTexture name="GooeyMissLeft0000" x="4572" y="2804" width="311" height="297" frameX="-1" frameY="-0" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0001" x="4572" y="2804" width="311" height="297" frameX="-1" frameY="-0" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0002" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0003" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0004" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0005" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0006" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0007" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0008" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0009" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0010" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0011" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0012" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0013" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissLeft0014" x="937" y="4873" width="294" height="307" rotated="true" frameX="-7" frameY="-3" frameWidth="315" frameHeight="298"/>
+	<SubTexture name="GooeyMissRight0000" x="5194" y="3383" width="287" height="299" frameX="-2" frameY="-2" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0001" x="5194" y="3383" width="287" height="299" frameX="-2" frameY="-2" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0002" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0003" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0004" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0005" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0006" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0007" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0008" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0009" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0010" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0011" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0012" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0013" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissRight0014" x="5103" y="4851" width="286" height="302" frameX="-0" frameY="-0" frameWidth="294" frameHeight="302"/>
+	<SubTexture name="GooeyMissUp0000" x="606" y="5471" width="281" height="296" frameX="-3" frameY="-0" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0001" x="606" y="5471" width="281" height="296" frameX="-3" frameY="-0" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0002" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0003" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0004" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0005" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0006" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0007" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0008" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0009" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0010" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0011" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0012" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0013" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyMissUp0014" x="3138" y="5473" width="286" height="287" frameX="-0" frameY="-8" frameWidth="286" frameHeight="296"/>
+	<SubTexture name="GooeyPreAttack0000" x="3686" y="5473" width="255" height="264" rotated="true" frameX="-22" frameY="-11" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0001" x="3686" y="5473" width="255" height="264" rotated="true" frameX="-22" frameY="-11" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0002" x="3944" y="5470" width="256" height="264" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0003" x="3944" y="5470" width="256" height="264" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0004" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0005" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0006" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0007" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0008" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0009" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0010" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0011" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0012" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0013" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyPreAttack0014" x="3427" y="5473" width="256" height="265" rotated="true" frameX="-18" frameY="-10" frameWidth="291" frameHeight="270"/>
+	<SubTexture name="GooeyRight0000" x="3688" y="2308" width="283" height="321" frameX="-10" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0001" x="3688" y="2308" width="283" height="321" frameX="-10" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0002" x="2345" y="3677" width="281" height="321" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0003" x="2345" y="3677" width="281" height="321" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0004" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0005" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0006" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0007" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0008" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0009" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0010" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0011" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0012" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0013" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyRight0014" x="3290" y="3517" width="321" height="290" rotated="true" frameX="-6" frameY="-9" frameWidth="299" frameHeight="330"/>
+	<SubTexture name="GooeyScared0000" x="805" y="3316" width="340" height="288" frameX="-0" frameY="-1" frameWidth="341" frameHeight="289"/>
+	<SubTexture name="GooeyScared0001" x="1148" y="3342" width="288" height="340" rotated="true" frameX="-0" frameY="-1" frameWidth="341" frameHeight="289"/>
+	<SubTexture name="GooeyScared0002" x="514" y="3345" width="288" height="341" rotated="true" frameX="-0" frameY="-1" frameWidth="341" frameHeight="289"/>
+	<SubTexture name="GooeyScared0003" x="1439" y="3342" width="289" height="340" rotated="true" frameX="-0" frameY="-0" frameWidth="341" frameHeight="289"/>
+	<SubTexture name="GooeyUp0000" x="5192" y="1213" width="296" height="297" frameX="-0" frameY="-1" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0001" x="5192" y="1213" width="296" height="297" frameX="-0" frameY="-1" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0002" x="2550" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0003" x="2550" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0004" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0005" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0006" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0007" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0008" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0009" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0010" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0011" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0012" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0013" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+	<SubTexture name="GooeyUp0014" x="2844" y="5473" width="291" height="292" frameX="-1" frameY="-6" frameWidth="329" frameHeight="306"/>
+</TextureAtlas>

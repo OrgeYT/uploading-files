@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [-258, 3],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Thearchy_Idle"
+		},
+		{
+			"offsets": [7, -20],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Thearchy_Left"
+		},
+		{
+			"offsets": [-242, -104],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Thearchy_Down"
+		},
+		{
+			"offsets": [-250, 145],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Thearchy_Up"
+		},
+		{
+			"offsets": [-387, -33],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Thearchy_Right"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Thearchy_2d",
+	"position": [-260, 80],
+	"healthicon": "opposition",
+	"flip_x": false,
+	"healthbar_colors": [236, 229, 255],
+	"camera_position": [150, 120],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

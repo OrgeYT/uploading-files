@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Grayballremaster Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [1, -13],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Grayballremaster Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [6, 17],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Grayballremaster Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [21, -24],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Grayballremaster Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [30, -2],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Grayballremaster Left",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/grayballremaster",
+	"position": [100, 440],
+	"healthicon": "grayballremaster",
+	"flip_x": false,
+	"healthbar_colors": [136, 136, 136],
+	"camera_position": [-190, -50],
+	"sing_duration": 4,
+	"scale": 1.4,
+	"_editor_isPlayer": false
+}

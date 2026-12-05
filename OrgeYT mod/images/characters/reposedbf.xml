@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="reposedbf.png">
+<SubTexture name="reposedbf idle0000" x="0" y="0" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf idle0001" x="273" y="0" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf idle0002" x="0" y="229" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf idle0003" x="273" y="229" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf idle0004" x="273" y="229" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf left0000" x="546" y="0" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf left0001" x="546" y="229" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf up0000" x="0" y="458" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf down0000" x="273" y="458" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf down0001" x="546" y="458" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf hey0000" x="819" y="0" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf hey0001" x="819" y="229" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf right0000" x="819" y="458" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf right0001" x="0" y="687" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+<SubTexture name="reposedbf up0001" x="273" y="687" width="273" height="229" frameX="0" frameY="0" frameWidth="273" frameHeight="229" />
+</TextureAtlas>

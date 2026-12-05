@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Orge.png">
+<SubTexture name="right0001" x="0" y="402" width="364" height="397" frameX="0" frameY="0" frameWidth="364" frameHeight="397" />
+<SubTexture name="right0000" x="303" y="0" width="374" height="401" frameX="0" frameY="0" frameWidth="374" frameHeight="401" />
+<SubTexture name="down0001" x="677" y="0" width="298" height="401" frameX="0" frameY="0" frameWidth="298" frameHeight="401" />
+<SubTexture name="down0000" x="0" y="0" width="303" height="402" frameX="0" frameY="0" frameWidth="303" frameHeight="402" />
+<SubTexture name="up0001" x="975" y="0" width="332" height="386" frameX="0" frameY="0" frameWidth="332" frameHeight="386" />
+<SubTexture name="up0000" x="351" y="799" width="335" height="383" frameX="0" frameY="0" frameWidth="335" frameHeight="383" />
+<SubTexture name="left0001" x="975" y="386" width="307" height="381" frameX="0" frameY="0" frameWidth="307" frameHeight="381" />
+<SubTexture name="left0000" x="686" y="799" width="309" height="380" frameX="0" frameY="0" frameWidth="309" frameHeight="380" />
+<SubTexture name="idle0003" x="364" y="402" width="333" height="389" frameX="0" frameY="0" frameWidth="333" frameHeight="389" />
+<SubTexture name="idle0002" x="0" y="799" width="351" height="384" frameX="0" frameY="0" frameWidth="351" frameHeight="384" />
+<SubTexture name="idle0001" x="1307" y="0" width="367" height="377" frameX="0" frameY="0" frameWidth="367" frameHeight="377" />
+<SubTexture name="idle0000" x="0" y="1183" width="387" height="365" frameX="0" frameY="0" frameWidth="387" frameHeight="365" />
+</TextureAtlas>

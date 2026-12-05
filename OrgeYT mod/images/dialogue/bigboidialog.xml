@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bigboidialog.png">
+<SubTexture name="beg0000" x="0" y="0" width="382" height="315" frameX="0" frameY="0" frameWidth="382" frameHeight="315" />
+<SubTexture name="sad0000" x="382" y="0" width="403" height="315" frameX="0" frameY="0" frameWidth="403" frameHeight="315" />
+<SubTexture name="normal0000" x="0" y="315" width="346" height="315" frameX="0" frameY="0" frameWidth="346" frameHeight="315" />
+</TextureAtlas>

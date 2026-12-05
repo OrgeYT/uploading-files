@@ -1,0 +1,89 @@
+{
+	"dialogue_pos": "left",
+	"position": [
+		100,
+		80
+	],
+	"scale": 1.55,
+	"animations": [
+		{
+			"anim": "talk",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_offsets": [
+				-1,
+				-12
+			],
+			"loop_name": "talk",
+			"idle_name": "talk"
+		},
+		{
+			"loop_name": "angry",
+			"idle_offsets": [
+				-80,
+				-12
+			],
+			"idle_name": "angry",
+			"anim": "angry",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "happy",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "happy",
+			"anim": "happy",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "sad",
+			"idle_offsets": [
+				-1,
+				-14
+			],
+			"idle_name": "sad",
+			"anim": "sad",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "shocked",
+			"idle_offsets": [
+				-5,
+				-13
+			],
+			"idle_name": "shocked",
+			"anim": "shocked",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "god",
+			"idle_offsets": [
+				-5,
+				-15
+			],
+			"idle_name": "god",
+			"anim": "god",
+			"loop_offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "orgeytdialog"
+}

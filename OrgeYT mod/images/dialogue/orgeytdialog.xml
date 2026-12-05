@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="orgeytdialog.png">
+<SubTexture name="shocked0000" x="603" y="0" width="292" height="446" frameX="0" frameY="0" frameWidth="292" frameHeight="446" />
+<SubTexture name="sad0000" x="895" y="0" width="292" height="446" frameX="0" frameY="0" frameWidth="292" frameHeight="446" />
+<SubTexture name="happy0000" x="0" y="0" width="311" height="451" frameX="0" frameY="0" frameWidth="311" frameHeight="451" />
+<SubTexture name="angry0000" x="0" y="451" width="183" height="446" frameX="0" frameY="0" frameWidth="183" frameHeight="446" />
+<SubTexture name="talk0000" x="183" y="451" width="292" height="446" frameX="0" frameY="0" frameWidth="292" frameHeight="446" />
+<SubTexture name="god0000" x="311" y="0" width="292" height="447" frameX="0" frameY="0" frameWidth="292" frameHeight="447" />
+</TextureAtlas>

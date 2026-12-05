@@ -1,0 +1,70 @@
+{
+	"camera_boyfriend": [
+		-150,
+		100
+	],
+	"_editorMeta": {
+		"boyfriend": "scratchbf",
+		"gf": "gf",
+		"dad": "dad"
+	},
+	"preload": {},
+	"girlfriend": [
+		318,
+		330
+	],
+	"stageUI": "",
+	"boyfriend": [
+		211,
+		271
+	],
+	"objects": [
+		{
+			"x": -4405,
+			"y": -636,
+			"scale": [
+				1.55,
+				1.6
+			],
+			"image": "scratch",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"defaultZoom": 0.5,
+	"camera_speed": 1,
+	"directory": "",
+	"opponent": [
+		-4329,
+		-1325
+	],
+	"camera_opponent": [
+		0,
+		0
+	],
+	"hide_girlfriend": false
+}

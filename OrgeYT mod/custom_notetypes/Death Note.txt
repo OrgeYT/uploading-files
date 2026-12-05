@@ -1,0 +1,7 @@
+texture = "custom_notes/death_note_assets"
+hitCausesMiss = true
+ignoreNote = true
+lowPriority = false
+noteSplashData.texture = ""
+rgbShader.enabled = false
+

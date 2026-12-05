@@ -1,0 +1,50 @@
+{
+	"dialogue_pos": "right",
+	"position": [
+		150,
+		80
+	],
+	"scale": 1.7,
+	"animations": [
+		{
+			"loop_name": "normal",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "normal",
+			"anim": "normal",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "sad",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "sad",
+			"anim": "sad",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "beg",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "beg",
+			"anim": "beg",
+			"loop_offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "bigboidialog"
+}

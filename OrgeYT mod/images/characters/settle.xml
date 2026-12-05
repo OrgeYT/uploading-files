@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="settle.png">
+<SubTexture name="right0000" x="0" y="0" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="right0001" x="532" y="0" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="down0000" x="0" y="518" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="down0001" x="532" y="518" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="up0000" x="1064" y="0" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="up0001" x="1064" y="518" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="left0000" x="0" y="1036" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="left0001" x="532" y="1036" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="idle0000" x="1064" y="1036" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="idle0001" x="1596" y="0" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="idle0002" x="1596" y="518" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+<SubTexture name="idle0003" x="1596" y="1036" width="532" height="518" frameX="0" frameY="0" frameWidth="532" frameHeight="518" />
+</TextureAtlas>

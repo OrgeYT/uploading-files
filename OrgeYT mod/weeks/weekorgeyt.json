@@ -1,0 +1,45 @@
+{
+	"storyName": "orgeyt channel world",
+	"difficulties": "hard",
+	"hideFreeplay": false,
+	"weekBackground": "orgeytworld",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"orgeyt-rap",
+			"orgeyt",
+			[
+				255,
+				113,
+				0
+			]
+		],
+		[
+			"orgeyt-revenge",
+			"orgeyt",
+			[
+				255,
+				113,
+				0
+			]
+		],
+		[
+			"enough",
+			"orgeyt",
+			[
+				255,
+				113,
+				0
+			]
+		]
+	],
+	"weekCharacters": [
+		"orgeytnew",
+		"bf",
+		"gf"
+	],
+	"weekName": "orgeytmanwow",
+	"hiddenUntilUnlocked": false
+}

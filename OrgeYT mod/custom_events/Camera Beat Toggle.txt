@@ -1,0 +1,18 @@
+Camera Beat Toggle (Event)
+
+Toggle event:
+- Run once = ON
+- Run again = OFF
+(Default: OFF)
+
+Value 1 (rotation):
+true  = rotate camera left/right each beat
+false = no rotation
+
+When OFF:
+- rotation resets to normal
+
+Examples:
+Enable + rotation → Value1: true
+Enable no rotation → Value1: false
+Disable → run event again

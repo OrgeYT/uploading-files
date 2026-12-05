@@ -1,0 +1,15 @@
+Toggles receptor beat bouncing on/off.
+
+When enabled:
+- Every beat, receptors bounce upward and tilt slightly.
+
+When disabled:
+- Receptors return to normal.
+
+This event is designed to work nicely with other receptor movement events.
+
+Value 1:
+Unused
+
+Value 2:
+Unused

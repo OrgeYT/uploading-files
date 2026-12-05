@@ -1,0 +1,6154 @@
+{
+	"speed": 2.7,
+	"stage": "stage",
+	"player1": "bf",
+	"player2": "testchar",
+	"events": [
+		[
+			-4600,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			2400,
+			[
+				["Play Animation", "singUPmiss", "dad"]
+			]
+		],
+		[
+			7200,
+			[
+				["Play Animation", "singRIGHTmiss", "dad"]
+			]
+		],
+		[
+			9800,
+			[
+				["Play Animation", "singDOWNmiss", "dad"]
+			]
+		],
+		[
+			13400,
+			[
+				["Play Animation", "singUPmiss", "dad"]
+			]
+		],
+		[
+			14300,
+			[
+				["Play Animation", "singRIGHTmiss", "dad"]
+			]
+		],
+		[
+			15600,
+			[
+				["Play Animation", "singLEFTmiss", "dad"]
+			]
+		],
+		[
+			16800,
+			[
+				["Play Animation", "singRIGHTmiss", "bf"]
+			]
+		],
+		[
+			17600,
+			[
+				["Play Animation", "singDOWNmiss", "dad"]
+			]
+		],
+		[
+			23000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			23004.1666666667,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			26600,
+			[
+				["Play Animation", "hurt", "dad"]
+			]
+		],
+		[
+			26604.1666666667,
+			[
+				["Play Animation", "attack", "bf"]
+			]
+		],
+		[
+			27200,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			27204.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			27600,
+			[
+				["Play Animation", "hurt", "dad"]
+			]
+		],
+		[
+			27604.1666666667,
+			[
+				["Play Animation", "attack", "bf"]
+			]
+		],
+		[
+			28200,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			28204.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			29200,
+			[
+				["Play Animation", "hurt", "dad"]
+			]
+		],
+		[
+			29204.1666666667,
+			[
+				["Play Animation", "attack", "bf"]
+			]
+		],
+		[
+			32800,
+			[
+				["Play Animation", "hurt", "dad"]
+			]
+		],
+		[
+			32804.1666666667,
+			[
+				["Play Animation", "attack", "bf"]
+			]
+		],
+		[
+			33000,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			33004.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			33400,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			33404.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			33500,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			33504.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			33600,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			33604.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			33700,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			33704.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			33900,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			33904.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			34000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			34100,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			34104.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			34300,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			34304.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			34500,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			34504.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			34700,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			34704.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			34900,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			34904.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			35000,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			35004.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			35100,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			35104.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			35200,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			35204.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			35400,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			35404.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			35600,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			35604.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			35800,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			35804.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			35900,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			35904.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			36000,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36004.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			36100,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36104.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			36200,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36204.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			36300,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36304.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			36400,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36404.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			36500,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36504.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			36700,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36704.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			36800,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			36804.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			37000,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			37004.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			37200,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			37204.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			37400,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			37404.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			62600,
+			[
+				["Play Animation", "singUPmiss", "dad"]
+			]
+		],
+		[
+			67200,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			67204.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			68800,
+			[
+				["Play Animation", "singRIGHTmiss", "dad"]
+			]
+		],
+		[
+			68816.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			68833.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			68850,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			68866.6666666667,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			68900,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			68916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			68933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			68950,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69050,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69050,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69083.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69100,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69116.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69133.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69150,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69183.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69200,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69200,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69216.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69233.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69233.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69250,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69283.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69300,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69300,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69316.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69316.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69333.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69333.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69350,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69383.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69383.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69400,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69400,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69416.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69416.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69433.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69433.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69483.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69500,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69516.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69533.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69583.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69600,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69616.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69616.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69633.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69650,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69800,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69816.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69833.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69850,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69883.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69883.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69900,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69900,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			69916.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69916.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			69933.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69933.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			69983.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			69983.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70000,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70000,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70016.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70016.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70033.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70033.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70083.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70100,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70116.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70133.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70183.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70200,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70216.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70233.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70400,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70433.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70450,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70483.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70500,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70516.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70533.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70533.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70550,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70583.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70583.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70600,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70600,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70616.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70616.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70633.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70633.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70883.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70900,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70900,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			70916.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			70933.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			70950,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			70983.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71000,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71016.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71033.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71050,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71083.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71083.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71100,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71100,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71116.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71116.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71133.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71133.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71183.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71183.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71200,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71200,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71216.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71216.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71233.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71233.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71283.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71283.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71300,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71300,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71316.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71316.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71333.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71333.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71383.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71400,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71400,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71416.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71433.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71433.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71450,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71483.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71500,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71516.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71533.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71533.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71550,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71583.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71583.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71600,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71600,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71616.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71616.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71633.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71633.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			71883.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			71900,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			71916.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			71933.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72050,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72083.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72100,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72116.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72133.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72150,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72183.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72183.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72200,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72200,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72216.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72216.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72233.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72233.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72283.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72283.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72300,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72300,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72316.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72316.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72333.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72333.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72383.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72383.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72400,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72400,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72416.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72416.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72433.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72433.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72483.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72500,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72516.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72533.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72533.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72550,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72583.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72600,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72616.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72616.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72633.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72650,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72883.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72883.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			72900,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72900,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			72916.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72916.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			72933.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72933.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			72983.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73000,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73016.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73033.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73050,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73083.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73100,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73116.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73133.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73150,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73183.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73183.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73200,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73200,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73216.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73216.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73233.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73233.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73283.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73283.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73300,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73300,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73316.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73316.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73333.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73333.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73383.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73383.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73400,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73400,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73416.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73416.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73433.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73433.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73483.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73500,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73516.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73533.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73616.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73650,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73683.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73700,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73700,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73716.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73733.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73733.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73750,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73783.3333333333,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			73800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73800,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			73816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73816.6666666667,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			73833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73833.3333333333,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			73900,
+			[
+				["Play Animation", "attack", "dad"]
+			]
+		],
+		[
+			73904.1666666667,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			81600,
+			[
+				["Play Animation", "singUPmiss", "dad"]
+			]
+		],
+		[
+			93200,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93200,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93233.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			93233.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			93300,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93316.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93316.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93333.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93350,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			93350,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			93400,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93416.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93433.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93450,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			93450,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			93466.6666666667,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			93500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93500,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93500,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93600,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93600,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			93633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			93650,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			93700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93733.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			93800,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93816.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93816.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93833.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			93916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93916.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			93933.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			93950,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94050,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			94100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94150,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			94200,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94200,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94200,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94300,
+			[
+				["", "", ""]
+			]
+		],
+		[
+			94300,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94333.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94333.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94350,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94350,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			94366.6666666667,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			94400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94433.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94450,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			94500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94500,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94533.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94716.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94733.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94733.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94750,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94800,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			94816.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94833.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94850,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94850,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			94900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			94916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			94933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			94933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95100,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95116.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95133.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95150,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95200,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95200,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95233.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95250,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95300,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95300,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95300,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95316.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95316.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95400,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95400,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95533.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95633.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95650,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95700,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			95700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95733.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95750,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95816.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95816.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95833.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95833.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			95916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			95933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			95950,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			95950,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			96016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96033.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96050,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96050,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			96100,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96100,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96133.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96150,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96200,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96200,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96200,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96233.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96233.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96300,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96300,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96316.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96333.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96333.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96400,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96433.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96433.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96450,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			96500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96533.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96533.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96550,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96550,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			96600,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96600,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96616.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96616.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96633.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96666.6666666667,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			96700,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96700,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96733.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96733.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96733.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96733.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96750,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			96750,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			96800,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96800,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96800,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96833.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96833.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96850,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96900,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			96900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			96916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96933.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			96950,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			96950,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			97000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97100,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97100,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97150,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			97200,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97200,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97200,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97233.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97300,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97316.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97316.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97333.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97350,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97400,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97433.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97433.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97450,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97500,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97533.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97550,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			97550,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			97600,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97600,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97616.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97616.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97700,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97733.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97800,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97816.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97816.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97833.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			97900,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97900,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			97900,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			97933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			97933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98100,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98100,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98150,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			98200,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98216.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98216.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98233.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98250,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98300,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98300,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98316.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98333.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98350,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98350,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			98366.6666666667,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			98400,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98400,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98416.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98433.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98433.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98450,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			98500,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98500,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98516.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98533.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98550,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			98600,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98600,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98616.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98633.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98633.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98650,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98700,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98716.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98716.6666666667,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98733.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98750,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98750,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			98800,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98800,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98800,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			98816.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98816.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98833.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98900,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			98916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98916.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			98933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			98933.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			99000,
+			[
+				["Play Animation", "singRIGHT", "bf"]
+			]
+		],
+		[
+			99000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			99000,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			99016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			99016.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			99033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			99033.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			99100,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			99100,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		],
+		[
+			99116.6666666667,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			99133.3333333333,
+			[
+				["Play Animation", "singDOWN", "bf"]
+			]
+		],
+		[
+			99133.3333333333,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			99150,
+			[
+				["Play Animation", "singUP", "bf"]
+			]
+		],
+		[
+			99150,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			99166.6666666667,
+			[
+				["Play Animation", "singLEFT", "bf"]
+			]
+		],
+		[
+			99200,
+			[
+				["Play Animation", "hurt", "bf"]
+			]
+		]
+	],
+	"notes": [
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[0, 4, 0],
+				[200, 5, 0],
+				[400, 6, 0],
+				[500, 7, 0],
+				[600, 5, 0],
+				[700, 4, 0],
+				[800, 6, 0],
+				[1000, 5, 0],
+				[1200, 7, 0],
+				[1300, 6, 0],
+				[1400, 5, 0],
+				[1500, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[1600, 6, 0],
+				[1800, 6, 0],
+				[1900, 6, 0],
+				[2000, 5, 0],
+				[2200, 7, 0],
+				[2400, 2, 0],
+				[2500, 3, 0],
+				[2600, 1, 0],
+				[2700, 0, 0],
+				[2800, 2, 0],
+				[2900, 0, 0],
+				[3000, 1, 0],
+				[3100, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[3200, 0, 400],
+				[3600, 1, 400],
+				[4000, 3, 0],
+				[4100, 2, 0],
+				[4200, 1, 0],
+				[4300, 2, 0],
+				[4400, 0, 0],
+				[4600, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[4800, 2, 400],
+				[5200, 1, 400],
+				[5600, 3, 400],
+				[6000, 2, 0],
+				[6200, 0, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[6400, 6, 400],
+				[6800, 5, 400],
+				[7200, 2, 0],
+				[7300, 3, 0],
+				[7400, 1, 0],
+				[7500, 0, 0],
+				[7600, 2, 0],
+				[7700, 3, 0],
+				[7800, 1, 0],
+				[7900, 0, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[8000, 2, 0],
+				[8200, 1, 0],
+				[8400, 3, 0],
+				[8500, 2, 0],
+				[8600, 0, 0],
+				[8800, 2, 0],
+				[9000, 1, 0],
+				[9200, 3, 0],
+				[9400, 0, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[9600, 6, 0],
+				[9700, 7, 0],
+				[9800, 3, 0],
+				[9850, 2, 0],
+				[9900, 1, 0],
+				[9950, 0, 0],
+				[10000, 1, 0],
+				[10050, 2, 0],
+				[10100, 3, 0],
+				[10150, 2, 0],
+				[10200, 1, 0],
+				[10250, 0, 0],
+				[10300, 1, 0],
+				[10350, 2, 0],
+				[10400, 3, 0],
+				[10600, 1, 0],
+				[10800, 2, 0],
+				[11000, 0, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[11200, 2, 0],
+				[11300, 0, 0],
+				[11400, 1, 0],
+				[11500, 3, 0],
+				[11600, 2, 0],
+				[11700, 0, 0],
+				[11800, 1, 0],
+				[11900, 2, 0],
+				[12000, 3, 0],
+				[12100, 2, 0],
+				[12200, 1, 0],
+				[12300, 2, 0],
+				[12400, 0, 400]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[13300, 6, 0],
+				[13400, 2, 0],
+				[14300, 6, 50],
+				[14350, 2, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[15400, 7, 0],
+				[15500, 6, 0],
+				[15500, 0, 0],
+				[15600, 2, 0],
+				[15700, 1, 0],
+				[15800, 2, 0],
+				[15900, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[16000, 0, 0],
+				[16200, 1, 0],
+				[16400, 2, 0],
+				[16600, 1, 0],
+				[16800, 7, 0],
+				[17000, 6, 0],
+				[17200, 5, 0],
+				[17400, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[17600, 2, 0],
+				[17800, 1, 0],
+				[18000, 3, 0],
+				[18200, 1, 0],
+				[18400, 0, 400],
+				[18400, 5, 400],
+				[18800, 7, 400],
+				[18800, 2, 400]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[19200, 6, 400],
+				[19400, 2, 0],
+				[19600, 4, 400],
+				[19600, 0, 0],
+				[19800, 3, 0],
+				[20000, 7, 400],
+				[20000, 1, 0],
+				[20200, 0, 0],
+				[20400, 5, 400],
+				[20400, 2, 0],
+				[20600, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[20800, 4, 0],
+				[20800, 0, 0],
+				[20900, 5, 0],
+				[20900, 1, 0],
+				[21000, 6, 0],
+				[21000, 2, 0],
+				[21100, 7, 0],
+				[21100, 1, 0],
+				[21200, 4, 0],
+				[21200, 0, 0],
+				[21300, 5, 0],
+				[21400, 6, 0],
+				[21400, 3, 0],
+				[21500, 7, 0],
+				[21600, 5, 0],
+				[21600, 1, 350],
+				[21800, 4, 0],
+				[22000, 6, 400],
+				[22000, 1, 400]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[22400, 0, 0],
+				[22400, 4, 0],
+				[22450, 1, 0],
+				[22450, 5, 0],
+				[22500, 2, 0],
+				[22500, 6, 0],
+				[22550, 3, 0],
+				[22550, 5, 0],
+				[22600, 0, 0],
+				[22600, 7, 0],
+				[22650, 1, 0],
+				[22700, 2, 0],
+				[22700, 6, 0],
+				[22750, 3, 0],
+				[22800, 0, 0],
+				[22800, 4, 0],
+				[22850, 1, 0],
+				[22850, 5, 0, "No Animation"],
+				[22900, 2, 0],
+				[22900, 6, 0, "No Animation"],
+				[22950, 3, 0],
+				[22950, 7, 0, "No Animation"],
+				[23000, 5, 0, "No Animation"],
+				[23100, 6, 0, "No Animation"],
+				[23200, 4, 0],
+				[23300, 5, 0],
+				[23400, 6, 0],
+				[23500, 7, 0],
+				[23600, 5, 0],
+				[23800, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[24000, 6, 0],
+				[24200, 5, 0],
+				[24400, 7, 0],
+				[24600, 6, 0],
+				[24800, 5, 0],
+				[25000, 4, 0],
+				[25200, 7, 0],
+				[25400, 7, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[25600, 4, 0],
+				[25700, 6, 0],
+				[25800, 4, 0],
+				[25900, 6, 0],
+				[26000, 7, 0],
+				[26100, 4, 0],
+				[26200, 7, 0],
+				[26300, 5, 0],
+				[26400, 4, 0],
+				[26500, 6, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[27400, 6, 0],
+				[27500, 5, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[28800, 4, 400]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[32000, 6, 400],
+				[32400, 5, 400]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[37800, 3, 0],
+				[37800, 1, 0],
+				[37800, 2, 0],
+				[37800, 0, 0],
+				[38000, 1, 0],
+				[38000, 3, 0],
+				[38000, 0, 0],
+				[38100, 1, 0],
+				[38100, 0, 0],
+				[38100, 2, 0],
+				[38200, 2, 0],
+				[38300, 1, 0],
+				[38300, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[38500, 0, 0],
+				[38500, 2, 0],
+				[38500, 3, 0],
+				[38600, 1, 0],
+				[38800, 3, 0],
+				[38800, 0, 0],
+				[38800, 2, 0],
+				[38900, 1, 0],
+				[39000, 1, 0],
+				[39000, 0, 0],
+				[39100, 3, 0],
+				[39100, 2, 0],
+				[39200, 0, 0],
+				[39400, 1, 0],
+				[39400, 3, 0],
+				[39600, 0, 0],
+				[39700, 1, 0],
+				[39800, 2, 0],
+				[39900, 0, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[40000, 1, 0],
+				[40100, 0, 0],
+				[40100, 3, 0],
+				[40300, 3, 0],
+				[40300, 2, 0],
+				[40300, 1, 0],
+				[40400, 1, 0],
+				[40400, 0, 0],
+				[40600, 2, 0],
+				[40700, 1, 0],
+				[40800, 3, 0],
+				[40900, 0, 0],
+				[41000, 3, 0],
+				[41000, 1, 0],
+				[41100, 0, 0],
+				[41100, 2, 0],
+				[41300, 2, 0],
+				[41300, 3, 0],
+				[41400, 1, 0],
+				[41400, 0, 0],
+				[41500, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[41600, 0, 0],
+				[41800, 2, 0],
+				[41800, 0, 0],
+				[41900, 1, 0],
+				[42000, 0, 0],
+				[42100, 3, 0],
+				[42200, 1, 0],
+				[42200, 0, 0],
+				[42400, 3, 0],
+				[42400, 2, 0],
+				[42500, 1, 0],
+				[42600, 0, 0],
+				[42600, 3, 0],
+				[42700, 1, 0],
+				[42800, 3, 0],
+				[42900, 1, 0],
+				[43000, 2, 0],
+				[43000, 3, 0],
+				[43100, 0, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[43200, 1, 0],
+				[43300, 3, 0],
+				[43300, 2, 0],
+				[43400, 0, 0],
+				[43500, 3, 0],
+				[43500, 1, 0],
+				[43900, 3, 0],
+				[43900, 0, 0],
+				[44000, 1, 0],
+				[44000, 2, 0],
+				[44200, 3, 0],
+				[44200, 2, 0],
+				[44200, 0, 0],
+				[44300, 0, 0],
+				[44500, 0, 0],
+				[44500, 3, 0],
+				[44500, 1, 0],
+				[44500, 2, 0],
+				[44600, 0, 0],
+				[44700, 1, 0],
+				[44700, 3, 0],
+				[44700, 2, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[48000, 6, 0],
+				[48100, 7, 0],
+				[48200, 4, 0],
+				[48300, 5, 0],
+				[48400, 6, 0],
+				[48500, 7, 0],
+				[48600, 4, 0],
+				[48700, 5, 0],
+				[48800, 7, 0],
+				[48900, 6, 0],
+				[49000, 5, 0],
+				[49100, 6, 0],
+				[49200, 4, 0],
+				[49300, 6, 0],
+				[49400, 5, 0],
+				[49500, 7, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[49600, 4, 0],
+				[49700, 5, 0],
+				[49800, 6, 0],
+				[49900, 7, 0],
+				[50000, 5, 0],
+				[50100, 6, 0],
+				[50200, 5, 0],
+				[50300, 4, 0],
+				[50400, 7, 0],
+				[50500, 6, 0],
+				[50600, 5, 0],
+				[50700, 6, 0],
+				[50800, 7, 0],
+				[50900, 4, 0],
+				[51000, 5, 0],
+				[51100, 6, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[51200, 4, 0],
+				[51400, 5, 0],
+				[51600, 6, 0],
+				[51700, 7, 0],
+				[51800, 5, 0],
+				[51900, 4, 0],
+				[52000, 6, 0],
+				[52200, 5, 0],
+				[52400, 7, 0],
+				[52500, 6, 0],
+				[52600, 5, 0],
+				[52700, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[52800, 6, 0],
+				[53000, 6, 0],
+				[53100, 6, 0],
+				[53200, 5, 0],
+				[53400, 7, 0],
+				[53600, 6, 0],
+				[53800, 4, 0],
+				[53900, 4, 0],
+				[54000, 7, 0],
+				[54200, 5, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[54400, 4, 400],
+				[54800, 5, 400],
+				[55200, 7, 0],
+				[55300, 6, 0],
+				[55400, 5, 0],
+				[55500, 6, 0],
+				[55600, 4, 0],
+				[55700, 6, 0],
+				[55800, 7, 0],
+				[55900, 5, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[56000, 6, 0],
+				[56200, 7, 0],
+				[56400, 4, 0],
+				[56600, 5, 0],
+				[56800, 4, 0],
+				[57000, 5, 0],
+				[57200, 4, 350]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[57600, 4, 0],
+				[57800, 5, 0],
+				[58000, 6, 0],
+				[58100, 7, 0],
+				[58200, 5, 0],
+				[58300, 4, 0],
+				[58400, 6, 0],
+				[58600, 5, 0],
+				[58800, 7, 0],
+				[58900, 6, 0],
+				[59000, 5, 0],
+				[59100, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[59200, 6, 0],
+				[59400, 5, 0],
+				[59600, 7, 0],
+				[59800, 4, 0],
+				[60000, 6, 0],
+				[60200, 5, 0],
+				[60300, 7, 0],
+				[60400, 6, 0],
+				[60600, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[60800, 4, 400],
+				[61200, 5, 400],
+				[61600, 7, 0],
+				[61700, 6, 0],
+				[61800, 5, 0],
+				[61900, 6, 0],
+				[62000, 4, 0],
+				[62100, 6, 0],
+				[62200, 7, 0],
+				[62300, 5, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[62400, 4, 200],
+				[62600, 0, 0],
+				[62650, 1, 0],
+				[62700, 2, 0],
+				[62750, 3, 0],
+				[62800, 0, 0],
+				[62850, 1, 0],
+				[62900, 2, 0],
+				[62950, 3, 0],
+				[63000, 0, 0],
+				[63050, 1, 0],
+				[63100, 2, 0],
+				[63150, 3, 0],
+				[63200, 0, 0],
+				[63250, 1, 0],
+				[63300, 2, 0],
+				[63350, 3, 0],
+				[63400, 0, 0],
+				[63450, 1, 0],
+				[63500, 2, 0],
+				[63550, 3, 0],
+				[63600, 0, 0],
+				[63650, 1, 0],
+				[63700, 2, 0],
+				[63750, 3, 0],
+				[63800, 0, 0],
+				[63850, 1, 0],
+				[63900, 2, 0],
+				[63950, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[64000, 0, 0],
+				[64050, 1, 0],
+				[64100, 2, 0],
+				[64150, 3, 0],
+				[64200, 0, 0],
+				[64250, 1, 0],
+				[64300, 2, 0],
+				[64350, 3, 0],
+				[64400, 0, 0],
+				[64450, 1, 0],
+				[64500, 2, 0],
+				[64550, 3, 0],
+				[64600, 0, 0],
+				[64650, 1, 0],
+				[64700, 2, 0],
+				[64750, 3, 0],
+				[64800, 0, 0],
+				[64850, 1, 0],
+				[64900, 2, 0],
+				[64950, 3, 0],
+				[65000, 0, 0],
+				[65050, 1, 0],
+				[65100, 2, 0],
+				[65150, 3, 0],
+				[65200, 0, 0],
+				[65250, 1, 0],
+				[65300, 2, 0],
+				[65350, 3, 0],
+				[65400, 0, 0],
+				[65450, 1, 0],
+				[65500, 2, 0],
+				[65550, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[65600, 0, 0],
+				[65650, 1, 0],
+				[65700, 2, 0],
+				[65750, 3, 0],
+				[65800, 0, 0],
+				[65850, 1, 0],
+				[65900, 2, 0],
+				[65950, 3, 0],
+				[66000, 0, 0],
+				[66050, 1, 0],
+				[66100, 2, 0],
+				[66150, 3, 0],
+				[66200, 0, 0],
+				[66250, 1, 0],
+				[66300, 2, 0],
+				[66350, 3, 0],
+				[66400, 0, 0],
+				[66450, 1, 0],
+				[66500, 2, 0],
+				[66550, 3, 0],
+				[66600, 0, 0],
+				[66650, 1, 0],
+				[66700, 2, 0],
+				[66750, 3, 0],
+				[66800, 0, 0],
+				[66850, 1, 0],
+				[66900, 2, 0],
+				[66950, 3, 0],
+				[67000, 0, 0],
+				[67050, 1, 0],
+				[67100, 2, 0],
+				[67150, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[68000, 6, 400],
+				[68400, 5, 400]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[76800, 4, 0],
+				[77000, 5, 0],
+				[77200, 6, 0],
+				[77300, 7, 0],
+				[77400, 5, 0],
+				[77500, 4, 0],
+				[77600, 6, 0],
+				[77800, 5, 0],
+				[78000, 7, 0],
+				[78100, 6, 0],
+				[78200, 5, 0],
+				[78300, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[78400, 6, 0],
+				[78600, 6, 0],
+				[78700, 6, 0],
+				[78800, 5, 0],
+				[79000, 7, 0],
+				[79200, 6, 0],
+				[79400, 4, 0],
+				[79500, 4, 0],
+				[79600, 7, 0],
+				[79800, 5, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[80000, 6, 400],
+				[80400, 4, 400],
+				[80800, 7, 0],
+				[80900, 5, 0],
+				[81000, 7, 0],
+				[81100, 6, 0],
+				[81200, 4, 0],
+				[81200, 0, 0],
+				[81300, 6, 0],
+				[81300, 1, 0],
+				[81300, 3, 0],
+				[81400, 5, 0],
+				[81400, 2, 0],
+				[81400, 0, 0],
+				[81400, 1, 0],
+				[81500, 3, 0],
+				[81500, 2, 0],
+				[81500, 7, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[81600, 1, 0],
+				[81600, 0, 0],
+				[81700, 2, 0],
+				[81700, 0, 0],
+				[81700, 3, 0],
+				[81800, 3, 0],
+				[81800, 1, 0],
+				[81900, 0, 0],
+				[81900, 1, 0],
+				[81900, 2, 0],
+				[82000, 2, 0],
+				[82000, 3, 0],
+				[82100, 1, 0],
+				[82100, 3, 0],
+				[82100, 0, 0],
+				[82200, 0, 0],
+				[82200, 2, 0],
+				[82300, 3, 0],
+				[82300, 2, 0],
+				[82300, 1, 0],
+				[82400, 1, 0],
+				[82400, 0, 0],
+				[82500, 3, 0],
+				[82500, 2, 0],
+				[82600, 1, 0],
+				[82600, 3, 0],
+				[82600, 0, 0],
+				[82700, 0, 0],
+				[82700, 1, 0],
+				[82700, 2, 0],
+				[82800, 3, 0],
+				[82800, 2, 0],
+				[82900, 1, 0],
+				[82900, 3, 0],
+				[82900, 0, 0],
+				[83000, 0, 0],
+				[83000, 1, 0],
+				[83000, 2, 0],
+				[83100, 3, 0],
+				[83100, 2, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[83200, 0, 0],
+				[83400, 1, 0],
+				[83600, 2, 0],
+				[83700, 3, 0],
+				[83800, 1, 0],
+				[83900, 0, 0],
+				[84000, 2, 0],
+				[84200, 1, 0],
+				[84400, 3, 0],
+				[84500, 2, 0],
+				[84600, 1, 0],
+				[84700, 0, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[84800, 2, 0],
+				[85000, 2, 0],
+				[85100, 2, 0],
+				[85200, 1, 0],
+				[85400, 3, 0],
+				[85600, 2, 0],
+				[85800, 0, 0],
+				[85900, 0, 0],
+				[86000, 3, 0],
+				[86200, 1, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[86400, 2, 400],
+				[86800, 0, 400],
+				[87200, 3, 0],
+				[87300, 1, 0],
+				[87400, 3, 0],
+				[87500, 2, 0],
+				[87600, 0, 0],
+				[87700, 2, 0],
+				[87800, 1, 0],
+				[87900, 3, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[88000, 2, 0],
+				[88200, 1, 0],
+				[88400, 3, 0],
+				[88600, 1, 0],
+				[88800, 3, 0],
+				[89000, 1, 0],
+				[89200, 3, 400]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[89600, 4, 0],
+				[89700, 5, 0],
+				[89800, 6, 0],
+				[89900, 7, 0],
+				[90000, 4, 0],
+				[90100, 5, 0],
+				[90200, 6, 0],
+				[90300, 7, 0],
+				[90400, 4, 0],
+				[90500, 5, 0],
+				[90600, 6, 0],
+				[90700, 5, 0],
+				[90800, 7, 0],
+				[90900, 6, 0],
+				[91000, 5, 0],
+				[91100, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[91200, 7, 0],
+				[91300, 6, 0],
+				[91400, 5, 0],
+				[91500, 6, 0],
+				[91600, 4, 0],
+				[91700, 5, 0],
+				[91800, 7, 0],
+				[91900, 5, 0],
+				[92000, 6, 0],
+				[92100, 5, 0],
+				[92200, 4, 0],
+				[92300, 6, 0],
+				[92400, 7, 0],
+				[92500, 6, 0],
+				[92600, 4, 0],
+				[92700, 5, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [
+				[92800, 7, 0],
+				[92900, 6, 0],
+				[93000, 5, 0],
+				[93100, 4, 0]
+			],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"gfSection": false,
+			"altAnim": false,
+			"sectionNotes": [],
+			"bpm": 150,
+			"sectionBeats": 4,
+			"changeBPM": false,
+			"mustHitSection": true
+		}
+	],
+	"gfVersion": "gf",
+	"format": "psych_v1",
+	"bpm": 150,
+	"needsVoices": true,
+	"song": "what",
+	"offset": 0
+}

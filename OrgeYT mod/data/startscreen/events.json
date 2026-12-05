@@ -1,0 +1,17 @@
+{
+	"events": [
+		[
+			0,
+			[
+				["Camera Follow Pos", "1000", "600"]
+			]
+		],
+		[
+			125,
+			[
+				["Add Camera Zoom", "0.1", ""]
+			]
+		]
+	],
+	"format": "psych_v1"
+}

@@ -1,0 +1,75 @@
+{
+	"camera_boyfriend": [
+		100,
+		0
+	],
+	"_editorMeta": {
+		"boyfriend": "meowl",
+		"gf": "cat",
+		"dad": "tankman"
+	},
+	"preload": {
+		"images/stage_light": 2,
+		"images/stagecurtains": 2,
+		"images/stagefront": 3,
+		"images/stageback": 3
+	},
+	"girlfriend": [
+		463,
+		-51
+	],
+	"stageUI": "",
+	"boyfriend": [
+		810,
+		118
+	],
+	"objects": [
+		{
+			"x": -662,
+			"y": -893,
+			"scale": [
+				3.35,
+				4.9
+			],
+			"image": "meowlbg",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"defaultZoom": 1,
+	"camera_speed": 2,
+	"directory": "week1",
+	"opponent": [
+		122,
+		-10
+	],
+	"camera_opponent": [
+		-150,
+		0
+	],
+	"hide_girlfriend": false
+}

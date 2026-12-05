@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "furrytwo idle",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+		},
+		{
+			"loop": false,
+			"offsets": [118, 0],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "furrytwo left",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+		},
+		{
+			"loop": false,
+			"offsets": [76, -22],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "furrytwo down",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+		},
+		{
+			"loop": false,
+			"offsets": [-6, 64],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "furrytwo up",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+		},
+		{
+			"loop": false,
+			"offsets": [-7, 11],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "furrytwo right",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+		},
+		{
+			"loop": false,
+			"offsets": [11, 53],
+			"anim": "hey",
+			"fps": 24,
+			"name": "furrytwo world",
+			"indices": []
+		},
+		{
+			"offsets": [-3, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle-alt",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+			"name": "furrytwo idlemad"
+		},
+		{
+			"offsets": [123, -2],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+			"name": "furrytwo leftmad"
+		},
+		{
+			"offsets": [25, -2],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+			"name": "furrytwo downmad"
+		},
+		{
+			"offsets": [1, 80],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+			"name": "furrytwo upmad"
+		},
+		{
+			"offsets": [35, -8],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+			"name": "furrytwo rightmad"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/furrytwo",
+	"position": [-10, 250],
+	"healthicon": "hc-tew",
+	"flip_x": false,
+	"healthbar_colors": [254, 112, 112],
+	"camera_position": [0, 0],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

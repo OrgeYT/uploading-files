@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Soon.png">
+<SubTexture name="Soon down0000" x="0" y="678" width="328" height="323" frameX="0" frameY="0" frameWidth="328" frameHeight="323" />
+<SubTexture name="Soon down0001" x="328" y="678" width="328" height="323" frameX="0" frameY="0" frameWidth="328" frameHeight="323" />
+<SubTexture name="Soon up0000" x="984" y="678" width="328" height="295" frameX="0" frameY="0" frameWidth="328" frameHeight="295" />
+<SubTexture name="Soon up0001" x="656" y="678" width="328" height="311" frameX="0" frameY="0" frameWidth="328" frameHeight="311" />
+<SubTexture name="Soon right0000" x="0" y="0" width="328" height="339" frameX="0" frameY="0" frameWidth="328" frameHeight="339" />
+<SubTexture name="Soon right0001" x="328" y="0" width="328" height="339" frameX="0" frameY="0" frameWidth="328" frameHeight="339" />
+<SubTexture name="Soon left0000" x="656" y="0" width="328" height="339" frameX="0" frameY="0" frameWidth="328" frameHeight="339" />
+<SubTexture name="Soon left0001" x="0" y="339" width="328" height="339" frameX="0" frameY="0" frameWidth="328" frameHeight="339" />
+<SubTexture name="Soon idle0000" x="328" y="339" width="328" height="339" frameX="0" frameY="0" frameWidth="328" frameHeight="339" />
+<SubTexture name="Soon idle0001" x="656" y="339" width="328" height="339" frameX="0" frameY="0" frameWidth="328" frameHeight="339" />
+<SubTexture name="Soon idle0002" x="984" y="0" width="328" height="339" frameX="0" frameY="0" frameWidth="328" frameHeight="339" />
+<SubTexture name="Soon idle0003" x="984" y="339" width="328" height="339" frameX="0" frameY="0" frameWidth="328" frameHeight="339" />
+</TextureAtlas>

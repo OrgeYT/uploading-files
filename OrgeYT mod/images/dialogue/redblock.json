@@ -1,0 +1,24 @@
+{
+	"dialogue_pos": "left",
+	"position": [
+		200,
+		180
+	],
+	"scale": 1.5,
+	"animations": [
+		{
+			"anim": "talk",
+			"loop_offsets": [
+				0,
+				0
+			],
+			"idle_offsets": [
+				0,
+				0
+			],
+			"loop_name": "right",
+			"idle_name": "idle"
+		}
+	],
+	"image": "redblock"
+}

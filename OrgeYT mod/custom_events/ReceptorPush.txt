@@ -1,0 +1,11 @@
+Pushes the receptors away from each other, then slides them back.
+
+Every time the event is used, it switches modes:
+
+1st use = pushes outward
+2nd use = pushes inward
+3rd use = outward again
+etc.
+
+Value 1: Unused
+Value 2: Unused

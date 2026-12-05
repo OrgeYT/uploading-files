@@ -1,0 +1,212 @@
+{
+	"dialogue": [
+		{
+			"expression": "talk",
+			"text": "*Boyfriend and Girlfriend were just doing their own thing*",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf"
+		},
+		{
+			"expression": "talk",
+			"text": "*But then they seen a video on youtube.*",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf"
+		},
+		{
+			"expression": "talk",
+			"text": "*So they clicked on the video, and they suddenly got sucked in*",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf"
+		},
+		{
+			"expression": "shocked",
+			"text": "\"Where am i??\"",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "confused",
+			"text": "\"Who are you? Goofy ah roblox guy??\"",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "talk",
+			"text": "\"Hi there, im OrgeYT!\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "happy",
+			"text": "\"I found this microphone in the backrooms, you should have it, here you go!\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "talk",
+			"text": "*YEET*",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "*Bonk*"
+		},
+		{
+			"expression": "shocked",
+			"text": "\"OW!!\"",
+			"boxState": "normal",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "pissed",
+			"text": "\"Oh? You wanna battle? COME ON THEN!\"",
+			"boxState": "angry",
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf"
+		},
+		{
+			"expression": "sad",
+			"text": "\"Wdym by that?\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "talk",
+			"text": "\"U wanna fight right?\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "shocked",
+			"text": "\"Wait... fight, right, What-\""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "\"What are you talking about?\""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "\"They rime\""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "\"ok thats not how to spell it but lets just get back to what we were doing\""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "gf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "*So then...*"
+		},
+		{
+			"expression": "excited",
+			"text": "\"No no! You like pretend your rapping but go beep bop.\"",
+			"boxState": "normal",
+			"portrait": "bf",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "sad",
+			"text": "\"Bro wtf?\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytdialog",
+			"boxState": "normal",
+			"expression": "angry",
+			"text": "\"I'd rather become my old sprite\""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytd",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "coolswag"
+		},
+		{
+			"expression": "excited",
+			"text": "\"Yeah!\"",
+			"boxState": "normal",
+			"portrait": "bf",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"expression": "sad",
+			"text": "\"What?\"",
+			"boxState": "normal",
+			"portrait": "orgeytdialog",
+			"speed": 0.05,
+			"sound": ""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "\"bro just start trapbitleing\""
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "orgeytd",
+			"boxState": "normal",
+			"expression": "left",
+			"text": "coolswag"
+		}
+	]
+}

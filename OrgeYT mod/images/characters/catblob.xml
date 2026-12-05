@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="catblob.png">
+<SubTexture name="catblob ggfliped0010" x="0" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0009" x="0" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0008" x="482" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0007" x="482" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0006" x="964" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0005" x="0" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0004" x="0" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0003" x="964" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0002" x="964" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0001" x="0" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob ggfliped0000" x="482" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0010" x="964" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0009" x="964" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0008" x="1446" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0007" x="1446" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0006" x="964" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0005" x="1446" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0004" x="1446" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0003" x="964" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0002" x="964" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0001" x="1446" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob gg0000" x="0" y="1030" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob hey0001" x="482" y="1030" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob hey0000" x="964" y="1030" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob mad0001" x="1446" y="1030" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob mad0000" x="1928" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob sad0001" x="1928" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob sad0000" x="1928" y="1030" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob missright0000" x="0" y="1545" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob missdown0000" x="482" y="1545" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob missup0000" x="964" y="1545" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob missleft0000" x="1446" y="1545" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob right0001" x="1928" y="1545" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob right0000" x="2410" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob down0001" x="2410" y="515" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob down0000" x="2410" y="1030" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob up0001" x="2410" y="1545" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob up0000" x="0" y="2060" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob left0001" x="482" y="2060" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob left0000" x="964" y="2060" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob idle0003" x="1446" y="2060" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob idle0002" x="1928" y="2060" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob idle0001" x="2410" y="2060" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+<SubTexture name="catblob idle0000" x="2892" y="0" width="482" height="515" frameX="0" frameY="0" frameWidth="482" frameHeight="515" />
+</TextureAtlas>

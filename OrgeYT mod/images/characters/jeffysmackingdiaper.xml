@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="jeffysmackingdiaper.png">
+<SubTexture name="jeffysmackingdiaper idle0000" x="0" y="0" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0001" x="165" y="0" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0002" x="0" y="165" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0003" x="165" y="165" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0004" x="330" y="0" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0005" x="330" y="165" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0006" x="0" y="330" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0007" x="165" y="330" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0008" x="330" y="330" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0009" x="495" y="0" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0010" x="495" y="165" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0011" x="495" y="330" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0012" x="0" y="495" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0013" x="165" y="495" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0014" x="330" y="495" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0015" x="495" y="495" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0016" x="660" y="0" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0017" x="660" y="165" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0018" x="660" y="330" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0019" x="660" y="495" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0020" x="0" y="660" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0021" x="165" y="660" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0022" x="330" y="660" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0023" x="495" y="660" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0024" x="660" y="660" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0025" x="825" y="0" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0026" x="825" y="165" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0027" x="825" y="330" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0028" x="825" y="495" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0029" x="825" y="660" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0030" x="0" y="825" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0031" x="165" y="825" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0032" x="330" y="825" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0033" x="495" y="825" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0034" x="660" y="825" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0035" x="825" y="825" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0036" x="990" y="0" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0037" x="990" y="165" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0038" x="990" y="330" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+<SubTexture name="jeffysmackingdiaper idle0039" x="990" y="495" width="165" height="165" frameX="0" frameY="0" frameWidth="165" frameHeight="165" />
+</TextureAtlas>

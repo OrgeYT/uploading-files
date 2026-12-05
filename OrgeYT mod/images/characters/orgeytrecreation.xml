@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="orgeytrecreation.png">
+<SubTexture name="rightgod0001" x="0" y="0" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="rightgod0000" x="584" y="0" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="downgod0001" x="0" y="584" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="downgod0000" x="584" y="584" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="upgod0001" x="1168" y="0" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="upgod0000" x="1168" y="584" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="leftgod0001" x="0" y="1168" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="leftgod0000" x="584" y="1168" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="idlegod0000" x="1168" y="1168" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="idlegod0001" x="1752" y="0" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="idlegod0002" x="1168" y="1168" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="idlegod0003" x="1752" y="584" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="right0001" x="1752" y="1168" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="right0000" x="0" y="1752" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="down0001" x="584" y="1752" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="down0000" x="1168" y="1752" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="up0001" x="1752" y="1752" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="up0000" x="2336" y="0" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="left0001" x="2336" y="584" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="left0000" x="2336" y="1168" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="idle0003" x="2336" y="1752" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="idle0002" x="0" y="2336" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="idle0001" x="584" y="2336" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+<SubTexture name="idle0000" x="1168" y="2336" width="584" height="584" frameX="0" frameY="0" frameWidth="584" frameHeight="584" />
+</TextureAtlas>

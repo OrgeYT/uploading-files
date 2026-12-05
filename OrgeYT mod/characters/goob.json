@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [485, 48],
+			"loop": false,
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "Left",
+			"indices": []
+		},
+		{
+			"offsets": [314, 91],
+			"loop": false,
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "Down",
+			"indices": []
+		},
+		{
+			"offsets": [319, 242],
+			"loop": false,
+			"anim": "singUP",
+			"fps": 12,
+			"name": "Up",
+			"indices": []
+		},
+		{
+			"offsets": [350, 89],
+			"loop": false,
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "Right",
+			"indices": []
+		},
+		{
+			"offsets": [350, 111],
+			"loop": false,
+			"anim": "idle",
+			"fps": 12,
+			"name": "Idle",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/goob",
+	"position": [310, 600],
+	"healthicon": "goob",
+	"flip_x": false,
+	"healthbar_colors": [206, 214, 255],
+	"camera_position": [-300, -90],
+	"sing_duration": 3.00000000000001,
+	"scale": 1.2,
+	"_editor_isPlayer": false
+}

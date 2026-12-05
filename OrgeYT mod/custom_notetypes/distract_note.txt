@@ -1,0 +1,7 @@
+texture = "custom_notes/distract_note_assets"
+hitCausesMiss = dalse
+ignoreNote = false
+lowPriority = false
+noteSplashData.texture = ""
+rgbShader.enabled = false
+

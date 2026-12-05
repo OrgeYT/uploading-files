@@ -1,0 +1,117 @@
+{
+	"storyName": "Your New Week",
+	"difficulties": "hard",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"absorb-old",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"amongusremix",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"artcore",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"fast",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"goof",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"grassy",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"impossible",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"milfbside",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"piano-battle",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"startscreen",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		],
+		[
+			"sweetbang",
+			"bf",
+			[
+				46,
+				113,
+				253
+			]
+		]
+	],
+	"weekName": "Custom Week",
+	"hiddenUntilUnlocked": false
+}

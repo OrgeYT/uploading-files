@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bigboi.png">
+<SubTexture name="bigboi right0001" x="0" y="0" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi right0000" x="548" y="0" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi down0001" x="0" y="424" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi down0000" x="548" y="424" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi up0001" x="1096" y="0" width="549" height="424" frameX="0" frameY="0" frameWidth="549" frameHeight="424" />
+<SubTexture name="bigboi up0000" x="1096" y="424" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi left0001" x="0" y="848" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi left0000" x="548" y="848" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi idle0000" x="1096" y="848" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi idle0001" x="1645" y="0" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi idle0002" x="1645" y="424" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+<SubTexture name="bigboi idle0003" x="1645" y="848" width="548" height="424" frameX="0" frameY="0" frameWidth="548" frameHeight="424" />
+</TextureAtlas>

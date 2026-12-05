@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Haxe.png">
+<SubTexture name="right0001" x="691" y="0" width="212" height="213" frameX="0" frameY="0" frameWidth="212" frameHeight="213" />
+<SubTexture name="right0000" x="218" y="467" width="216" height="215" frameX="0" frameY="0" frameWidth="216" frameHeight="215" />
+<SubTexture name="down0001" x="691" y="213" width="212" height="213" frameX="0" frameY="0" frameWidth="212" frameHeight="213" />
+<SubTexture name="down0000" x="472" y="0" width="219" height="219" frameX="0" frameY="0" frameWidth="219" frameHeight="219" />
+<SubTexture name="up0001" x="0" y="239" width="228" height="228" frameX="0" frameY="0" frameWidth="228" frameHeight="228" />
+<SubTexture name="up0000" x="240" y="0" width="232" height="231" frameX="0" frameY="0" frameWidth="232" frameHeight="231" />
+<SubTexture name="left0001" x="434" y="467" width="216" height="215" frameX="0" frameY="0" frameWidth="216" frameHeight="215" />
+<SubTexture name="left0000" x="472" y="219" width="218" height="219" frameX="0" frameY="0" frameWidth="218" frameHeight="219" />
+<SubTexture name="idle0003" x="691" y="426" width="202" height="202" frameX="0" frameY="0" frameWidth="202" frameHeight="202" />
+<SubTexture name="idle0002" x="0" y="467" width="218" height="218" frameX="0" frameY="0" frameWidth="218" frameHeight="218" />
+<SubTexture name="idle0001" x="228" y="239" width="223" height="223" frameX="0" frameY="0" frameWidth="223" frameHeight="223" />
+<SubTexture name="idle0000" x="0" y="0" width="240" height="239" frameX="0" frameY="0" frameWidth="240" frameHeight="239" />
+</TextureAtlas>

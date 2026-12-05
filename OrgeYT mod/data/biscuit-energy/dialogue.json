@@ -1,0 +1,124 @@
+{
+	"dialogue": [
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bigboidialog",
+			"boxState": "normal",
+			"expression": "normal",
+			"text": "lalalalalala walking around with my biscuits!!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "cattoboidialog",
+			"boxState": "normal",
+			"expression": "jump",
+			"text": "*bumps into Big Boi*"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bigboidialog",
+			"boxState": "normal",
+			"expression": "sad",
+			"text": "NOO! MY BISCUITS!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "cattoboidialog",
+			"boxState": "normal",
+			"expression": "shy",
+			"text": "sorry Big Boi! i should've payed attention..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bigboidialog",
+			"boxState": "normal",
+			"expression": "normal",
+			"text": "can you collect them for me im lazy "
+		},
+		{
+			"sound": "",
+			"speed": 0.245,
+			"portrait": "cattoboidialog",
+			"boxState": "normal",
+			"expression": "normal",
+			"text": "..."
+		},
+		{
+			"sound": "",
+			"speed": 0.41,
+			"portrait": "cattoboidialog",
+			"boxState": "normal",
+			"expression": "mad",
+			"text": "..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "cattoboidialog",
+			"boxState": "normal",
+			"expression": "happy",
+			"text": "yeah sure! i'll collect them for you!"
+		},
+		{
+			"sound": "",
+			"speed": 0.005,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "ignore me please"
+		},
+		{
+			"sound": "",
+			"speed": 0.005,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "excited",
+			"text": "anyways next scene where cato finish collecting biscuits"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "cattoboidialog",
+			"boxState": "normal",
+			"expression": "happy",
+			"text": "alrighty i got your biscuits!"
+		},
+		{
+			"sound": "",
+			"speed": 0.001,
+			"portrait": "bigboidialog",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "yay!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+		},
+		{
+			"sound": "",
+			"speed": 0.14,
+			"portrait": "cattoboidialog",
+			"boxState": "normal",
+			"expression": "shy",
+			"text": "jeez..."
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bigboidialog",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "lets rap battle to celebrate!!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "cattoboidialog",
+			"boxState": "normal",
+			"expression": "happy",
+			"text": "sure"
+		}
+	]
+}

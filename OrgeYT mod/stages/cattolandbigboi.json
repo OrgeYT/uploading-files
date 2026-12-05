@@ -1,0 +1,97 @@
+{
+	"camera_boyfriend": [
+		250,
+		50
+	],
+	"preload": {
+		"images/stageback": 3,
+		"images/stagefront": 3,
+		"images/stagecurtains": 2,
+		"images/stage_light": 2
+	},
+	"_editorMeta": {
+		"boyfriend": "catto-boiflipped",
+		"dad": "bigboi",
+		"gf": "blank"
+	},
+	"boyfriend": [
+		138,
+		121
+	],
+	"stageUI": "",
+	"girlfriend": [
+		2094,
+		100
+	],
+	"objects": [
+		{
+			"x": -1486,
+			"y": -310,
+			"scale": [
+				4.85,
+				2.25
+			],
+			"image": "Cattoboiland",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		},
+		{
+			"x": 1081,
+			"y": 627,
+			"scale": [
+				0.7,
+				0.7
+			],
+			"image": "Biscuits",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite3",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"defaultZoom": 0.75,
+	"opponent": [
+		756,
+		440
+	],
+	"directory": "",
+	"camera_speed": 10,
+	"hide_girlfriend": false,
+	"camera_opponent": [
+		50,
+		0
+	]
+}

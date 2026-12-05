@@ -1,0 +1,7 @@
+Event name: Tilt
+
+Value 1: Screen tilt angle
+
+examples: 1, -1, 5, -3
+
+Value 2: Transition speed (seconds)

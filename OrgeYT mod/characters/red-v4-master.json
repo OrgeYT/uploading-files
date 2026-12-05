@@ -1,0 +1,167 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "red-v4 idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [200, -20],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "red-v4 left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-58, 35],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "red-v4 down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-120, 40],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "red-v4 up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-191, -33],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "red-v4 right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-63, -21],
+			"anim": "idle-scared",
+			"fps": 24,
+			"name": "red-v4 scaredidle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [47, -14],
+			"anim": "singLEFT-scared",
+			"fps": 24,
+			"name": "red-v4 scaredleft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-63, -101],
+			"anim": "singDOWN-scared",
+			"fps": 24,
+			"name": "red-v4 scareddown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-62, 10],
+			"anim": "singUP-scared",
+			"fps": 24,
+			"name": "red-v4 scaredup",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-63, -23],
+			"anim": "singRIGHT-scared",
+			"fps": 24,
+			"name": "red-v4 scaredright",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [160, -30],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "red-v4 altleft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-58, 35],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "red-v4 down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-120, 40],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "red-v4 up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-76, -32],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "red-v4 altright",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "uhoh",
+			"fps": 24,
+			"name": "red-v4 uhoh",
+			"indices": []
+		},
+		{
+			"offsets": [47, -14],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "red-v4 scaredleft"
+		},
+		{
+			"offsets": [-63, -101],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "red-v4 scareddown"
+		},
+		{
+			"offsets": [-62, 10],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "red-v4 scaredup"
+		},
+		{
+			"offsets": [-63, -23],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "red-v4 scaredright"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/red-v4",
+	"position": [-110, 350],
+	"healthicon": "impostor",
+	"flip_x": false,
+	"healthbar_colors": [187, 45, 48],
+	"camera_position": [-70, 0],
+	"sing_duration": 4,
+	"scale": 1.2,
+	"_editor_isPlayer": false
+}

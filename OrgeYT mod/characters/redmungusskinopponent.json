@@ -1,0 +1,71 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-10, 0],
+			"anim": "idle",
+			"fps": 15,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [10, -30],
+			"anim": "singDOWN",
+			"fps": 15,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [130, 20],
+			"anim": "singUP",
+			"fps": 15,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [250, 320],
+			"anim": "hey-alt",
+			"fps": 15,
+			"name": "nice",
+			"indices": []
+		},
+		{
+			"offsets": [81, 12],
+			"indices": [],
+			"fps": 15,
+			"anim": "hey",
+			"loop": false,
+			"name": "bwah"
+		},
+		{
+			"offsets": [140, 4],
+			"indices": [],
+			"fps": 15,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "right"
+		},
+		{
+			"offsets": [-52, -1],
+			"indices": [],
+			"fps": 15,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "left"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/redmungusskin",
+	"position": [40, 390],
+	"healthicon": "redmungus",
+	"flip_x": true,
+	"healthbar_colors": [229, 25, 25],
+	"camera_position": [-150, -20],
+	"sing_duration": 4,
+	"scale": 1.2,
+	"_editor_isPlayer": false
+}

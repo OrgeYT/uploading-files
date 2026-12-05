@@ -1,0 +1,3 @@
+Swaps the opponent's and player's strums instantly (no animation).
+Run it again to swap them back to normal.
+Value 1 / Value 2: unused.

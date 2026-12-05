@@ -1,0 +1,9 @@
+{
+	"name": "Vs OrgeYT",
+	"description": "Channel: https://www.youtube.com/@OrgeYT",
+	"restart":true,
+	"runsGlobally": true,
+	"color": [245, 129, 66],
+	"discordRPC": "863222024192262205",
+	"iconFramerate": 10
+}

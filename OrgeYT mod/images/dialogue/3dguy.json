@@ -1,0 +1,77 @@
+{
+	"dialogue_pos": "left",
+	"position": [
+		-130,
+		0
+	],
+	"no_antialiasing": false,
+	"scale": 2.45,
+	"animations": [
+		{
+			"anim": "talk",
+			"loop_offsets": [
+				-1,
+				-12
+			],
+			"idle_offsets": [
+				-1,
+				-12
+			],
+			"loop_name": "right",
+			"idle_name": "right0009"
+		},
+		{
+			"loop_name": "idle0009",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "idle0009",
+			"anim": "idle",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "left",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "left0010",
+			"anim": "left",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "down",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "down0010",
+			"anim": "down",
+			"loop_offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop_name": "up",
+			"idle_offsets": [
+				0,
+				0
+			],
+			"idle_name": "up0009",
+			"anim": "up",
+			"loop_offsets": [
+				0,
+				0
+			]
+		}
+	],
+	"image": "3dguy"
+}

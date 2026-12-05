@@ -1,0 +1,75 @@
+{
+	"camera_boyfriend": [
+		350,
+		0
+	],
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"gf": "redblockflipped",
+		"dad": "longname"
+	},
+	"preload": {
+		"images/stage_light": 2,
+		"images/stagecurtains": 2,
+		"images/stagefront": 3,
+		"images/stageback": 3
+	},
+	"girlfriend": [
+		1093,
+		142
+	],
+	"stageUI": "",
+	"boyfriend": [
+		770,
+		100
+	],
+	"objects": [
+		{
+			"x": -1126,
+			"y": -538,
+			"scale": [
+				6,
+				5
+			],
+			"image": "longnameconcert",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "sprite1",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		-200
+	],
+	"defaultZoom": 0.75,
+	"camera_speed": 1,
+	"directory": "",
+	"opponent": [
+		100,
+		100
+	],
+	"camera_opponent": [
+		100,
+		-100
+	],
+	"hide_girlfriend": false
+}

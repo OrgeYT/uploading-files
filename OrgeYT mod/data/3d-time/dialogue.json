@@ -1,0 +1,60 @@
+{
+	"dialogue": [
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "confused",
+			"text": "Where am i...?"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "3dguy",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "HEY!! WHY ARE YOU IN MY 3D WORLD??"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "3dguy",
+			"boxState": "normal",
+			"expression": "left",
+			"text": "YOU SHOULD BE 3D!!"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "bro i just unexpectly teleported here be nice ;("
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "anyways"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "bf",
+			"boxState": "normal",
+			"expression": "talk",
+			"text": "beep bop bap bo beep bap bo"
+		},
+		{
+			"sound": "",
+			"speed": 0.05,
+			"portrait": "3dguy",
+			"boxState": "normal",
+			"expression": "idle",
+			"text": "fine lets rap battle"
+		}
+	]
+}

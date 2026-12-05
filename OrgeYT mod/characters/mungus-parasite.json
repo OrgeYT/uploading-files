@@ -1,0 +1,82 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-438,
+				-12
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-100,
+				-101
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-140,
+				6
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-162,
+				-7
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/mungus-parasite",
+	"position": [
+		-1130,
+		-190
+	],
+	"speaker": null,
+	"healthicon": "redmungus",
+	"flip_x": true,
+	"healthbar_colors": [
+		229,
+		25,
+		25
+	],
+	"camera_position": [
+		500,
+		170
+	],
+	"sing_duration": 4,
+	"dead_character": null,
+	"scale": 0.7
+}

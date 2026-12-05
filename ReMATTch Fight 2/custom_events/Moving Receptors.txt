@@ -1,0 +1,4 @@
+Makes the receptors bob up and down in a wave.
+Value 1: who is affected. Empty = both, "dad" = opponent only, "bf" = player only.
+Run it again on the same target to turn it off.
+Value 2: wave strength in pixels (default 40)
